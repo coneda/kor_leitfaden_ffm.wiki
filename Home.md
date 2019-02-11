@@ -73,6 +73,8 @@ bzw. genauere Bezeichnung.
 ___
 ![Schema-Systemstruktur](wiki/kor-system2.jpg)<br/>
 
+test
+
 *Dieses Schema soll die virtuelle Umgebung im Datenbanksystem KOR veranschaulichen. In diesem Fall ist eine Entität Bilddatei (die das Werk "Die Entführung der Helena" zeigt) mit der Entität "Die Entführung der Helena" (Werk) verbunden, dieses ist geschaffen durch die Person "Guido Reni", in Auftrag gegeben von der Person "König Philipp IV. von Spanien" und wird aufbewahrt in der Institution Louvre, welche sich im Ort Paris befindet. Die Vorlage für Bilddatei stammt aus dem Ausstellungskatalog "Roma 1630. Il trionfo del pennello", geschrieben von Olivier Bonfait und verlegt in Mailand.
 Zusätzlich zu den Verknüpfungen hat jede Entität auch Metadaten, die weitere Informationen (hier als "Basisinformation" bezeichnet) zur Entität liefern, bspw. zeitliche Angaben (Datierung, Lebensdaten, Erscheinungsjahr, etc.). Auf der Übersichtsseite einer Entität finden sich sowohl eine Übersicht der Metadaten als auch alle existierenden Verknüpfungen.*
 ___
