@@ -1,0 +1,790 @@
+# **Leitfaden ConedaKOR**
+
+# Inhalt
+
+**Grundlagen**<br/>
+
+**Benutzeroberfläche**
+* *Navigationsmenü*
+  * Nutzer A und B
+  * Nutzer B
+* *Hauptfenster*
+  * Entitätsansicht
+  * Zwischenablage
+  * Suche
+  * Gruppen
+* *Allgemeine Symbole*<br/>
+
+**Bildrecherche**
+* *Einfache Suche*
+* *Navigieren durch das System*
+* *Expertensuche*
+* *Ordnen und Speichern der Ergebnisse*<br/>
+
+**Eingabe**
+* *Bilddatei Hochladen*
+* *Entitäten und Verknüpfungen*
+* *Eingabemasken der Entitätstypen*
+  * Allgemeine Felder
+  * Medium
+  * Werk
+  * Person
+  * Literatur
+  * Institution
+  * Ort
+* *Verknüpfungsschemata*
+* *Nutzung der Zwischenablage*<br/>
+
+----
+
+
+# Grundlagen
+
+Die Datenbank ConedaKOR dient vorrangig der Bereitstellung von
+Bildmaterial zu Kunstwerken bzw. Gegenständen der Kunstgeschichte.
+Solches Bildmaterial, Abbildungen in digitaler Form, ist im Netz
+auf verschiedenste Art und Weise gesammelt. Oftmals fehlt dabei
+allerdings eine verlässliche und ausreichende Bezeichnung der
+Abbildungen mit denjenigen Informationen, welche zur Identifizierung
+der abgebildeten Gegenstände notwendig sind. Wissenschaftlichen
+Anforderungen dienende Angaben zur Nachprüfbarkeit der Abbildungsquelle
+sind meist nicht vorhanden. Schließlich ergibt sich aus der Vielzahl
+der digitalen Abbildungsquellen die Problematik der ebenso vielfältigen
+Organisationsweise des Bildmaterials.
+
+**System** <br/>ConedaKOR dient der systematischen Sammlung solchen
+Bildmaterials, unter Beachtung wissenschaftlicher Erfordernisse
+und einheitlicher Angabe von zur Identifizierung der im Bildmaterial
+abgebildeten Gegenstände notwendigen Daten. Da die Möglichkeit besteht,
+dass einige dieser Bezeichner selbst auf mehr als einen Gegenstand der
+Kunstgeschichte zutreffen und angewandt werden können, und somit zur
+Bezeichnung mehrerer verschiedener in der Datenbank gespeicherter
+Abbildungen dienen, erhalten einige Arten solcher Bezeichner (Werk,
+Künstler, Aufbewahrungsort, etc.) virtuell die gleiche Form wie die
+Abbildungen: die Form der 'Entität'. Die Entitäten können miteinander
+verknüpft werden. So kommt zustande, dass nicht nur die Abbildungen,
+sondern auch alle anderen
+Entitäten (Werk, Künstler, Aufbewahrungsort, etc.),
+durch die Verknüpfungen
+genauer bezeichnet werden. In jeder Verknüpfung zweier Entitäten
+miteinander erhalten also beide Entitäten eine zusätzliche Information
+bzw. genauere Bezeichnung.
+
+___
+![Schema-Systemstruktur](wiki/kor-system2.jpg)<br/>
+
+*Dieses Schema soll die virtuelle Umgebung im Datenbanksystem KOR veranschaulichen. In diesem Fall ist eine Entität Bilddatei (die das Werk "Die Entführung der Helena" zeigt) mit der Entität "Die Entführung der Helena" (Werk) verbunden, dieses ist geschaffen durch die Person "Guido Reni", in Auftrag gegeben von der Person "König Philipp IV. von Spanien" und wird aufbewahrt in der Institution Louvre, welche sich im Ort Paris befindet. Die Vorlage für Bilddatei stammt aus dem Ausstellungskatalog "Roma 1630. Il trionfo del pennello", geschrieben von Olivier Bonfait und verlegt in Mailand.
+Zusätzlich zu den Verknüpfungen hat jede Entität auch Metadaten, die weitere Informationen (hier als "Basisinformation" bezeichnet) zur Entität liefern, bspw. zeitliche Angaben (Datierung, Lebensdaten, Erscheinungsjahr, etc.). Auf der Übersichtsseite einer Entität finden sich sowohl eine Übersicht der Metadaten als auch alle existierenden Verknüpfungen.*
+___
+
+Die Datenbank ConedaKOR basiert also auf einem System virtueller Entitäten,
+die durch Relationen miteinander verbunden sind. Eine Bilddatei wird nicht
+alleine mit einzelnen Metadaten (Werk, Künstler, Aufbewahrungsort, etc.)
+versehen. Die Bilddatei selbst ist als Entität, als eigenständige Einheit,
+mit anderen Entitäten verknüpft, die wiederum mit weiteren Entitäten verbunden
+sind. So entsteht ein Geflecht aus Beziehungen zwischen den einzelnen
+Entitäten, das nicht nur mehr Informationen zur einzelnen Entität liefert,
+sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht.
+
+**Nutzer**<br/>
+Es lassen sich für ConedaKOR zwei Arten von Nutzern ausmachen,
+die mit der Datenbank arbeiten: 1. Diejenigen Nutzer, welche ihre
+Bildrecherche auf ConedaKOR stützen und 2. diejenigen, welche
+das Bildmaterial in die Datenbank einpflegen. Im Weiteren
+wird letztere Kategorie (die der Abbildungseingabe) kurz Nutzer A
+genannt, erstere (die der Abbildungssuche) Nutzer B. Die Oberfläche
+von ConedaKOR unterscheidet sich für die beiden Nutzerarten
+aufgrund von unterschiedlichen Berechtigungen.
+
+**Entität**<br/>
+In ConedaKOR ist die Entität die virtuelle Erscheinungsform der
+auch real voneinander zu unterscheidenden Gegenstände oder Kategorien
+wissenschaftlicher, kunsthistorischer Arbeit (Werk/Original,
+Abbildung/Reproduktion, Künstler, Aufbewahrungsort, Literatur, etc.).
+Die wichtigsten in ConedaKOR
+vorhandenen Entitätstypen sind: 'Werk', 'Medium', 'Person', 'Institution', 'Ort'
+und 'Literatur'. Seltener finden auch die Entitätstypen 'Ausstellung', 'Personengruppe' und 'Text'.<br/>
+Die Entitäten sind die Träger von Informationen.
+Diese Informationen werden auf zweierlei Art und Weise angezeigt: 1. In
+jeweils der einzelnen Entität eigenen Metadaten und 2. Verknüpfungen mit
+anderen Entitäten. Erstere sind beim Entitätstyp *Werk* zum Beispiel
+'Synonyme' (alternative Werktitel), 'Datierung', 'Material und Technik'
+oder 'Maße'. Bei diesem Entitätstyp fallen unter die zweite Kategorie
+zum Beispiel die Verknüpfungen 'Basisdaten zum Werk aus' (Angabe der
+Literatur, aus welcher die Informationen zum Werk entnommen sind),
+'befindet sich in' und 'wurde geschaffen von'.
+
+**Verknüpfung**<br/>
+Wie schon angedeutet, besteht ein Großteil der Informationen zu den
+verschiedenen Entitäten darin, dass sie in Bezug zu anderen Entitäten
+gesetzt werden. Es werden dabei immer zwei Entitäten miteinander
+verknüpft. Beide Entitäten erhalten somit eine Verknüpfung zur jeweils
+anderen Entität. Die Art der Relation wird durch die Benennung der jeweiligen
+Verknüpfung
+mit einer anderen Entität deutlich. Wird zum Beispiel ein Werk mit einem
+Künstler verknüpft, erscheint beim Werk der Künstlername unter der Benennung
+'wurde geschaffen von', während beim Künstler das Werk unter der Benennung
+'hat geschaffen' aufgeführt wird. Wird ein Werk mit einer Institution
+(z.B. einem Museum) verknüpft, erscheint in der Ansicht der Entität 'Werk'
+der Name der Institution unter der Benennung 'befindet sich in', während in der
+Ansicht der Entität 'Institution' das Werk unter der Benennung 'bewahrt auf'
+verknüpft ist. Ein und dieselbe Verknüpfung zweier Entitäten trägt also in der
+Ansicht einer der beiden entsprechend miteinander verknüpften
+Entitäten nicht eine identische Benennung, sondern diese richtet sich
+nach der jeweiligen Perspektive der Entität.
+
+
+# Benutzeroberfläche
+
+
+Die Oberfläche von KOR setzt sich zusammen aus dem Navigationsmenü am linken
+Bildschirmrand und dem Hauptfenster der jeweils ausgewählten Funktion im
+zentralen Bildschirmbereich. Am oberen Bildschirmrand rechts befindet sich die Anmeldung und lässt sich der
+Sitzungsbereich aufklappen.
+
+<br/>![Start-Oberfläche](wiki/oberfläche-user1.png)<br/>
+*Startseite der Datenbank nach Anmeldung als Nutzer B. Im Zentrum und leicht hervorgehoben, das Hauptfenster. Links das Navigationsmenü. Oben der Sitzungsbereich.*
+
+## Das Navigationsmenü
+
+#### Für Nutzer A und B sichtbar:
+
+**Profil bearbeiten** Hier können die Benutzerinformationen (Email, Passwort, etc.) angepasst werden.
+<br/>**Zwischenablage** In der Zwischenablage kann man Entitäten zwischenspeichern um sie leichter wiederzufinden. Die Zwischenablage dient besonders auch als "Zwischenstation" für sämtliche Aktionen, in denen mehrer Entitäten gesammelt be- und verarbeitet werden können.
+
+**Neue Einträge** Hier besteht Zugriff zu den zuletzt in die Datenbank hochgeladenen Abbildungen.
+<br/>**Einfache Suche** Hier befindet sich die Ein-Feld-Suchmaske.
+<br/>**Expertensuche** Die erweiterte Suchmaske dient spezielleren Suchanfragen.
+
+**Globale Gruppen** Globale Gruppen sind von allen Benutzern zugänglich. Abbildungen, die für Veranstaltungen eingegeben werden, können unter einer globalen Gruppe zusammengefasst werden.
+<br/>**Eigene Gruppen** Persönliche Zusammenstellungen von Entitäten können als eigene Gruppe gespeichert werden. Beim Dateiupload legt das System eine 'Eigene Gruppe' mit den hochgeladenen Abbildungen an. Auf der Uploadseite kann sowohl der Name eingegeben (standardmäig das aktuelle Datum) als eine Freigabe (als Freigegebene Gruppe) erteilt werden.
+<br/>**Freigegebene Gruppen** Eigene Gruppen können freigegeben werden und so anderen Benutzern in KOR zugänglich gemacht werden. Insbesondere beim gemeinsamen Arbeiten bei der Dateneingabe empfiehlt sich die Nutzung einer freigegebenen Gruppe.
+<br/>**Veröffentlichte Gruppen** Eine Gruppe kann für eine bestimmte Zeit 'veröffentlicht' werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
+
+
+#### Nur für Nutzer A sichtbar:
+
+**Entität anlegen** Über das Dropdownmenü wählt man die gewünschte neue Entität.
+
+**Multiupload** Hierüber kann neues Bildmaterial in die Datenbank hochgeladen werden.
+
+**Ungültige Entitäten** Eine Liste der als ungültig eingestuften Entitäten.
+<br/>**Neue Entitäten** Eine Übersicht über neu angelegte Entitäten in chronologischer Reihenfolge.
+<br/>**Isolierte Entitäten** Hier lassen sich sämtliche unverknüpfte Entitäten finden.
+<br/>
+
+<br/>![Start-Oberfläche-A](wiki/oberfläche-user1a.png)<br/>
+*Startseite der Datenbank nach Anmeldung als Nutzer A.*
+
+### Sitzungsbereich<br/>
+Rechts oben befindet sich der Button für den Sitzungsbereich. Über einen Klick lässt er sich auf- und wieder zuklappen. Im Sitzungsbereich werden die letzten 5 Entitäten aufgelistet, die man zuletzt als 'Aktuelle Entität' markiert hatte. Ein Klick auf eine der Entitäten im Sitzungsbereich markiert die gewählte Entität wieder als 'Aktuelle Entität' (man gelangt jedoch nicht zur Ansichtsseite der Entität). Der Sitzungsbereich lässt sich vor allem für folgende Möglichkeiten nutzen:
+  * Für den Fall, dass Sie versehentlich eine andere Entität als 'Aktuelle Entität' markiert haben, lässt sich dieser Fehler schnell im Sitzungsbereich über einen Klick auf die vorherige Entität beheben, ohne dass die gewünschte Entität neu wieder gesucht werden muss.
+  * Wenn Sie wissen, dass Sie eine Entität in einem späteren Arbeitsvorgang als 'Aktuelle Entität' benötigen, können Sie diese gleich markieren und wieder zurückwechseln. So landet die Entität automatisch im Sitzungsbereich und ist in dem späteren Vorgang schnell abrufbar.
+
+
+## Das Hauptfenster
+
+### Entitätsansicht
+
+In der Ansicht einer Entität befindet sich im Feld links oben der Titel der Entität, darunter die Angabe des Entitätstyps (z.B. Werk, Person, Literatur, Institution, etc.). Rechts des Titels sind die Symbole für diverse Aktionen wie 'Entität löschen', 'Entität bearbeiten', 'Entität in die Zwischenablage legen' und 'Als Aktuelle Entität markieren' zu finden.
+Unterhalb des Titels der Entität sind die Metadaten der Entität zu sehen. Im Feld rechts finden sich, falls vorhanden, 'Verknüpfte Medien', d.h. mit der Entität verknüpftes Bildmaterial. Im Feld links unten befinden sich die weiteren Verknüpfungen der Entität.
+
+**Beispiel: 'Werk'**
+<br/>![Oberfläche-Entität](wiki/oberfläche-entität-a.png)<br/>
+*Ansicht einer Entität des Typs 'Werk' nach Korrektur einer Basisinformation als Nutzer A.
+Die geöffnete Entität 'Werk' enthält üblicherweise die Metadaten 'Synonyme', 'Datierung' und 'Material und Technik' sowie die Verknüpfungen zu einer 'Literatur', einer 'Person' und einer 'Institution'. In diesem Beispiel ist letztere durch eine Information in den Metadaten der Entität ersetzt und unter 'Aufbewahrungsort' angeführt, da das Werk zur Zeit in Privatbesitz ist.*
+
+**Beispiel: 'Medium'**<br/>
+![Medium-Fenster](wiki/fenster-medium.png)<br/>
+*Ansicht (Nutzer B) einer Entität des Typs 'Medium', der Entität der Bilddatei.
+Die geöffnete Entität 'Medium' enthält die Metadaten zur Bilddatei ('Dateityp des Originals', 'Dateigröße des Originals' - mit 'Original' ist in diesem Fall die hochgeladene Datei gemeint)
+und üblicherweise die Verknüpfung zur 'Literatur', welcher die Abbildung entnommen ist, sowie
+die Verknüpfung zu dem 'Werk', also dem Original welches in der Bilddatei abgebildet (technisch reproduziert) ist.
+Hier finden sich außerdem, unter der Verknüpfung zur Literatur, die Seitenzahl und evtl.
+Abbildungs- oder Katalogisierungsnummer, die für einen Quellennachweis notwendig sind.*
+
+### Zwischenablage
+In der Zwischenablage können Sie mehrere Entitäten sammeln. Sie können eine Entität über die Ergebnisliste der Suche in die
+Zwischenablage aufnehmen: Klicken Sie hierzu auf das Kästchen vor dem gewünschten
+Suchtreffer. Auf der Ansichtsseite einer Entität können Sie über das Symbol ![Zwischenablage-Button](wiki/button-map-on.png)
+die Entität in die Zwischenablage legen.
+Auf der Seite erscheint dann das Symbol ![Zwischenablage-Off](wiki/button-map-off.png).
+Über einen erneuten Klick entfernen Sie die Entität wieder aus der Zwischenablage.
+<br/>Zur Ansicht der Zwischenablage gelangen sie über den entsprechenden Punkt im Navigationsmenü. Hier sehen Sie ihre abgelegten Entitäten aufgelistet. Über das Symbol ![Aktuelle-Entität](wiki/button-entity.png) lassen sich Entitäten in der Zwischenablage direkt als 'Aktuelle Entität' markieren. Über einen Klick auf das Symbol ![Minus-Button](wiki/button-minus.png) neben der Entität entfernen Sie diese aus der Zwischenablage, die gesamte Zwischenablage leeren Sie über das Symbol ![Minus-Button](wiki/button-minus.png) oben rechts.<br/>
+
+<br/>![Zwischenablage-NutzerB](wiki/zwischenablage-userb.png)<br/>
+*Ansicht der Zwischenablage als Nutzer B.*
+
+### Suche
+Die Suche nach Entitäten in der Datenbank erfolgt über die 'Einfache Suche' oder die 'Expertensuche', welche über das Navigationsmenü anwählbar sind und sich dann im Hauptfenster öffnen.
+Das Fenster ist in dieser Funktion in ein linkes Feld mit der Suchmaske und ein Feld rechts, mit den Suchergebnissen unterteilt.
+
+<br/>![Suche-Oberfläche](wiki/oberfläche-suche.png)<br/>
+*Die 'Einfache Suche' im Hauptfenster geöffnet (als Nutzer B). Links ist die Suchmaske mit den verwendeten Suchbegriffen zu sehen, rechts die verschiedenen Suchergebnisse.*
+
+
+### Gruppen
+
+Die Gruppenfunktionen erzeugen im Hauptfenster die Ansicht von 'Verzeichnissen' bzw. 'Gruppen' geordnet in einer Listenstruktur. Verzeichnisse enthalten weitere Ordner oder untergeordnete Gruppen. So ist es möglich auf Sammlungen von Bilddateien geordnet nach Dozierenden und Semestern zuzugreifen.
+Eigene Gruppen können über das Symbol ![Freigeben-Button](wiki/button-oeff.png) freigegeben werden und durch Klicken auf das Symbol ![Anti-Freigabe-Button](wiki/button-noeff.png) kann deren Freigabe wieder beendet werden.
+
+<br/>![Gruppen-Oberfläche](wiki/oberfläche-gruppen.png)<br/>
+*Ansicht der 'Verzeichnisse' und 'Globalen Gruppen' als Nutzer B.*
+
+## Allgemeine Symbole zur Bedienung
+
+  * Erfolgreiche Operationen werden durch ein graues Feld über dem Hauptfenster mit der Beschreibung des erfolgreichen Vorgangs bestätigt.
+  * Einige Fehler (u.a. Angaben im falschen Format, etc.) werden durch ein rotes Feld mit einer Fehlerbeschreibung gekennzeichnet.
+  * Durch das Symbol ![Plus-Button](wiki/button-plus.png) werden weitere Such- oder Eingabeoptionen bzw. Verknüpfungen hinzugefügt.
+  * Durch das Symbol ![Minus-Button](wiki/button-minus.png) werden Optionen wieder entfernt bzw Objekte gelöscht.
+  * Das Symbol ![x-Button](wiki/button-x.png) löscht die entsprechende Entität oder Verknüpfung.
+  * Das Symbol ![Pen-Button](wiki/button-pen.png) öffnet die Eingabemaske der Entität bzw. Verknüpfung zum Bearbeiten.
+  * Über das Symbol ![Zwischenablage-Button](wiki/button-map-on.png) lässt sich die Entität in die Zwischenablage speichern
+  * Das Symbol ![Entity-Button](wiki/button-entity.png) dient zur Markierung einer Entität als 'Aktuelle Entität'.
+
+# Bildrecherche
+
+Die Bildrecherche ist der primäre Zweck der Datenbank ConedaKOR. Dabei soll
+Bildmaterial zu Gegenständen der kunsthistorischen Wissenschaft mit möglichst
+umfassenden Informationen versehen und in entsprechend nachprüfbarer Weise
+zugänglich sein. Besonders wichtig dabei ist allerdings auch die Ermöglichung
+der gezielten Suche nach Abbildungen und deren eindeutige Identifizierung. Im
+Folgenden sollen daher die Möglichkeiten zur Bildrecherche mit ConedaKOR
+genauer erläutert werden.
+
+Das System stellt mehrere Möglichkeiten zum Suchen und Finden von Abbildungen und Informationen
+zur Verfügung. Je nach Zielsetzung der Recherche
+bieten sich unterschiedliche Strategien an. Grundsätzlich lässt sich
+unterscheiden zwischen der Suche über eine direkte Suchanfrage im Suchmenü,
+die eine Ergebnisliste liefert und der Navigation durch das System über die
+Entitäten und Verknüpfungen.
+
+
+## Die Einfache Suche
+
+Die Einfache Suche ist eine Ein-Feld-Suche. Das System sucht nach Übereinstimmungen
+der Suchbegriffe im Namen einer Entität und in den Namen der verknüpften Entitäten.
+
+
+Im Suchfeld können beliebig viele Begriffe kombiniert werden.
+Bereits bei der Eingabe des Suchbegriffs wird im Feld darunter dessen Trefferanzahl angezeigt. Jeder gewählte Begriff kann über das ![X-Button](wiki/button-x.png) auch wieder entfernt werden, um die Suche zu modifizieren.
+Mit dem Befehl 'zurücksetzen' startet eine neue Suchanfrage. Über das Menüfeld 'Entitätstyp' lässt sich die Ergebnisliste auf einen bestimmten Typ einschränken. Dies bezieht sich nicht auf die Suchbegriffe, sondern dient nur als Filter für die Suchergebnisse.
+
+Die Eingabe "Caravaggio" und Typ 'Alle' liefert demnach unter anderem:
+  * Personen, die im Namen "Caravaggio" tragen
+  * Personen, die als Autor einer Literatur mit Namen "Caravaggio" auftreten
+  * Werke, die von einer Person mit Namen "Caravaggio" geschaffen wurden
+  * Werke, die aus einer Literatur mit Namen "Caravaggio" stammen
+
+Es empfiehlt sich daher die Suche durch Begriffe und Entitätsbeschränkung zu
+präzisieren. Die Eingabe der Suchbegriffe "reni" und "susanna" findet bspw. die
+Person "Guido Reni",
+das Werk "Susanna und die zwei Ältesten" und die Literatur "AK: Guido Reni und
+Europa". Eine Einschränkung auf 'Werk' würde direkt zur Entitätsseite von
+"Susanna und die zwei Ältesten" führen.
+
+<br/>![Suche-alle](wiki/suche-reni.png)<br/>
+*Die 'Einfache Suche' mit zwei miteinander kombinierten Suchbegriffen ("reni" und "susanna").
+Markiert ist das Menüfeld 'Entitätstyp', in dem in diesem Fall keine Einschränkung vorgenommen wurde.*
+
+<br/>![Suche-werk](wiki/suche-reni-typ.png)<br/>
+*Die 'Einfache Suche' mit den zwei miteinander kombinierten Suchbegriffen "reni" und "susanna". Hier, wie markiert, wurde im Menüfeld 'Entitätstyp' die Einschränkung auf den Typ 'Werk' vorgenommen.*
+
+**Zur Suchmaschine:**
+  * Die Suchmaschine in KOR unterstützt eine 'Und'-Suche, eine 'Oder'-Suche ist nicht möglich.
+  * Groß- und Kleinschreibung wird nicht berücksichtigt, ausgenommen sind jedoch Sonderzeichen!
+  * Das System sucht auch nach unvollständigen Worten. Bsp.: Die Eingabe "Pica" führt u.a. zu "Picasso" und "Picabia".
+
+Zu empfehlen ist überdies die getrennte Eingabe der Suchbegriffe. Dies bedeutet,
+dass jedes Wort einzeln und nicht zusammen mit anderen Wörtern (durch Leerzeichen
+getrennt) zur Suche hinzugefügt werden sollte. Dabei ist es ratsam, nur nach
+Nomen zu suchen. Suchen Sie also nach Manets Frühstück im Grünen, sollten die
+Wörter "Manet", "Frühstück" und "Grünen" jeweils einzeln eingegeben und gesucht
+werden. So können einzelne Suchbegriffe nachträglich auch wieder einzeln aus der
+Suche entfernt werden.
+
+
+**Die Ergebnisliste**<br/>
+Im rechten Bereich werden die Suchergebnisse aufgelistet. Unter dem Titel wird
+der Entitätstyp aufgeführt. Sind mehrere Entitäten gefunden worden, können Sie
+über die Pfeilsymbole rechts oben weiterblättern, es werden jeweils 10
+Ergebnisse pro Seite angezeigt. Entitäten aus der Ergebnisliste der Suche können in die Zwischenablage aufgenommen werden, indem Sie in der Liste ein Häkchen im Kasten vor der Entität setzen.
+
+Die 'Medien' selbst sind nicht eigenständig, sondern über mit ihnen verknüpfte Entitäten in den Suchergebnissen gelistet. Sind in einer Ergebnisliste Vorschauansichten von Bildmaterial zu sehen, dienen die entsprechenden Abbildungen aber als direkter Link zum 'Medium', also der Bilddatei selbst; dies unabhängig davon, unter welchem Entitätstyp die Abbildung in den Suchergebnissen angezeigt wird.
+
+<br/>![Medium-Suche](wiki/suche-reni-medium.png)<br/>
+*In den Suchergebnissen angezeigten Entitäten zugehörige Abbildungen - 'Medien' - (siehe Markierung) dienen als direkter Link zu der jeweiligen Bilddatei, nicht zu der entsprechend als Suchergebnis gelisteten Entität.*
+
+**Entitätsnummer**<br/>
+KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des 'Mediums' angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zur entsprechenden Entität ohne die Suchmaske bemühen zu müssen.
+
+**UUID**<br/>
+Die UUID ist eine automatisch generierte Zeichenfolge, welche die Entität eindeutig identifiziert. Diese wird einmalig vergeben und bleibt persistent, die Entität lässt sich also unabhängig von Veränderungen in Titel/Name und Entitätsnummer über die UUID immer finden. Die UUID wird auf der Entitätsseite unter den Stammdaten aufgeführt. Die UUID lässt sich über die Einfache Suche und die Expertensuche eingeben (suchen).
+
+## Navigieren durch das System
+
+Das System und die Oberfläche von KOR ist darauf ausgelgt, dass sich der Benutzer
+innerhalb des Systems, d.h. von Entität zu Entität, frei bewegen kann. Die
+Verknüpfungen dienen dabei als Pfade über die man zu den anderen Entitäten gelangt.
+Auf jeder Entitätsseite sehen Sie eine Übersicht über alle Verknüpfungen zu anderen
+Entitäten im System. Über einen Klick auf die jeweilige Entität gelangen zur
+Ansichtseite dieser Entität und sehen wiederum weitere Verknüpfungen.
+
+Die Verknüpfungen bieten neben der reinen Information auch bei der Bildrecherche eine Alternative zu einer Suchanfrage über das Suchmenü. So können bspw. auf der Entitätsseite eines Künstlers alle mit dieser Person verknüpften Werke inklusive der zugehörigen Abbildungen angezeigt werden.
+
+<br/>![Künstler-Navigation](wiki/kuenstler-nav.png)<br/>
+*Auf der Entitätsseite einer Künstler-Person sind, unter 'hat geschaffen', alle ihre in der Datenbank verzeichneten Werke zu finden. Durch Klicken auf das Symbol ![Ausklappen-Knopf](wiki/button-ausklappen.png) lassen sich Vorschauansichten der jeweils zu diesen Werken vorhandenen Bilddateien ausklappen.*
+
+## Expertensuche
+
+Bei der Expertensuche können sie genau definieren, welche Verbindung zwischen
+den Suchbegriffen stehen soll. Die Expertensuche bietet zunächst die
+Möglichkeit nach einer bestimmten Entität zu suchen und diese u.a. über eine
+Datierung zu definieren. Durch die Ergänzung von 'weiteren Kriterien' die
+Suchanfrage über bestimmte Relationen zu anderen Suchbegriffen spezifizieren.
+Bei einer Suche mit weiteren Kriterien kann die obere Suchmaske auch leer
+gelassen werden und die Anfrage ausschließlich über die verknüpften Entitäten
+formuliert werden. Beachten Sie, dass das System die weiteren Kriterien auch
+berücksichtigen wird, wenn dort im Namensfeld nichts eingetragen ist. Entfernen
+sie daher die weiteren Kriterien, wenn Sie die Suche neu aufbauen oder
+modifizieren.
+
+----
+  ### Beispiele für Suchstrategien
+
+* *Alle Werke eines bestimmten Künstlers:* <br/>Methode: Navigation
+<br/>Über die Suche (Einfach, Experten oder Galerie) die Person-Entität des Künstlers
+finden und auf der Entitätsseite des Künstlers die Werke durchsehen.
+
+* *Ein bestimmtes Werk eines bestimmten Künstlers:*
+<br/>Methode: Einfache Suche
+(Entitätstyp: "Werk"; Sucheingabe: "Werktitel" "Künstlername")
+<br/>Alternativ bietet sich die Navigation zur Entitätsseite des Künstlers an,
+falls kein Ergebnis vorliegt, das Werk aber unter anderem Namen geführt wird.
+
+* *Alle Werke eines bestimmten Künstlers in einem bestimmten Museum:*
+<br/>Methode: Einfache Suche
+(Entitätstyp: "Werk"; Sucheingabe: "Künstlername" "Museum")
+
+* *Alle Bauwerke eines bestimmten Architekten in einem bestimmten Ort:*
+<br/>Methode: Einfache Suche
+(Entitätstyp: "Werk"; Sucheingabe: "Architektenname" "Ort")
+
+* *Alle Werke eines bestimmten Motivs (Titel) in einem bestimmten Zeitraum:*
+<br/>Methode: Expertensuche
+(Entitätstyp: "Werk"; Sucheingabe [Bsp.]: Name: "Christus Ölberg" Datierung:
+"1400 bis 1600")
+
+* *Alle Werke eines Künstlers in einem bestimmten Zeitraum:*
+<br/>Methode: Expertensuche
+(Entitätstyp: "Werk"; Sucheingabe [Bsp.]: Datierung: "1910 bis 1915"; Weitere
+Kriterien "wurde geschaffen von" hinzufügen: "Picasso")
+
+----
+
+## Ordnen und Speichern der Ergebnisse
+
+Während der Recherche können sie beliebig viele Entitäten in die Zwischenablage
+ legen, um später wieder einen schnellen Zugriff auf diese Entitäten zu haben.
+ Sie können eine Entität sowohl über das Häkchen in der Suchergbnisliste als
+ auch über das Symbol auf der Entitätsseite in die Zwischenablage legen.
+
+Um später die gefundenen Abbildungen gesammelt herunterladen zu können, ist es wichtig die Abbildungsentitäten, die 'Medien', (nicht die Werkentitäten) in einer entsprechenden 'Eigenen Gruppe' zu speichern. Das Ablegen von Entitäten in einer 'Eigenen Gruppe' läuft über den Zwischenschritt der Speicherung in der Zwischenablage.
+Von dort können die Entitäten weiter in eine Gruppe verschoben werden. Wählen Sie dafür in der Zwischenablage sämtliche in die 'Eigene Gruppe'
+zu verschiebenden Entitäten durch ein Häkchen vor den jeweiligen Entitäten an und klicken dann im Dropdownmenü 'Aktion' die Option 'einer eigenen Gruppe hinzufügen'. Klicken Sie nun auf den ![Senden-Button](wiki/button-send.png) Button. <br/>Sie können sich, in der entsprechenden 'Eigenen Gruppe', über das "zip"-Symbol ![Zip-Button](wiki/button-zip.png) alle Abbildungen in dieser Gruppe, gesammelt in einer Zip-Datei ziehen.
+
+
+<br/>![Zwischenablage-Gruppe](wiki/eigene-gruppe-zfg.png)<br/>
+*Um Entitäten einer 'Eigenen Gruppe' hinzuzufügen, ist die entsprechende Aktion in der Zwischenablage zu wählen.*
+
+
+# Eingabe
+
+## Bilddatei hochladen
+
+Mit einem Klick auf den Menüpunkt **Multiupload** öffnet sich im Hauptfenster
+die Funktion zum Hochladen von Bilddateien, 'Medien anlegen'. Im Dropdownmenü 'Sammlung'
+muss nun zunächst die für die hochzuladenden Abbildungen, je nach bildrechtlicher
+Sachlage zutreffende Sammlung ausgewählt werden. Im Zweifelsfall sollte eine Sammlung
+mit stärker eingeschränktem Zugang gewählt werden (üblicherweise die Sammlung "HS Media 3 Forschung").
+
+<br/>///GRAFIK Verwertungsrechte, Einordnung in Sammlungen///<br/>
+*Dieses Schema zeigt die standardmäßige Vorgehensweise bei der Sammlungszuordnung.*
+
+Die innerhalb eines Tages durch einen Nutzer A hochgeladenen Bilddateien speichert das
+System automatisch in einer 'Eigenen Gruppe' mit dem Datum des Tages als Namen. Im Feld
+'Eigene Gruppe' kann vor dem Hochladen jedoch eine Gruppe mit einem anderen Namen für
+den entsprechenden Datensatz gewählt oder erstellt werden.
+
+<br/>![Medium-anlegen](wiki/med-an.png)<br/>
+*Die Funktion 'Medien anlegen' im Hauptfenster.*
+
+Unter 'Dateien hinzufügen' öffnet sich ein Fenster, in welchem die entsprechenden Bilddateien
+im Explorer-Verzeichnis gesucht, bzw. ausgewählt werden können. Durch einen Klick auf ![Datei-Öffnen](wiki/dat-oeff.png) erscheinen die
+Dateien in einer Liste im rechten Feld des Hauptfensters oberhalb der Optionen 'Hochladen' und 'Liste leeren'. Es können nun noch einzelne
+Dateien durch das Symbol ![X-Button](wiki/button-x.png) wieder aus der Upload-Liste entfernt werden.
+
+Nach einem Klick auf 'Hochladen' gibt eine Fortschrittsanzeige den Verlauf des Uploads an. Fertig hochgeladene Dateien
+verschwinden aus der Upload-Liste und können nun
+nun unter 'Neue Einträge' gefunden werden.
+Ist eine 'Aktuelle
+Entität' ausgewählt werden die Abbildungen beim Hochladen direkt mit der
+gewählten Entität verknüpft. Da in der Regel mehrere aus einer Literaturvorlage neu digital reproduzierten
+Abbildungen zusammen (in einem Arbeitsschritt) in die Datenbank geladen werden, empfiehlt es sich,
+vor dem Hochladen die entsprechende Literatur ggf. neu anzulegen und als 'Aktuelle Entität' zu markieren.
+
+
+## Entitäten und Verknüpfungen
+
+**Entität anlegen**<br/>
+Um eine neue Entität anzulegen klicken Sie im Navigationsmenü auf 'Entität anlegen'
+und wählen Sie aus dem Dropdownmenü die gewünschte Entität. Im Hauptfenster öffnet
+sich dann die Eingabemaske. <br/>
+
+<br/>![Entität-Anlegen-Menü](wiki/ea-ent-menu.png)<br/>
+
+Bevor eine neue Entität angelegt wird, sollte über eine Suche geprüft werden,
+ob die Entität bereits vorhanden ist. Da die Bezeichnungen variieren können,
+ist es evtl. notwendig die Suche nicht über Begriffe aus dem vorliegenden
+Titel/Namen zu gestalten. Insbesondere bei Werktiteln, aber auch bei anderen
+Entitäten ist es möglich, dass mehrere Bezeichnungen existieren. Zwar können
+über eine Liste von Synonymen diese Titel in KOR eingetragen werden, aber in
+einer bestehenden Entität sind evtl. noch nicht alle möglichen Synonyme eingetragen.
+
+**Entität bearbeiten**<br/>
+Um eine bereits bestehende Entität zu bearbeiten klicken Sie auf der Ansichtsseite
+der Entität auf das Symbol ![Pen-Button](wiki/button-pen.png), daraufhin erscheint die Eingabemaske der Entität.
+
+**Verknüpfungen erstellen**<br/>
+In der Ansicht einer Entität als Nutzer A können Sie durch Klick auf das Symbol ![Plus-Button](wiki/button-plus.png)
+neben 'Verknüpfungen' die Maske zum Einrichten von Verknüpfungen öffnen. Unter 'Relation' wählen Sie die Art der Verknüpfung.
+Unter Ziel können Sie auf drei verschiedene Wege die Entität suchen und anwählen, welche mit der offenen Entität
+durch die neue Verknüpfung verbunden werden soll: Eine Suche nach Stichworten, eine Ansicht zuletzt angesehener Entitäten
+und eine Ansicht der zuletzt angelegten Entitäten. Weitere Eigenschaften und eine spezielle Zeitangabe zur Verknüpfung können durch Klick auf ![Hinzufügen-Button](wiki/button-hinz.png)
+angegeben werden.
+
+<br/>![Entität-Verknüpfung](wiki/ent-bearb.png)<br/>
+*Eine Entität des Typs 'Werk' mit geöffneter Verknüpfungsmaske.*
+
+Die Verknüpfung wird durch ![Sichern-Button](wiki/button-sichern.png) angelegt.
+
+##  Eingabemasken der Entitätstypen
+
+<br/>![Werk-Anlegen](wiki/werk-anl.png)<br/>
+*Eingabemaske zur Bearbeitung einer bereits existierenden Entität vom Typ 'Werk'.*
+
+### Allgemeine Felder
+
+  **Titel / Name**<br/>
+  Das Feld Titel / Name identifiziert die Entität eindeutig im System.
+  Ein Name kann daher nicht zweimal in der Datenbank auftauchen.
+
+  **Titelzusatz / Namensergänzung**<br/>
+  Für den Fall, dass der exakte Titel / Name bereits vorhanden ist
+  (und es sich nicht um dasselbe Werk handelt), müssen Sie einen Zusatz
+  festlegen. Der Zusatz ist in erster Linie anzulegen um für das System
+  eine Entität von einer anderen, gleichnamigen zu unterscheiden. Dieses
+  Feld soll daher vorranging nach einem gleichbleibenden, einheitlichen Schema gefüllt
+  werden, dieses unterscheidet sich je nach Entitätstyp. Bei einem 'Werk'
+  mit einem besonders häufigen Titel (z.B. "Badende") bietet sich an,
+  den Namen des Künstlers und, falls nötig, den Ort der Institution in den Titelzusatz einzugeben.
+  Der Zusatz erscheint dann in Klammern hinter dem Titel.
+
+  **Synonyme**<br/>
+  Hier können Abkürzungen oder weitere Variationen des Titels/Namens und
+  Übersetzungen eingetragen werden.
+  Tipp: Wenn Sie die Entität unter einem anderen Namen in KOR gefunden haben,
+  als in der vorliegenden Literatur angegeben, können Sie hier den Namen aus der
+  Literatur eintragen.
+
+  **Weitere Eigenschaften**<br/>
+  Hier können weitere Informationen eingefügt werden,
+  die nicht in den übrigen Feldern berücksichtigt sind. Die Eingaben sind
+  über die Einfache Suche und die Expertensuche suchbar. Es können beliebig
+  viele 'Weitere Eigenschaften' hinzugefügt werden. Eine 'Weitere Eigenschaft'
+  besteht aus:
+  * **Bezeichner** Der 'Bezeichner' bezeichnet die Art der Information bzw. deren Typ (bei 'Werk' bspw. "Aufbewahrungsort")
+  * **Wert** Hier wird die suchbare Information eingetragen (bei 'Werk' bspw. "Privatsammlung")
+
+### Medium
+In einigen Fällen muss auch die Entität der Bilddatei selbst bearbeitet werden.
+
+**Weitere Eigenschaften**<br/>
+Bei besonderen Verwertungsrechten können diese durch eine 'Weitere Eigenschaft'
+definiert werden, hier ist jedoch Rücksprache zu halten.
+<br/>Bei schlechter Vorlagenqualität wird bei der Abbildung folgender Hinweis hinzugefügt:
+* Bezeichner: *Hinweis*
+* Wert: *Die Qualität der Bildvorlage entspricht nicht unseren gängigen
+Qualitätsstandards. Falls Sie eine bessere Vorlage finden, nehmen wir diesen
+Auftrag gerne entgegen.
+Bildstelle KGI Frankfurt*
+
+**Abbildung austauschen**<br/>
+Die Bildatei einer Abbildungsentität lässt sich auch direkt austauschen und durch eine bessere Reproduktion. Klicken Sie hierfür auf den Button ![Durchsuchen-Button](wiki/button-durchs.png) unter 'Image'.
+Hierbei ist zu beachten, dass alle anderen Eingaben und Verknüpfungen des 'Mediums' (auch die zur Literaturvorlage!) erhalten bleiben. Verwertungsrechte und Hinweise zur Qualität müssen ggf. angepasst werden. Die Angaben bei gescannten Dias (BLT Kennung; barcode) sind beim Austausch zu löschen!
+
+<br/>![Medium-Bearbeiten](wiki/med-bearb.png)<br/>
+*Die Eingabemaske der Entität des Typs 'Medium'. Im Feld 'Image' kann die zugehörige Abbildungsdatei ersetzt werden.*
+
+### Werk
+**Titel**<br/>
+Tragen Sie den Bildtitel so ein, wie er in der Buchvorlage erscheint.
+
+**Titelzusatz**<br/>
+Einige Titel (Selbstbildnis, Landschaft, Stillleben u.a.) kommen häufiger vor
+und müssen daher spezifiziert werden. Standardmäßig sollte hier als Titelzusatz
+Künstler und Ort der Institution gewählt werden. Wenn diese Spezifizierung nicht
+ausreicht, geben Sie andere, eindeutige Unterscheidungskriterien an.
+(Das Entstehungsjahr ist aufgrund eventueller wissenschaftlicher Unstimmigkeiten mitunter ungeeignet.)
+* **Titel (Nachname des Künstlers, Ort)**<br/> Christus am Ölberg (El Greco, Toledo)
+* **Titel (Nachname des Künstlers, eindeutige Kriterien)** <br/>Das Reich der Juno (Hollar nach Elsheimer) <br/>Badende (Cézanne, 1850 bis 1854, Musée d'Orsay)
+
+Ist ein Werk mit **"Ohne Titel"** (oder "O.T.", "untitled", etc.) bezeichnet, versuchen Sie einen kurzen Arbeitstitel zu finden (oder zu formulieren) und nutzen Sie bitte folgendes Schema bei der Eingabe eines eindeutigen Titels:
+* **Ohne Titel (Bezeichnung, Nachname des Künstlers, Ort)**<br/> Ohne Titel (Fahrrad, Slominski, Frankfurt am Main)
+
+**Maße**<br/>
+Die Maße eines Werks werden bei Bildern in *Höhe x Breite*, bei Skulpturen *Länge x Höhe x Breite*, in anderen Fällen ggf. *Durchmesser*
+bei einigen Werken auch *Gewichtsangaben*.
+
+**Datierungsangaben**<br/>
+  Das Datum der Bild-/Werkentstehung. Die **Art der Datierung** kann
+  geändert werden, lautet aber standardmäßig 'Datierung'. Unter **Datierung**
+  wird die Zeitangabe eingetragen.<br/>
+Mögliche Eingaben (gültige Formate):
+<br/>14.6.1566 (für Angaben ab Jahr 1 nach Chr.)
+<br/>1566
+<br/>1565 bis 1566
+<br/>16. Jh.
+<br/>520 v. Chr.<br/>1. Jh. v. Chr.<br/>
+Anfang 18. Jh.<br/>
+Mitte 18. Jh.<br/>Ende 18. Jh.
+<br/>1. Hälfte 18. Jh.<br/>2. Drittel 18. Jh.<br/>
+? bis 1776 (offener Beginn)<br/>
+1995 bis ? (offenes Ende)<br/>
+ca. 1991
+
+
+Mehrere Datierungsangaben werden durch mehrere (einzeln hinzugefügte) Datierungen ausgedrückt.
+
+**Material und Technik**<br/>
+Für diese Angaben gibt es ein gemeinsames Feld. Beispiel einer Eingabe: "Öl auf Leinwand".
+
+<br/>![Werk-Bearbeitung](wiki/werk-bearb2.png)<br/>
+*Ansicht der Eingabemaske zur Bearbeitung einer Entität 'Werk'.*
+
+**Weitere Eigenschaften**
+
+  **Privatsammlung/Privatbesitz**<br/> Befindet sich das Werk in einer Privatsammlung, wird keine Institution erstellt oder verknüpft, sondern eine Weitere Eigenschaft angelegt:
+  * Bezeichner: *Aufbewahrungsort*
+  * Wert: *Privatbesitz, Frankreich*
+
+**Zuordnungen, Nachahmungen**<br/> Die früheren Bezeichnungen im Namensfeld „nach Dürer, Albrecht“ oder werden nicht als Personen-Entität angelegt. Sofern das genaue Bezugswerk nicht exisiert (ansonsten wird eine Werk-Werk-Beziehung angelegt), wird die Zuordnung zu der Künstlerperson wird mit einer Speziellen Eigenschaft angegeben.
+  * Bezeichner: *Nach*
+  * Wert: *Dürer*
+
+**Adresse**<br/>
+In das Feld 'Adresse' können **Koordinaten** *oder* **Adressangaben** eingegeben werden. <br/>Bei Koordinaten ist auf die richtige (englische) "Schreibweise" zu achten: Die Himmelsrichtung Ost wird mit "**E**" angegeben. Diese werden dann zu einem GoogleMaps-Link umgewandelt.
+Wenn das Feld ausgefüllt wird, ist *zusätzlich* eine 'Weitere Eigenschaft' anzulegen:
+  * Bezeichner: *Adresse*
+  * Wert: *60486 Frankfurt am Main, Gräfstraße 50*<br/>
+    oder
+  * Bezeichner: *Koordinaten*
+  * Wert: *53° 51′ 18″ N, 8° 4′ 54″ E*
+
+### Person / Personengruppe
+**Name**<br/>
+Geben Sie hier Nachname und Vorname in folgendem Format ein: "*Nachname, Vorname*".
+Als Richtlinie gilt die Ansetzung im Thieme-Becker.
+
+**Datierungsangaben**<br/>
+Unter der 'Art der Datierung' steht standardmäßig *Lebensdaten*.<br/>
+Mögliche Eingaben (gültige Formate):
+14.6.1566 bis 11.12.1609<br/>
+1566 bis 1609<br/>
+ca. 1513<br/>16. Jh.<br/>
+520 v. Chr.<br/>
+1934 bis ? (für offenes Ende)<br/>
+
+Handelt es sich um eine lebende Person, ersetzen Sie bitte die voreingestellte
+Bezeichnung 'Lebensdaten' durch 'Geburtsdatum' oder 'Geburtsjahr'.
+
+  **Synonyme**<br/>
+  Hier können weitere Variationen/Schreibweisen des Namens eingetragen werden.
+
+  **GND-ID**<br/>
+  Hier wird die zugehörige Nummer der GND eingetragen.
+
+**Sonderfälle**<br/>
+*  **Zuordnungen, Nachahmungen** Die früheren Bezeichnungen im Namensfeld „nach Dürer,
+  Albrecht“ oder werden nicht als Personen-Entität angelegt. Sofern das genaue
+  Bezugswerk nicht exisiert (ansonsten wird eine Werk-Werk-Beziehung angelegt),
+  wird die Zuordnung zu der Künstlerperson wird mit einer 'Weiteren Eigenschaft'
+  angegeben.
+    * Bezeichner: *Nach*
+    * Wert: *Dürer*
+*  **Kein Name des Künstlers**<br/>
+  Für den Fall, dass kein Name eingegeben werden kann, stehen folgende Möglichkeiten zur Auswahl:
+    * **Entität anlegen**: Sofern eine Spezifizierung bekannt ist, die den Künstler zumindest beschreibt,
+    können Sie eine Entität mit dem "Titel" anlegen bzw. eine bereits bestehende verwenden. <br/>Beispiele: "Unbekannter Antiker Künstler", "Meister des Evangeliars von Rossano","Florentiner Meister"
+    * **Keine Person anlegen**: Wenn keine Künstlerperson als Autor des Werkes aufgeführt ist, wird auch keine Person angelegt.
+*  **Personengruppe**<br/>
+  Sind mehrere Personen mit einer anderen Entität zu verbinden, ohne dass eine eindeutige Zuordnung zu einer Einzelpersonen bekannt ist, wird eine Personengruppe angelegt.
+    * **Schule, Werkstatt, Umkreis** Der Name der Personengruppe ergibt sich aus dem Künstler und der Form des Zusammenschlusses. Beispiele: "Giotto (Schule)", "Rubens (Werkstatt)", "Frans Hals (Umkreis)".
+    * **Architektenbüros** Sofern nicht der Architekt namentlich dem Werk zugeordnet ist, wird das Architektenbüro (als Personengruppe) mit dem Werk verknüpft. Beispiele: "Coop Himmelb(l)au", "MVRDV"
+    * **Künstlergruppen** Sofern ein Werk nur unter einer Künstlergruppe bekannt ist, wird die Personengruppe direkt mit dem Werk verknüpft. Bsp. "CoBrA"<br/>
+
+    * *Achtung:* Tizian und Giorgione ist keine Personengruppe! Da die Künstler namentlich bekannt sind, werden beide Künstler, bzw. die Entität "Tizian" und die Entität "Giorgione" einzeln mit dem Werk verknüpft.
+
+<br/>![Person-Eingabe](wiki/person-anl.png)<br/>
+*Die Maske zur Eingabe einer Entität 'Person'. Einige der Felder wurden automatisch ausgefüllt.*
+
+### Literatur
+
+  **Titel**<br/>
+  Geben Sie hier den Titel der Literatur an, inklusive des Untertitels.
+
+  **Titelzusatz**<br/>
+  Sofern eine gleichnamige Literatur existiert, tragen Sie als Titelzusatz "Autorennamen, Jahr" ein.
+
+  **ISBN**; **Erscheinungsjahr**; **Ausgabe**; **Verlag**<br/>
+  Die ISBN-Nummer, Erscheinungsjahr und Ausgabe der Literatur und der Name des Verlags<br/>
+  Die Eingabe der ISBN ist für die Vernetzung mit anderen Datenbanken besonders wichtig!
+
+  Die Felder **Kommentar**, **Synonyme**, **Weitere Eigenschaften** haben bei der Literatur keine Funktion.
+
+**Besondere Literatur**
+  * **Ausstellungskataloge:** Ausstellungskataloge werden durch ein "AK:" vor dem Titel gekennzeichnet.
+  * **Sammlungskataloge:** Sammlungskataloge werden durch ein "SK:" vor dem Titel gekennzeichnet. Bitte verknüpfen Sie in diesen Fall die Literatur auch mit der Institution.
+  * **Zeitschriften:** Für jeden Band wird eine eigene Entität angelegt. Im Namensfeld geben Sie den Titel der Zeitschrift, das Jahr und den Band an, ggf. auch das Heft (Titel der Zeitschrift.Band.Jahr,Heft). Der Aufsatz wird nicht extra erfasst.<br/> Bsp. "Simplicissimus.3.2008,6"
+  * **mehrbändige Literatur:** Die Bandnummer wird im Titelfeld angegeben. Bsp. "AK: Bernward von Hildesheim und das Zeitalter der Ottonen, Bd. 2"
+
+<br/>![Literatur-Anlegen](wiki/lit-anleg.png)<br/>
+*Die Eingabemaske zum Anlegen einer 'Literatur'.*
+
+### Institution
+**Name**<br/>
+Hier sollte, sofern vorhanden, der deutsche Name der Institution eingetragen werden.
+Existiert kein deutscher Name, wählen Sie bitte nach Möglichkeit die internationale,
+englischsprachige Bezeichnung. Weitere Übersetzungen und die landessprachliche
+Originalbezeichnung können unter 'Synonyme' eingetragen werden.
+
+**Namenszusatz**<br/>
+Zur Unterscheidung von gleichnamigen Institutionen sollte vorrangig der Ortsname gewählt werden.
+Die Institution muss aber dennoch mit dem Ort verknüpft werden. Bsp.:
+  * Name: *Kunsthalle* <br/>Namenszusatz: *Mannheim*
+  * Name: *National Gallery* <br/>Namenszusatz: *London*
+
+**Synonyme**<br/>
+  Hier können Abkürzungen oder weitere Variationen und Übersetzungen eingetragen werden.
+  Übersetzungen bitte nur dann vornehmen, wenn sie eindeutig sind.
+
+**GND-ID**<br/>
+In das Feld 'GND-ID' wird die zugehörige Nummer der Gemeinsamen Körperschaftsdatei der DNB eingetragen.
+
+<br/>![Institution-Bearbeiten](wiki/instit-bearb.png)<br/>
+*Eingabemaske einer Entität 'Institution'. Die Felder bestehend aus 'P' und einer Zahl wurden nach anlegen der Entität automatisch ausgefüllt.
+Bei den Datierungsangaben wurden zwei verschiedene 'Arten der Datierung' gegeben.*
+
+**Besonderheiten**
+* **Bauwerke als Institution und Werk**
+  Ein Bauwerk kann sowohl Gegenstand kunsthistorischer Wissenschaft sein und gleichzeitig Aufbewahrungsort für Kunstwerke sein.
+  In diesem Fall wird das Bauwerk als 'Werk' und als 'Institution' angelegt und beide Entitäten über die Relation 'ist äquivalent zu' verbunden.
+
+* **Privatsammlung/Privatbesitz** Befindet sich ein Werk in Privatbesitz, wird keine 'Institution' erstellt oder verknüpft, sondern eine 'Weitere Eigenschaft' bei der Entität 'Werk' angelegt.
+
+* **Sammlungen**
+Sammlungen werden nur dann als Entität angegeben, wenn deren Name auch der
+Name eines öffentlich zugänglichen Aufbewahrungsorts ist. Die 'Institution' gibt den Ort an, wo sich das
+Original des 'Werks' befindet, nicht wessen Eigentum das Original ist.<br/>
+Ist das Werk Eigentum einer Privatperson und in deren
+Besitz, kann dies bei der Entität 'Werk' unter 'Weitere Eigenschaften' genau angegeben werden (Bsp.: 'Aufbewahrungsort:' *Neil G. Bluhm*).<br/>
+Um einer besseren Übersichtlichkeit willen, sollten Werke,
+welche Teil einer großen Sammlung sind und sich in öffentlich zugänglichen Institutionen mit Ausstellungsstücken
+aus verschiedenen
+großen Sammlungen befinden, mit der öffentlich zugänglichen 'Institution' verknüpft werden. Der Name der entsprechenden Sammlung kann dann
+bei der Verknüpfung unter 'Weitere Eigenschaften' angegeben werden.
+
+<br/>![Sammlungen-Institution](wiki/sammlung-anl.png)<br/>
+*Bei der Entität 'Werk' kann in der Verknüpfungsmaske unter 'Weitere Eigenschaften' die Zugehörigkeit zu einer Sammlung
+innerhalb einer 'Institution' angegeben werden.*
+
+### Ort
+**Name**<br/>
+Hier sollte, sofern vorhanden, der gängige deutsche Name des Ortes eingetragen werden. Existiert kein deutscher Name, wählen Sie bitte nach Möglichkeit die internationale, englischsprachige Bezeichnung. Weitere Übersetzungen und die landessprachliche Originalbezeichnung können unter 'Synonyme' eingetragen werden.
+
+**Eindeutiger Name**<br/>
+Für den Fall, dass derselbe Name bereits vorhanden ist (und es sich nicht um denselben Ort handelt), müssen Sie einen "eindeutigen Titel" eingeben. Es empfiehlt sich das Schema 'Ortsname (Land)' oder 'Ortsname (Bundesstaat)'.
+
+**Synonyme**<br/>
+Hier können Variationen und Übersetzungen eingetragen werden.
+  * Beispiel Mailand<br/>
+
+   Name: *Mailand*<br/> Synonyme: *Milano*
+
+<br/>![Ort-Anlegen](wiki/ort-anl.png)<br/>
+*Die Eingabemaske zum Anlegen einer Entität 'Ort'.*
+
+## Verknüpfungsschemata
+
+#### Standardverknüpfungen
+<br/>![Standardwerk](wiki/vs_standardwerk.png)
+
+#### Architektur
+* ##### Kirchenbauten
+<br/>![Kirchenbauten](wiki/vs_kirchenbauten.png)
+
+* ##### Grundrisse / Schemata
+<br/>![Grundrisse](wiki/vs_grundrisse.png)
+
+* ##### Gebäudestruktur
+<br/>![Gebäude](wiki/vs_gebaeude.png)
+
+#### Besondere Werke
+* ##### Architekturfotografie
+<br/>![Architekturfotografie](wiki/vs_arch_foto.png)
+
+* ##### Fresken
+<br/>![Fresken](wiki/vs_fresken.png)
+
+* #### Buchmalerei, Handschriften
+<br/>![Buchmalerei](wiki/vs_buchmalerei.png)
+
+#### Werk-Werk-Beziehungen
+* ##### Studien, Vorzeichnungen
+<br/>![Studien-Vorzeichnungen](wiki/vs_studien.png)
+
+* ##### Nachstiche, Nachzeichnungen
+<br/>![Stiche](wiki/vs_stiche.png)
+
+* ##### Grafik
+<br/>![Grafik](wiki/vs_grafik.png)
+
+* ##### Vorbilder, Bildzitate
+<br/>![Vorbild](wiki/vs_vorbild.png)
+
+
+## Nutzung der Zwischenablage
+
+Die Zwischenablage dient nicht nur als vorübergehende Sammlung von Entitäten,
+sondern kann auch dazu verwendet werden Operationen mit mehreren Entitäten
+    durchzuführen. Dies ist besonders bei der Eingabe nützlich.<br/>
+    Unter der Zwischenablage finden sich zwei Dropdownmenüs:
+    Das Menü 'Auswahl' erlaubt es, in einem Klick ausschließlich Entitäten eines beliebigen
+    Typs auszuwählen. Im Menü 'Aktion' können Sie die gewünschte Operation definieren, die sie
+    mit den ausgewählten Entitäten dürchführen möchten. Über den Befehl ![Senden-Button](wiki/button-send.png)
+    wird diese Operation dann durchgeführt. Ein Beispiel:
+  * Sie haben mehrere Werke eines Künstlers angelegt. Legen Sie jedes Werk in
+      die Zwischenablage. Nach dem Anlegen (oder Suchen) der Entität des Künstlers
+      markieren Sie diese als 'Aktuelle Entität'. Nun wählen sie in der
+      Zwischenablage enteder manuell über Häkchen oder über das Auswahlmenü die
+      entsprechenden Werke aus. Im Dropdownmenü der Aktionen können sie durch die
+      Auswahl 'verknüpfen mit' alle 'Werke' gleichzeitig mit der Entität der 'Person'
+      verknüpfen. Achten Sie allerdings darauf, dass hier nur eine Relation ausgewählt
+      werden kann und diese für alle 'Werke' passen muss.
+
+<br/>![Optionen-Zwischenablage](wiki/opt-zwsal.png)<br/>
+*Entitäten, welche in der 'Zwischenablage' gespeichert sind, können in Gruppen mit einer anderen Entität verknüpft werden.*
+
+Des Weiteren besteht über die Zwischenablage die Möglichkeit, Entitäten, welche versehentlich mehrfach zu
+dem selben Gegenstand angelegt wurden, zu einer einzigen Entität zusammenzuführen. Diese Operation
+nennt sich 'verschmelzen'.
