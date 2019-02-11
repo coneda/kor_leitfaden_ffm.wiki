@@ -71,7 +71,7 @@ miteinander erhalten also beide Entitäten eine zusätzliche Information
 bzw. genauere Bezeichnung.
 
 ___
-![Schema-Systemstruktur](blob/master/wiki/kor-system2.jpg)<br/>
+![Schema-Systemstruktur](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/kor-system2.jpg)<br/>
 
 test
 
