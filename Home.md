@@ -73,8 +73,6 @@ bzw. genauere Bezeichnung.
 ___
 ![Schema-Systemstruktur](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/kor-system2.jpg)<br/>
 
-test
-
 *Dieses Schema soll die virtuelle Umgebung im Datenbanksystem KOR veranschaulichen. In diesem Fall ist eine Entität Bilddatei (die das Werk "Die Entführung der Helena" zeigt) mit der Entität "Die Entführung der Helena" (Werk) verbunden, dieses ist geschaffen durch die Person "Guido Reni", in Auftrag gegeben von der Person "König Philipp IV. von Spanien" und wird aufbewahrt in der Institution Louvre, welche sich im Ort Paris befindet. Die Vorlage für Bilddatei stammt aus dem Ausstellungskatalog "Roma 1630. Il trionfo del pennello", geschrieben von Olivier Bonfait und verlegt in Mailand.
 Zusätzlich zu den Verknüpfungen hat jede Entität auch Metadaten, die weitere Informationen (hier als "Basisinformation" bezeichnet) zur Entität liefern, bspw. zeitliche Angaben (Datierung, Lebensdaten, Erscheinungsjahr, etc.). Auf der Übersichtsseite einer Entität finden sich sowohl eine Übersicht der Metadaten als auch alle existierenden Verknüpfungen.*
 ___
@@ -144,7 +142,7 @@ Bildschirmrand und dem Hauptfenster der jeweils ausgewählten Funktion im
 zentralen Bildschirmbereich. Am oberen Bildschirmrand rechts befindet sich die Anmeldung und lässt sich der
 Sitzungsbereich aufklappen.
 
-<br/>![Start-Oberfläche](wiki/oberfläche-user1.png)<br/>
+<br/>![Start-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-user1.png)<br/>
 *Startseite der Datenbank nach Anmeldung als Nutzer B. Im Zentrum und leicht hervorgehoben, das Hauptfenster. Links das Navigationsmenü. Oben der Sitzungsbereich.*
 
 ## Das Navigationsmenü
@@ -161,7 +159,7 @@ Sitzungsbereich aufklappen.
 **Globale Gruppen** Globale Gruppen sind von allen Benutzern zugänglich. Abbildungen, die für Veranstaltungen eingegeben werden, können unter einer globalen Gruppe zusammengefasst werden.
 <br/>**Eigene Gruppen** Persönliche Zusammenstellungen von Entitäten können als eigene Gruppe gespeichert werden. Beim Dateiupload legt das System eine 'Eigene Gruppe' mit den hochgeladenen Abbildungen an. Auf der Uploadseite kann sowohl der Name eingegeben (standardmäig das aktuelle Datum) als eine Freigabe (als Freigegebene Gruppe) erteilt werden.
 <br/>**Freigegebene Gruppen** Eigene Gruppen können freigegeben werden und so anderen Benutzern in KOR zugänglich gemacht werden. Insbesondere beim gemeinsamen Arbeiten bei der Dateneingabe empfiehlt sich die Nutzung einer freigegebenen Gruppe.
-<br/>**Veröffentlichte Gruppen** Eine Gruppe kann für eine bestimmte Zeit 'veröffentlicht' werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
+<br/>**Veröffentlichte Gruppen** Eine Gruppe kann für eine bestimmte Zeit 'veröffentlicht' werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
 
 
 #### Nur für Nutzer A sichtbar:
@@ -175,7 +173,7 @@ Sitzungsbereich aufklappen.
 <br/>**Isolierte Entitäten** Hier lassen sich sämtliche unverknüpfte Entitäten finden.
 <br/>
 
-<br/>![Start-Oberfläche-A](wiki/oberfläche-user1a.png)<br/>
+<br/>![Start-Oberfläche-A](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-user1a.png)<br/>
 *Startseite der Datenbank nach Anmeldung als Nutzer A.*
 
 ### Sitzungsbereich<br/>
@@ -192,12 +190,12 @@ In der Ansicht einer Entität befindet sich im Feld links oben der Titel der Ent
 Unterhalb des Titels der Entität sind die Metadaten der Entität zu sehen. Im Feld rechts finden sich, falls vorhanden, 'Verknüpfte Medien', d.h. mit der Entität verknüpftes Bildmaterial. Im Feld links unten befinden sich die weiteren Verknüpfungen der Entität.
 
 **Beispiel: 'Werk'**
-<br/>![Oberfläche-Entität](wiki/oberfläche-entität-a.png)<br/>
+<br/>![Oberfläche-Entität](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-entität-a.png)<br/>
 *Ansicht einer Entität des Typs 'Werk' nach Korrektur einer Basisinformation als Nutzer A.
 Die geöffnete Entität 'Werk' enthält üblicherweise die Metadaten 'Synonyme', 'Datierung' und 'Material und Technik' sowie die Verknüpfungen zu einer 'Literatur', einer 'Person' und einer 'Institution'. In diesem Beispiel ist letztere durch eine Information in den Metadaten der Entität ersetzt und unter 'Aufbewahrungsort' angeführt, da das Werk zur Zeit in Privatbesitz ist.*
 
 **Beispiel: 'Medium'**<br/>
-![Medium-Fenster](wiki/fenster-medium.png)<br/>
+![Medium-Fenster](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/fenster-medium.png)<br/>
 *Ansicht (Nutzer B) einer Entität des Typs 'Medium', der Entität der Bilddatei.
 Die geöffnete Entität 'Medium' enthält die Metadaten zur Bilddatei ('Dateityp des Originals', 'Dateigröße des Originals' - mit 'Original' ist in diesem Fall die hochgeladene Datei gemeint)
 und üblicherweise die Verknüpfung zur 'Literatur', welcher die Abbildung entnommen ist, sowie
@@ -208,41 +206,41 @@ Abbildungs- oder Katalogisierungsnummer, die für einen Quellennachweis notwendi
 ### Zwischenablage
 In der Zwischenablage können Sie mehrere Entitäten sammeln. Sie können eine Entität über die Ergebnisliste der Suche in die
 Zwischenablage aufnehmen: Klicken Sie hierzu auf das Kästchen vor dem gewünschten
-Suchtreffer. Auf der Ansichtsseite einer Entität können Sie über das Symbol ![Zwischenablage-Button](wiki/button-map-on.png)
+Suchtreffer. Auf der Ansichtsseite einer Entität können Sie über das Symbol ![Zwischenablage-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-map-on.png)
 die Entität in die Zwischenablage legen.
-Auf der Seite erscheint dann das Symbol ![Zwischenablage-Off](wiki/button-map-off.png).
+Auf der Seite erscheint dann das Symbol ![Zwischenablage-Off](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-map-off.png).
 Über einen erneuten Klick entfernen Sie die Entität wieder aus der Zwischenablage.
-<br/>Zur Ansicht der Zwischenablage gelangen sie über den entsprechenden Punkt im Navigationsmenü. Hier sehen Sie ihre abgelegten Entitäten aufgelistet. Über das Symbol ![Aktuelle-Entität](wiki/button-entity.png) lassen sich Entitäten in der Zwischenablage direkt als 'Aktuelle Entität' markieren. Über einen Klick auf das Symbol ![Minus-Button](wiki/button-minus.png) neben der Entität entfernen Sie diese aus der Zwischenablage, die gesamte Zwischenablage leeren Sie über das Symbol ![Minus-Button](wiki/button-minus.png) oben rechts.<br/>
+<br/>Zur Ansicht der Zwischenablage gelangen sie über den entsprechenden Punkt im Navigationsmenü. Hier sehen Sie ihre abgelegten Entitäten aufgelistet. Über das Symbol ![Aktuelle-Entität](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-entity.png) lassen sich Entitäten in der Zwischenablage direkt als 'Aktuelle Entität' markieren. Über einen Klick auf das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) neben der Entität entfernen Sie diese aus der Zwischenablage, die gesamte Zwischenablage leeren Sie über das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) oben rechts.<br/>
 
-<br/>![Zwischenablage-NutzerB](wiki/zwischenablage-userb.png)<br/>
+<br/>![Zwischenablage-NutzerB](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/zwischenablage-userb.png)<br/>
 *Ansicht der Zwischenablage als Nutzer B.*
 
 ### Suche
 Die Suche nach Entitäten in der Datenbank erfolgt über die 'Einfache Suche' oder die 'Expertensuche', welche über das Navigationsmenü anwählbar sind und sich dann im Hauptfenster öffnen.
 Das Fenster ist in dieser Funktion in ein linkes Feld mit der Suchmaske und ein Feld rechts, mit den Suchergebnissen unterteilt.
 
-<br/>![Suche-Oberfläche](wiki/oberfläche-suche.png)<br/>
+<br/>![Suche-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-suche.png)<br/>
 *Die 'Einfache Suche' im Hauptfenster geöffnet (als Nutzer B). Links ist die Suchmaske mit den verwendeten Suchbegriffen zu sehen, rechts die verschiedenen Suchergebnisse.*
 
 
 ### Gruppen
 
 Die Gruppenfunktionen erzeugen im Hauptfenster die Ansicht von 'Verzeichnissen' bzw. 'Gruppen' geordnet in einer Listenstruktur. Verzeichnisse enthalten weitere Ordner oder untergeordnete Gruppen. So ist es möglich auf Sammlungen von Bilddateien geordnet nach Dozierenden und Semestern zuzugreifen.
-Eigene Gruppen können über das Symbol ![Freigeben-Button](wiki/button-oeff.png) freigegeben werden und durch Klicken auf das Symbol ![Anti-Freigabe-Button](wiki/button-noeff.png) kann deren Freigabe wieder beendet werden.
+Eigene Gruppen können über das Symbol ![Freigeben-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-oeff.png) freigegeben werden und durch Klicken auf das Symbol ![Anti-Freigabe-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-noeff.png) kann deren Freigabe wieder beendet werden.
 
-<br/>![Gruppen-Oberfläche](wiki/oberfläche-gruppen.png)<br/>
+<br/>![Gruppen-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-gruppen.png)<br/>
 *Ansicht der 'Verzeichnisse' und 'Globalen Gruppen' als Nutzer B.*
 
 ## Allgemeine Symbole zur Bedienung
 
   * Erfolgreiche Operationen werden durch ein graues Feld über dem Hauptfenster mit der Beschreibung des erfolgreichen Vorgangs bestätigt.
   * Einige Fehler (u.a. Angaben im falschen Format, etc.) werden durch ein rotes Feld mit einer Fehlerbeschreibung gekennzeichnet.
-  * Durch das Symbol ![Plus-Button](wiki/button-plus.png) werden weitere Such- oder Eingabeoptionen bzw. Verknüpfungen hinzugefügt.
-  * Durch das Symbol ![Minus-Button](wiki/button-minus.png) werden Optionen wieder entfernt bzw Objekte gelöscht.
-  * Das Symbol ![x-Button](wiki/button-x.png) löscht die entsprechende Entität oder Verknüpfung.
-  * Das Symbol ![Pen-Button](wiki/button-pen.png) öffnet die Eingabemaske der Entität bzw. Verknüpfung zum Bearbeiten.
-  * Über das Symbol ![Zwischenablage-Button](wiki/button-map-on.png) lässt sich die Entität in die Zwischenablage speichern
-  * Das Symbol ![Entity-Button](wiki/button-entity.png) dient zur Markierung einer Entität als 'Aktuelle Entität'.
+  * Durch das Symbol ![Plus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) werden weitere Such- oder Eingabeoptionen bzw. Verknüpfungen hinzugefügt.
+  * Durch das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) werden Optionen wieder entfernt bzw Objekte gelöscht.
+  * Das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) löscht die entsprechende Entität oder Verknüpfung.
+  * Das Symbol ![Pen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-pen.png) öffnet die Eingabemaske der Entität bzw. Verknüpfung zum Bearbeiten.
+  * Über das Symbol ![Zwischenablage-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-map-on.png) lässt sich die Entität in die Zwischenablage speichern
+  * Das Symbol ![Entity-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-entity.png) dient zur Markierung einer Entität als 'Aktuelle Entität'.
 
 # Bildrecherche
 
@@ -269,7 +267,7 @@ der Suchbegriffe im Namen einer Entität und in den Namen der verknüpften Entit
 
 
 Im Suchfeld können beliebig viele Begriffe kombiniert werden.
-Bereits bei der Eingabe des Suchbegriffs wird im Feld darunter dessen Trefferanzahl angezeigt. Jeder gewählte Begriff kann über das ![X-Button](wiki/button-x.png) auch wieder entfernt werden, um die Suche zu modifizieren.
+Bereits bei der Eingabe des Suchbegriffs wird im Feld darunter dessen Trefferanzahl angezeigt. Jeder gewählte Begriff kann über das ![X-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) auch wieder entfernt werden, um die Suche zu modifizieren.
 Mit dem Befehl 'zurücksetzen' startet eine neue Suchanfrage. Über das Menüfeld 'Entitätstyp' lässt sich die Ergebnisliste auf einen bestimmten Typ einschränken. Dies bezieht sich nicht auf die Suchbegriffe, sondern dient nur als Filter für die Suchergebnisse.
 
 Die Eingabe "Caravaggio" und Typ 'Alle' liefert demnach unter anderem:
@@ -285,11 +283,11 @@ das Werk "Susanna und die zwei Ältesten" und die Literatur "AK: Guido Reni und
 Europa". Eine Einschränkung auf 'Werk' würde direkt zur Entitätsseite von
 "Susanna und die zwei Ältesten" führen.
 
-<br/>![Suche-alle](wiki/suche-reni.png)<br/>
+<br/>![Suche-alle](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni.png)<br/>
 *Die 'Einfache Suche' mit zwei miteinander kombinierten Suchbegriffen ("reni" und "susanna").
 Markiert ist das Menüfeld 'Entitätstyp', in dem in diesem Fall keine Einschränkung vorgenommen wurde.*
 
-<br/>![Suche-werk](wiki/suche-reni-typ.png)<br/>
+<br/>![Suche-werk](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni-typ.png)<br/>
 *Die 'Einfache Suche' mit den zwei miteinander kombinierten Suchbegriffen "reni" und "susanna". Hier, wie markiert, wurde im Menüfeld 'Entitätstyp' die Einschränkung auf den Typ 'Werk' vorgenommen.*
 
 **Zur Suchmaschine:**
@@ -314,7 +312,7 @@ Ergebnisse pro Seite angezeigt. Entitäten aus der Ergebnisliste der Suche könn
 
 Die 'Medien' selbst sind nicht eigenständig, sondern über mit ihnen verknüpfte Entitäten in den Suchergebnissen gelistet. Sind in einer Ergebnisliste Vorschauansichten von Bildmaterial zu sehen, dienen die entsprechenden Abbildungen aber als direkter Link zum 'Medium', also der Bilddatei selbst; dies unabhängig davon, unter welchem Entitätstyp die Abbildung in den Suchergebnissen angezeigt wird.
 
-<br/>![Medium-Suche](wiki/suche-reni-medium.png)<br/>
+<br/>![Medium-Suche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni-medium.png)<br/>
 *In den Suchergebnissen angezeigten Entitäten zugehörige Abbildungen - 'Medien' - (siehe Markierung) dienen als direkter Link zu der jeweiligen Bilddatei, nicht zu der entsprechend als Suchergebnis gelisteten Entität.*
 
 **Entitätsnummer**<br/>
@@ -334,8 +332,8 @@ Ansichtseite dieser Entität und sehen wiederum weitere Verknüpfungen.
 
 Die Verknüpfungen bieten neben der reinen Information auch bei der Bildrecherche eine Alternative zu einer Suchanfrage über das Suchmenü. So können bspw. auf der Entitätsseite eines Künstlers alle mit dieser Person verknüpften Werke inklusive der zugehörigen Abbildungen angezeigt werden.
 
-<br/>![Künstler-Navigation](wiki/kuenstler-nav.png)<br/>
-*Auf der Entitätsseite einer Künstler-Person sind, unter 'hat geschaffen', alle ihre in der Datenbank verzeichneten Werke zu finden. Durch Klicken auf das Symbol ![Ausklappen-Knopf](wiki/button-ausklappen.png) lassen sich Vorschauansichten der jeweils zu diesen Werken vorhandenen Bilddateien ausklappen.*
+<br/>![Künstler-Navigation](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/kuenstler-nav.png)<br/>
+*Auf der Entitätsseite einer Künstler-Person sind, unter 'hat geschaffen', alle ihre in der Datenbank verzeichneten Werke zu finden. Durch Klicken auf das Symbol ![Ausklappen-Knopf](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-ausklappen.png) lassen sich Vorschauansichten der jeweils zu diesen Werken vorhandenen Bilddateien ausklappen.*
 
 ## Expertensuche
 
@@ -393,10 +391,10 @@ Während der Recherche können sie beliebig viele Entitäten in die Zwischenabla
 
 Um später die gefundenen Abbildungen gesammelt herunterladen zu können, ist es wichtig die Abbildungsentitäten, die 'Medien', (nicht die Werkentitäten) in einer entsprechenden 'Eigenen Gruppe' zu speichern. Das Ablegen von Entitäten in einer 'Eigenen Gruppe' läuft über den Zwischenschritt der Speicherung in der Zwischenablage.
 Von dort können die Entitäten weiter in eine Gruppe verschoben werden. Wählen Sie dafür in der Zwischenablage sämtliche in die 'Eigene Gruppe'
-zu verschiebenden Entitäten durch ein Häkchen vor den jeweiligen Entitäten an und klicken dann im Dropdownmenü 'Aktion' die Option 'einer eigenen Gruppe hinzufügen'. Klicken Sie nun auf den ![Senden-Button](wiki/button-send.png) Button. <br/>Sie können sich, in der entsprechenden 'Eigenen Gruppe', über das "zip"-Symbol ![Zip-Button](wiki/button-zip.png) alle Abbildungen in dieser Gruppe, gesammelt in einer Zip-Datei ziehen.
+zu verschiebenden Entitäten durch ein Häkchen vor den jeweiligen Entitäten an und klicken dann im Dropdownmenü 'Aktion' die Option 'einer eigenen Gruppe hinzufügen'. Klicken Sie nun auf den ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png) Button. <br/>Sie können sich, in der entsprechenden 'Eigenen Gruppe', über das "zip"-Symbol ![Zip-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-zip.png) alle Abbildungen in dieser Gruppe, gesammelt in einer Zip-Datei ziehen.
 
 
-<br/>![Zwischenablage-Gruppe](wiki/eigene-gruppe-zfg.png)<br/>
+<br/>![Zwischenablage-Gruppe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/eigene-gruppe-zfg.png)<br/>
 *Um Entitäten einer 'Eigenen Gruppe' hinzuzufügen, ist die entsprechende Aktion in der Zwischenablage zu wählen.*
 
 
@@ -418,13 +416,13 @@ System automatisch in einer 'Eigenen Gruppe' mit dem Datum des Tages als Namen. 
 'Eigene Gruppe' kann vor dem Hochladen jedoch eine Gruppe mit einem anderen Namen für
 den entsprechenden Datensatz gewählt oder erstellt werden.
 
-<br/>![Medium-anlegen](wiki/med-an.png)<br/>
+<br/>![Medium-anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/med-an.png)<br/>
 *Die Funktion 'Medien anlegen' im Hauptfenster.*
 
 Unter 'Dateien hinzufügen' öffnet sich ein Fenster, in welchem die entsprechenden Bilddateien
-im Explorer-Verzeichnis gesucht, bzw. ausgewählt werden können. Durch einen Klick auf ![Datei-Öffnen](wiki/dat-oeff.png) erscheinen die
+im Explorer-Verzeichnis gesucht, bzw. ausgewählt werden können. Durch einen Klick auf ![Datei-Öffnen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/dat-oeff.png) erscheinen die
 Dateien in einer Liste im rechten Feld des Hauptfensters oberhalb der Optionen 'Hochladen' und 'Liste leeren'. Es können nun noch einzelne
-Dateien durch das Symbol ![X-Button](wiki/button-x.png) wieder aus der Upload-Liste entfernt werden.
+Dateien durch das Symbol ![X-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) wieder aus der Upload-Liste entfernt werden.
 
 Nach einem Klick auf 'Hochladen' gibt eine Fortschrittsanzeige den Verlauf des Uploads an. Fertig hochgeladene Dateien
 verschwinden aus der Upload-Liste und können nun
@@ -443,7 +441,7 @@ Um eine neue Entität anzulegen klicken Sie im Navigationsmenü auf 'Entität an
 und wählen Sie aus dem Dropdownmenü die gewünschte Entität. Im Hauptfenster öffnet
 sich dann die Eingabemaske. <br/>
 
-<br/>![Entität-Anlegen-Menü](wiki/ea-ent-menu.png)<br/>
+<br/>![Entität-Anlegen-Menü](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/ea-ent-menu.png)<br/>
 
 Bevor eine neue Entität angelegt wird, sollte über eine Suche geprüft werden,
 ob die Entität bereits vorhanden ist. Da die Bezeichnungen variieren können,
@@ -455,24 +453,24 @@ einer bestehenden Entität sind evtl. noch nicht alle möglichen Synonyme einget
 
 **Entität bearbeiten**<br/>
 Um eine bereits bestehende Entität zu bearbeiten klicken Sie auf der Ansichtsseite
-der Entität auf das Symbol ![Pen-Button](wiki/button-pen.png), daraufhin erscheint die Eingabemaske der Entität.
+der Entität auf das Symbol ![Pen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-pen.png), daraufhin erscheint die Eingabemaske der Entität.
 
 **Verknüpfungen erstellen**<br/>
-In der Ansicht einer Entität als Nutzer A können Sie durch Klick auf das Symbol ![Plus-Button](wiki/button-plus.png)
+In der Ansicht einer Entität als Nutzer A können Sie durch Klick auf das Symbol ![Plus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png)
 neben 'Verknüpfungen' die Maske zum Einrichten von Verknüpfungen öffnen. Unter 'Relation' wählen Sie die Art der Verknüpfung.
 Unter Ziel können Sie auf drei verschiedene Wege die Entität suchen und anwählen, welche mit der offenen Entität
 durch die neue Verknüpfung verbunden werden soll: Eine Suche nach Stichworten, eine Ansicht zuletzt angesehener Entitäten
-und eine Ansicht der zuletzt angelegten Entitäten. Weitere Eigenschaften und eine spezielle Zeitangabe zur Verknüpfung können durch Klick auf ![Hinzufügen-Button](wiki/button-hinz.png)
+und eine Ansicht der zuletzt angelegten Entitäten. Weitere Eigenschaften und eine spezielle Zeitangabe zur Verknüpfung können durch Klick auf ![Hinzufügen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-hinz.png)
 angegeben werden.
 
-<br/>![Entität-Verknüpfung](wiki/ent-bearb.png)<br/>
+<br/>![Entität-Verknüpfung](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/ent-bearb.png)<br/>
 *Eine Entität des Typs 'Werk' mit geöffneter Verknüpfungsmaske.*
 
-Die Verknüpfung wird durch ![Sichern-Button](wiki/button-sichern.png) angelegt.
+Die Verknüpfung wird durch ![Sichern-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-sichern.png) angelegt.
 
 ##  Eingabemasken der Entitätstypen
 
-<br/>![Werk-Anlegen](wiki/werk-anl.png)<br/>
+<br/>![Werk-Anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/werk-anl.png)<br/>
 *Eingabemaske zur Bearbeitung einer bereits existierenden Entität vom Typ 'Werk'.*
 
 ### Allgemeine Felder
@@ -522,10 +520,10 @@ Auftrag gerne entgegen.
 Bildstelle KGI Frankfurt*
 
 **Abbildung austauschen**<br/>
-Die Bildatei einer Abbildungsentität lässt sich auch direkt austauschen und durch eine bessere Reproduktion. Klicken Sie hierfür auf den Button ![Durchsuchen-Button](wiki/button-durchs.png) unter 'Image'.
+Die Bildatei einer Abbildungsentität lässt sich auch direkt austauschen und durch eine bessere Reproduktion. Klicken Sie hierfür auf den Button ![Durchsuchen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-durchs.png) unter 'Image'.
 Hierbei ist zu beachten, dass alle anderen Eingaben und Verknüpfungen des 'Mediums' (auch die zur Literaturvorlage!) erhalten bleiben. Verwertungsrechte und Hinweise zur Qualität müssen ggf. angepasst werden. Die Angaben bei gescannten Dias (BLT Kennung; barcode) sind beim Austausch zu löschen!
 
-<br/>![Medium-Bearbeiten](wiki/med-bearb.png)<br/>
+<br/>![Medium-Bearbeiten](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/med-bearb.png)<br/>
 *Die Eingabemaske der Entität des Typs 'Medium'. Im Feld 'Image' kann die zugehörige Abbildungsdatei ersetzt werden.*
 
 ### Werk
@@ -571,7 +569,7 @@ Mehrere Datierungsangaben werden durch mehrere (einzeln hinzugefügte) Datierung
 **Material und Technik**<br/>
 Für diese Angaben gibt es ein gemeinsames Feld. Beispiel einer Eingabe: "Öl auf Leinwand".
 
-<br/>![Werk-Bearbeitung](wiki/werk-bearb2.png)<br/>
+<br/>![Werk-Bearbeitung](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/werk-bearb2.png)<br/>
 *Ansicht der Eingabemaske zur Bearbeitung einer Entität 'Werk'.*
 
 **Weitere Eigenschaften**
@@ -637,7 +635,7 @@ Bezeichnung 'Lebensdaten' durch 'Geburtsdatum' oder 'Geburtsjahr'.
 
     * *Achtung:* Tizian und Giorgione ist keine Personengruppe! Da die Künstler namentlich bekannt sind, werden beide Künstler, bzw. die Entität "Tizian" und die Entität "Giorgione" einzeln mit dem Werk verknüpft.
 
-<br/>![Person-Eingabe](wiki/person-anl.png)<br/>
+<br/>![Person-Eingabe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/person-anl.png)<br/>
 *Die Maske zur Eingabe einer Entität 'Person'. Einige der Felder wurden automatisch ausgefüllt.*
 
 ### Literatur
@@ -660,7 +658,7 @@ Bezeichnung 'Lebensdaten' durch 'Geburtsdatum' oder 'Geburtsjahr'.
   * **Zeitschriften:** Für jeden Band wird eine eigene Entität angelegt. Im Namensfeld geben Sie den Titel der Zeitschrift, das Jahr und den Band an, ggf. auch das Heft (Titel der Zeitschrift.Band.Jahr,Heft). Der Aufsatz wird nicht extra erfasst.<br/> Bsp. "Simplicissimus.3.2008,6"
   * **mehrbändige Literatur:** Die Bandnummer wird im Titelfeld angegeben. Bsp. "AK: Bernward von Hildesheim und das Zeitalter der Ottonen, Bd. 2"
 
-<br/>![Literatur-Anlegen](wiki/lit-anleg.png)<br/>
+<br/>![Literatur-Anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/lit-anleg.png)<br/>
 *Die Eingabemaske zum Anlegen einer 'Literatur'.*
 
 ### Institution
@@ -683,7 +681,7 @@ Die Institution muss aber dennoch mit dem Ort verknüpft werden. Bsp.:
 **GND-ID**<br/>
 In das Feld 'GND-ID' wird die zugehörige Nummer der Gemeinsamen Körperschaftsdatei der DNB eingetragen.
 
-<br/>![Institution-Bearbeiten](wiki/instit-bearb.png)<br/>
+<br/>![Institution-Bearbeiten](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/instit-bearb.png)<br/>
 *Eingabemaske einer Entität 'Institution'. Die Felder bestehend aus 'P' und einer Zahl wurden nach anlegen der Entität automatisch ausgefüllt.
 Bei den Datierungsangaben wurden zwei verschiedene 'Arten der Datierung' gegeben.*
 
@@ -706,7 +704,7 @@ aus verschiedenen
 großen Sammlungen befinden, mit der öffentlich zugänglichen 'Institution' verknüpft werden. Der Name der entsprechenden Sammlung kann dann
 bei der Verknüpfung unter 'Weitere Eigenschaften' angegeben werden.
 
-<br/>![Sammlungen-Institution](wiki/sammlung-anl.png)<br/>
+<br/>![Sammlungen-Institution](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/sammlung-anl.png)<br/>
 *Bei der Entität 'Werk' kann in der Verknüpfungsmaske unter 'Weitere Eigenschaften' die Zugehörigkeit zu einer Sammlung
 innerhalb einer 'Institution' angegeben werden.*
 
@@ -723,46 +721,46 @@ Hier können Variationen und Übersetzungen eingetragen werden.
 
    Name: *Mailand*<br/> Synonyme: *Milano*
 
-<br/>![Ort-Anlegen](wiki/ort-anl.png)<br/>
+<br/>![Ort-Anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/ort-anl.png)<br/>
 *Die Eingabemaske zum Anlegen einer Entität 'Ort'.*
 
 ## Verknüpfungsschemata
 
 #### Standardverknüpfungen
-<br/>![Standardwerk](wiki/vs_standardwerk.png)
+<br/>![Standardwerk](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_standardwerk.png)
 
 #### Architektur
 * ##### Kirchenbauten
-<br/>![Kirchenbauten](wiki/vs_kirchenbauten.png)
+<br/>![Kirchenbauten](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_kirchenbauten.png)
 
 * ##### Grundrisse / Schemata
-<br/>![Grundrisse](wiki/vs_grundrisse.png)
+<br/>![Grundrisse](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_grundrisse.png)
 
 * ##### Gebäudestruktur
-<br/>![Gebäude](wiki/vs_gebaeude.png)
+<br/>![Gebäude](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_gebaeude.png)
 
 #### Besondere Werke
 * ##### Architekturfotografie
-<br/>![Architekturfotografie](wiki/vs_arch_foto.png)
+<br/>![Architekturfotografie](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_arch_foto.png)
 
 * ##### Fresken
-<br/>![Fresken](wiki/vs_fresken.png)
+<br/>![Fresken](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_fresken.png)
 
 * #### Buchmalerei, Handschriften
-<br/>![Buchmalerei](wiki/vs_buchmalerei.png)
+<br/>![Buchmalerei](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_buchmalerei.png)
 
 #### Werk-Werk-Beziehungen
 * ##### Studien, Vorzeichnungen
-<br/>![Studien-Vorzeichnungen](wiki/vs_studien.png)
+<br/>![Studien-Vorzeichnungen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_studien.png)
 
 * ##### Nachstiche, Nachzeichnungen
-<br/>![Stiche](wiki/vs_stiche.png)
+<br/>![Stiche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_stiche.png)
 
 * ##### Grafik
-<br/>![Grafik](wiki/vs_grafik.png)
+<br/>![Grafik](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_grafik.png)
 
 * ##### Vorbilder, Bildzitate
-<br/>![Vorbild](wiki/vs_vorbild.png)
+<br/>![Vorbild](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_vorbild.png)
 
 
 ## Nutzung der Zwischenablage
@@ -773,7 +771,7 @@ sondern kann auch dazu verwendet werden Operationen mit mehreren Entitäten
     Unter der Zwischenablage finden sich zwei Dropdownmenüs:
     Das Menü 'Auswahl' erlaubt es, in einem Klick ausschließlich Entitäten eines beliebigen
     Typs auszuwählen. Im Menü 'Aktion' können Sie die gewünschte Operation definieren, die sie
-    mit den ausgewählten Entitäten dürchführen möchten. Über den Befehl ![Senden-Button](wiki/button-send.png)
+    mit den ausgewählten Entitäten dürchführen möchten. Über den Befehl ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png)
     wird diese Operation dann durchgeführt. Ein Beispiel:
   * Sie haben mehrere Werke eines Künstlers angelegt. Legen Sie jedes Werk in
       die Zwischenablage. Nach dem Anlegen (oder Suchen) der Entität des Künstlers
@@ -784,7 +782,7 @@ sondern kann auch dazu verwendet werden Operationen mit mehreren Entitäten
       verknüpfen. Achten Sie allerdings darauf, dass hier nur eine Relation ausgewählt
       werden kann und diese für alle 'Werke' passen muss.
 
-<br/>![Optionen-Zwischenablage](wiki/opt-zwsal.png)<br/>
+<br/>![Optionen-Zwischenablage](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/opt-zwsal.png)<br/>
 *Entitäten, welche in der 'Zwischenablage' gespeichert sind, können in Gruppen mit einer anderen Entität verknüpft werden.*
 
 Des Weiteren besteht über die Zwischenablage die Möglichkeit, Entitäten, welche versehentlich mehrfach zu
