@@ -1,43 +1,5 @@
 # **Leitfaden ConedaKOR**
 
-# Inhalt
-
-**Grundlagen**<br/>
-
-**Benutzeroberfläche**
-* *Navigationsmenü*
-  * Nutzer A und B
-  * Nutzer B
-* *Hauptfenster*
-  * Entitätsansicht
-  * Zwischenablage
-  * Suche
-  * Gruppen
-* *Allgemeine Symbole*<br/>
-
-**Bildrecherche**
-* *Einfache Suche*
-* *Navigieren durch das System*
-* *Expertensuche*
-* *Ordnen und Speichern der Ergebnisse*<br/>
-
-**Eingabe**
-* *Bilddatei Hochladen*
-* *Entitäten und Verknüpfungen*
-* *Eingabemasken der Entitätstypen*
-  * Allgemeine Felder
-  * Medium
-  * Werk
-  * Person
-  * Literatur
-  * Institution
-  * Ort
-* *Verknüpfungsschemata*
-* *Nutzung der Zwischenablage*<br/>
-
-----
-
-
 # Grundlagen
 
 Die Datenbank ConedaKOR dient vorrangig der Bereitstellung von
