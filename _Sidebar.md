@@ -1,5 +1,5 @@
 * [Grundlagen](#grundlagen)
 * [Benutzeroberfläche](#benutzeroberfläche)
   * [Navigationsmenü](#navigationsmenü)
-  * [Hauptfenster](#hauptfenster)
+  * [Hauptfenster](#das-hauptfenster)
     * [Entitätsansicht](#entitätsansicht)
