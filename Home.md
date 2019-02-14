@@ -119,7 +119,7 @@ Sitzungsbereich aufklappen.
 <br/>**Expertensuche** Die erweiterte Suchmaske dient spezielleren Suchanfragen.
 
 **Globale Gruppen** Globale Gruppen sind von allen Benutzern zugänglich. Abbildungen, die für Veranstaltungen eingegeben werden, können unter einer globalen Gruppe zusammengefasst werden.
-<br/>**Eigene Gruppen** Persönliche Zusammenstellungen von Entitäten können als eigene Gruppe gespeichert werden. Beim Dateiupload legt das System eine 'Eigene Gruppe' mit den hochgeladenen Abbildungen an. Auf der Uploadseite kann sowohl der Name eingegeben (standardmäig das aktuelle Datum) als eine Freigabe (als Freigegebene Gruppe) erteilt werden.
+<br/>**Eigene Gruppen** Persönliche Zusammenstellungen von Entitäten können als eigene Gruppe gespeichert werden. Beim Dateiupload legt das System eine 'Eigene Gruppe' mit den hochgeladenen Abbildungen an. Auf der Uploadseite kann sowohl der Name eingegeben (standardmäig das aktuelle Datum) als auch eine Freigabe (als Freigegebene Gruppe) erteilt werden.
 <br/>**Freigegebene Gruppen** Eigene Gruppen können freigegeben werden und so anderen Benutzern in KOR zugänglich gemacht werden. Insbesondere beim gemeinsamen Arbeiten bei der Dateneingabe empfiehlt sich die Nutzung einer freigegebenen Gruppe.
 <br/>**Veröffentlichte Gruppen** Eine Gruppe kann für eine bestimmte Zeit 'veröffentlicht' werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
 
@@ -139,7 +139,7 @@ Sitzungsbereich aufklappen.
 *Startseite der Datenbank nach Anmeldung als Nutzer A.*
 
 ### Sitzungsbereich<br/>
-Rechts oben befindet sich der Button für den Sitzungsbereich. Über einen Klick lässt er sich auf- und wieder zuklappen. Im Sitzungsbereich werden die letzten 5 Entitäten aufgelistet, die man zuletzt als 'Aktuelle Entität' markiert hatte. Ein Klick auf eine der Entitäten im Sitzungsbereich markiert die gewählte Entität wieder als 'Aktuelle Entität' (man gelangt jedoch nicht zur Ansichtsseite der Entität). Der Sitzungsbereich lässt sich vor allem für folgende Möglichkeiten nutzen:
+Rechts oben befindet sich der Button für den Sitzungsbereich. Über einen Klick lässt er sich auf- und wieder zuklappen. Im Sitzungsbereich werden die letzten 5 Entitäten aufgelistet, die man zuletzt als 'Aktuelle Entität' markiert hat. Ein Klick auf eine der Entitäten im Sitzungsbereich markiert die gewählte Entität wieder als 'Aktuelle Entität' (man gelangt jedoch nicht zur Ansichtsseite der Entität). Der Sitzungsbereich lässt sich vor allem für folgende Möglichkeiten nutzen:
   * Für den Fall, dass Sie versehentlich eine andere Entität als 'Aktuelle Entität' markiert haben, lässt sich dieser Fehler schnell im Sitzungsbereich über einen Klick auf die vorherige Entität beheben, ohne dass die gewünschte Entität neu wieder gesucht werden muss.
   * Wenn Sie wissen, dass Sie eine Entität in einem späteren Arbeitsvorgang als 'Aktuelle Entität' benötigen, können Sie diese gleich markieren und wieder zurückwechseln. So landet die Entität automatisch im Sitzungsbereich und ist in dem späteren Vorgang schnell abrufbar.
 
@@ -227,7 +227,6 @@ Entitäten und Verknüpfungen.
 Die Einfache Suche ist eine Ein-Feld-Suche. Das System sucht nach Übereinstimmungen
 der Suchbegriffe im Namen einer Entität und in den Namen der verknüpften Entitäten.
 
-
 Im Suchfeld können beliebig viele Begriffe kombiniert werden.
 Bereits bei der Eingabe des Suchbegriffs wird im Feld darunter dessen Trefferanzahl angezeigt. Jeder gewählte Begriff kann über das ![X-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) auch wieder entfernt werden, um die Suche zu modifizieren.
 Mit dem Befehl 'zurücksetzen' startet eine neue Suchanfrage. Über das Menüfeld 'Entitätstyp' lässt sich die Ergebnisliste auf einen bestimmten Typ einschränken. Dies bezieht sich nicht auf die Suchbegriffe, sondern dient nur als Filter für die Suchergebnisse.
@@ -278,7 +277,7 @@ Die 'Medien' selbst sind nicht eigenständig, sondern über mit ihnen verknüpft
 *In den Suchergebnissen angezeigten Entitäten zugehörige Abbildungen - 'Medien' - (siehe Markierung) dienen als direkter Link zu der jeweiligen Bilddatei, nicht zu der entsprechend als Suchergebnis gelisteten Entität.*
 
 **Entitätsnummer**<br/>
-KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des 'Mediums' angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zur entsprechenden Entität ohne die Suchmaske bemühen zu müssen.
+KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des 'Mediums' angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zur entsprechenden Entität ohne die Suchmaske bemühen zu müssen.
 
 **UUID**<br/>
 Die UUID ist eine automatisch generierte Zeichenfolge, welche die Entität eindeutig identifiziert. Diese wird einmalig vergeben und bleibt persistent, die Entität lässt sich also unabhängig von Veränderungen in Titel/Name und Entitätsnummer über die UUID immer finden. Die UUID wird auf der Entitätsseite unter den Stammdaten aufgeführt. Die UUID lässt sich über die Einfache Suche und die Expertensuche eingeben (suchen).
@@ -540,7 +539,7 @@ Für diese Angaben gibt es ein gemeinsames Feld. Beispiel einer Eingabe: "Öl au
   * Bezeichner: *Aufbewahrungsort*
   * Wert: *Privatbesitz, Frankreich*
 
-**Zuordnungen, Nachahmungen**<br/> Die früheren Bezeichnungen im Namensfeld „nach Dürer, Albrecht“ oder werden nicht als Personen-Entität angelegt. Sofern das genaue Bezugswerk nicht exisiert (ansonsten wird eine Werk-Werk-Beziehung angelegt), wird die Zuordnung zu der Künstlerperson wird mit einer Speziellen Eigenschaft angegeben.
+**Zuordnungen, Nachahmungen**<br/> Die früheren Bezeichnungen im Namensfeld „nach Dürer, Albrecht“ oder werden nicht als Personen-Entität angelegt. Sofern das genaue Bezugswerk nicht existiert (ansonsten wird eine Werk-Werk-Beziehung angelegt), wird die Zuordnung zu der Künstlerperson mit einer Speziellen Eigenschaft angegeben.
   * Bezeichner: *Nach*
   * Wert: *Dürer*
 
