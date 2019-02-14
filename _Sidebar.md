@@ -27,9 +27,9 @@
     * [Ort](#ort)
   * [Verknüpfungsschemata](#verknüpfungsschemata)
   * [Nutzung der Zwischenablage](#nutzung-der-zwischenablage)
-* [Administration]
+* [Administration](#administration)
   * [Allgemein](#allgemein)
-  * [Relationen])(#relationen)
+  * [Relationen](#relationen)
   * [Entitätstypen](#entitätstypen)
     * [Felder definieren](#felder-definieren)
     * [Generatoren definieren](#generatoren-definieren)
