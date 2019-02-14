@@ -749,3 +749,224 @@ sondern kann auch dazu verwendet werden Operationen mit mehreren Entitäten
 Des Weiteren besteht über die Zwischenablage die Möglichkeit, Entitäten, welche versehentlich mehrfach zu
 dem selben Gegenstand angelegt wurden, zu einer einzigen Entität zusammenzuführen. Diese Operation
 nennt sich 'verschmelzen'.
+
+# Administration
+
+Mit den Benutzerrechten `Verwaltung von globalen Gruppen`, `Anlegen und ändern von Relationen`, `Verwaltung von Entitätstypen` und `Admin` werden der Navigationspunkt "Administration" und je nach konkretem Benutzerrecht weitere Unterpunkte sichtbar. Hierüber lässt sich das generelle Verhalten von ConedaKOR aber auch das Schema der verfügbaren Entitätstypen und Relationen festlegen
+
+## Allgemein
+
+Die Einstellungen sind in vier Kategorien eingeteilt:
+
+Unter **Seitenbetreiber** finden sich Optionen zum Branding der Installation:
+
+* _Name_: Der Name der Institution oder Person, die für diese Installation und
+  deren Inhalte verantwortlich ist
+* _Mailadresse_: Diese Adresse wird vom System als Absenderadresse verwendet und
+  dient außerdem als Zieladresse für den Navigationspunkt "Einen Fehler melden"
+* _Text für die Nutzungsbedingungen_ legt den Inhalt der Seite fest, die über
+  den Navigationspunkt "Nutzungsbedingungen" erreichbar ist
+* _Text für das Impressum_ legt den Inhalt der Seite fest, die über
+  den Navigationspunkt "Impressum / Datenschutzerklärung" erreichbar ist
+
+Unter **Server** muss die exakte Url angegeben werden, unter der diese
+Installation betrieben wird:
+
+* für _Protokoll_ ist zwischen `http` und `https` zu wählen
+* _Server_ entspricht dem DNS Namen der Installation
+* der _Port_ ergibt sich üblicherweise aus dem Protokoll (`http -> 80`,
+ `https -> 443`), davon kann aber auch abgewichen werden
+
+Unter *Anwendung* kann das Verhalten von ConedaKOR angepasst werden:
+
+* die _Voreingestellte Sprache_ wird für Besucher ohne Anmeldung und neue
+  Benutzer angewendet
+* nach erfolgreicher Anmeldung wird der Benutzer auf die
+  _Standardseite nach dem Login_ weitergeleitet. Der Benutzer hat in seinen
+  Profileinstellungen die Möglichkeit dies zu ändern
+* _Maximale Größe für Download von Gruppen im Vordergrund in MB_: Gruppen aller
+  Art lassen sich als Zip-Datei herunterladen. Erreicht die voraussichtliche
+  größe der Datei diesen Wert, so wird sie im Hintergrund erzeugt und der
+  Benutzer erhält eine Mail, wenn sie bereit steht.
+* die _Maximale Dateigröße für Uploads_ legt fest, welche Größe hochgeladene
+  Medien maximal haben dürfen
+* über _Anzahl der vorgehaltenen aktuellen Entitäten_ kann die Länge der Historie
+  der aktuellen Entitäten im Sitzungsbereich angepasst werden
+* _Primäre Verknüpfungen_ und _Sekundäre Verknüpfungen_ bilden gemeinsam die
+  Beschriftung von Medien in Galerie-Ansichten (etwa unter "Neue Einträge"). Die
+  über diese Relationen Verknüpften Entitäten werden unter dem Medium angezeigt
+* über _Titel der Willkommensseite_ und _Text der Willkommensseite_ lässt sich
+  der Begrüßungstext der Willkommensseite ändern
+
+Unter *Hilfe* kann für einzelne Seiten von ConedaKOR individuelle Hilfetexte
+eingebunden werden. Diese Hilfe ist dann für Benutzer über das Fragezeichen in der
+oberen rechten Ecke erreichbar.
+
+* wenn _Genereller Hilftetext (/static/help)_ befüllt wird, wird ein
+  zusätzlicher Navigationspunkt "Hilfe" eingeblendet, der zu einer Seite mit
+  diesem Inhalt führt
+* die anderen Punkte sind sind nach der jeweiligen Seite benannt
+
+## Relationen
+
+Hier lassen sich die verfügbaren Relationen anlegen und verwalten.
+
+Über
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif)
+kann eine weitere Relation angelegt werden, über
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) kann eine Relation bearbeitet und mit
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif)
+kann sie gelöscht werden.
+
+Eine Relation legt jeweils einen _Namen_ und die entsprechende _Umkehrung_ fest,
+also beispielsweise "hat geschaffen" und "wurde geschaffen von" sowie die beiden
+Entitätstypen auf der jeweiligen Seite der Relation, in diesem Beispiel
+vielleicht "Person" und "Werk". Wenn mehrere Entitätstypen auf einer der beiden
+Seiten einsetzbar sein sollen, müssen mehrere, gleichnamige Relationen angelegt
+werden.
+
+## Entitätstypen
+
+Hier lassen sich die verfügbaren Entitätstypen anlegen und verwalten.
+
+Analog zum vorherigen Abschnitt, können neue Entitätstypen über
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif)
+angelegt werden, über
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) kann ein Typ bearbeitet und mit
+![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif)
+kann er gelöscht werden. Mit
+![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif)
+lassen sich für einen Typ spezielle [Felder definieren](#felder-definieren)
+und mit
+![Globe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/globe.gif)
+können [HTML-Generatoren](#generatoren-definieren) angelegt werden.
+
+Der Medium-Typ ist Bestandteil jeder ConedaKOR Installation und kann nicht
+gelöscht werden.
+
+Ein Entitätstyp legt jeweils einen _Name_ und einen _Name im Plural_ fest. Die
+_Beschreibung_ ist optional und dient nur der Orientierung des Admins. Über
+_Tagging_ lässt sich festlegen, ob der Entitätstyp über ein spezielles Recht von
+Benutzern getaggt werden können. Hierzu sind dann keine Rechte zum Bearbeiten
+notwendig. Weiterhin können die _Voreingestellte Bezeichnung für Datierungen_
+und die Feldbeschriftungen für den Namen und den eindeutigen Namen der Entitäten
+gesetzt werden.
+
+### Felder definieren
+
+Für einen Entitätstyp lassen sich beliebig viele Felder anlegen, die dann im
+Formular beim Anlegen und Ändern von zugehörigen Entitäten sichtbar werden.
+
+Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
+und
+![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
+
+Die Felder haben einen _Typ_, der einschränkt, welche Werte später bei der
+Eingabe zugelassen werden. Im Fall von "Regex" kann in einem zusätzlichen Feld
+der [Reguläre Ausdruck](https://rubular.com/) zur Validierung angegeben werden.
+"String" validiert die Eingabe nicht.
+
+Der _Name_ des Feldes muss aus Kleinbuchstaben und Unterstrichen gebildet
+werden. Über _Attributname bei Entität_, _Anzeige im Bearbeitenformular_ und
+_Anzeige im Suchformular_ kann die Anzeige des Feldnamens auf der Entitätsseite,
+dem Bearbeitenformular und dem Suchfulmar angepasst werden. Ist _Bei Entität
+anzeigen_ nicht angewählt, wird das Feld und der Wert nicht auf der
+Entitätsseite angezeigt. Das Feld wird dort ohnehin nur angezeigt, wenn ein Wert
+dafür bei der jeweilige Entität eingegeben worden ist. Ein Feld kann als
+_Identifier_ gekennzeichnet werden, wodurch Entitäten mit dem jeweiligen
+Feldwert über `/resolve/<Feldname>/<Feldwert>` auflösbar sind: Eine Entität
+"Leonardo" vom Typ "Person" mit Identifier-Feld "gnd_id" und Wert "118640445"
+wäre beispielsweise über `/resolve/gnd_id/118640445` auffindbar.
+
+### Generatoren definieren
+
+Generatoren sind eine Möglichkeit, die Werte der Entitäten in Links und andere
+HTML-Snippets umzuwandeln. Damit ist es etwa möglich, den Wert im Feld "gnd_id"
+als Link zum jeweiligen Eintrag bei der Deutschen Nationalbibliothek anzuzeigen,
+zum Beispiel `http://d-nb.info/gnd/118640445`.
+
+Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
+und
+![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
+
+Ein Generator besteht aus einem _Name_, der wieder aus Kleinbuchstaben und Unterstrichen bestehen muss und einer _Generatorvorschrift_. Hier wird eine HTML-Vorlage angegeben, die mit Platzhaltern versehen werden kann. Um bei obigem Beispiel zu bleiben:
+
+```html
+<a
+  ng-if="entity.dataset.gnd_id"
+  href='http://d-nb.info/gnd/{{entity.dataset.gnd_id}}'
+  target='_blank'
+>» Gemeinsame Normdatei</a>
+```
+
+Mit ``{{entity.dataset.<Feldname>}}`` kann also ein spezieller Feldwert
+eingesetzt werden. Das HTML-Attribut ``ng-if`` prüft zunächst, ob der Feldwert
+gesetzt ist und blendet das `a`-Element sonst aus.
+
+## Sammlungen
+
+Über diesen Navigationspunkt lassen sich Sammlungen bearbeiten. Sammlungen sind
+als Instrument zur Rechteverwaltung gedacht. Es ist in den meisten Fällen nicht
+sinnvoll, darüber semantische Kategorisierungen vorzunehmen.
+
+Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
+und
+![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
+Über
+![Arrows right](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/arrows_right.gif)
+lassen sich die Entitäten einer Sammlung in eine andere verschieben.
+
+Für eine Sammlung muss ein eindeutiger _Name_ angegeben werden. Für jede
+Tätigkeit können dann eine oder mehrere Benutzergruppen angegeben werden, deren
+Benutzer dazu berechtigt sein sollen. So lassen sich die Berechtigungen für das
+_Anzeigen_, _Bearbeten_, _Erstellen_ und _Löschen_ einschränken. Für das Anlegen
+und Bearbeiten von Verknüpfungen muss der Benutzer berechtigt sein, zumindest
+beide Entitäten anzuzeigen und eine von beiden zu bearbeiten. Über _Originale herunterladen_ kann das Herunterladen der hochgeladenen Medien in Original-Form erlaubt werden. Mit _Tagging_ können Benutzer Entitäten verschlagworten, für die sie keine Bearbeitenrechte haben.
+
+## Benutzergruppen
+
+Hier lassen sich die oben schon erwähnten Benutzergruppen definieren. Ein
+Beutzer kann in mehreren Gruppen sein.
+
+Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
+und
+![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
+
+Eine Benutzergruppe legt einen _Name_ und eine optionale _Beschreibung_ fest.
+
+## Benutzerverwaltung
+
+Die Benutzerverwaltung erlaubt das Verwalten der Benutzer, die sich an dieser
+Installation anmelden können. Benutzerkonten können nach bestimmter zeit
+auslaufen.
+
+Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
+und
+![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
+Zusätzlich lassen sich über
+![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif)
+die Anmeldeversuche des Benutzers zurücksetzen. Nach Klick auf
+![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/reset_password.gif)
+wird für den Benutzer das Passwort neu generiert und ihm per Mail zugestellt.
+
+Für ein Benutzerkonto wird ein _Benutzername_ sowie eine Mail-Adresse zwingend
+festgelegt. Der _Vollständige Name_ kann optional für eine bessere Anzeige auf
+Entitätsseiten und zur besseren Übersicht angebeben werden. Wenn _Eigene
+Sammlung_ angewählt ist, hat der Benutzer exklusiven Zugriff auf eine
+persönliche Sammlung (Die Berechtigungen dazu können über den Navigationspunkt
+"Sammlungen" gesetzt werden). Über _Aktivierung_ kann optional eine Laufzeit des
+Kontos festgelegt werden. Nach dem Ablaufen, müssen Benutzer manuell erneuert
+werden. Über die _Gruppenzugehörigkeit_ wird der Benutzer einer oder mehreren
+Benutzergruppen zugeordnet. Zuletzt lassen sich für den jeweiligen Benutzer
+administrative Rollen angeben, wodurch Zugriff auf den Navigationspunkt
+"Administration" gewährt wird.
