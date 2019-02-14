@@ -21,7 +21,7 @@
     * [Allgemeine Felder](#allgemeine-felder)
     * [Medium](#medium)
     * [Werk](#werk)
-    * [Person](#person)
+    * [Person](#person--personengruppe)
     * [Literatur](#literatur)
     * [Institution](#institution)
     * [Ort](#ort)
