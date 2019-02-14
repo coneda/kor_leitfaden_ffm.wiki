@@ -27,3 +27,12 @@
     * [Ort](#ort)
   * [Verknüpfungsschemata](#verknüpfungsschemata)
   * [Nutzung der Zwischenablage](#nutzung-der-zwischenablage)
+* [Administration]
+  * [Allgemein](#allgemein)
+  * [Relationen])(#relationen)
+  * [Entitätstypen](#entitätstypen)
+    * [Felder definieren](#felder-definieren)
+    * [Generatoren definieren](#generatoren-definieren)
+  * [Sammlungen](#sammlungen)
+  * [Benutzergruppen](#benutzergruppen)
+  * [Benutzerverwaltung]
