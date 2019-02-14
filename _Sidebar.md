@@ -35,4 +35,4 @@
     * [Generatoren definieren](#generatoren-definieren)
   * [Sammlungen](#sammlungen)
   * [Benutzergruppen](#benutzergruppen)
-  * [Benutzerverwaltung]
+  * [Benutzerverwaltung](#benutzerverwaltung)
