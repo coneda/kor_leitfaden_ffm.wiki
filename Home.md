@@ -65,7 +65,7 @@ wissenschaftlicher, kunsthistorischer Arbeit (Werk/Original,
 Abbildung/Reproduktion, Künstler, Aufbewahrungsort, Literatur, etc.).
 Die wichtigsten in ConedaKOR
 vorhandenen Entitätstypen sind: 'Werk', 'Medium', 'Person', 'Institution', 'Ort'
-und 'Literatur'. Seltener finden auch die Entitätstypen 'Ausstellung', 'Personengruppe' und 'Text'.<br/>
+und 'Literatur'. Seltener finden sich auch die Entitätstypen 'Ausstellung', 'Personengruppe' und 'Text'.<br/>
 Die Entitäten sind die Träger von Informationen.
 Diese Informationen werden auf zweierlei Art und Weise angezeigt: 1. In
 jeweils der einzelnen Entität eigenen Metadaten und 2. Verknüpfungen mit
@@ -112,7 +112,7 @@ Sitzungsbereich aufklappen.
 #### Für Nutzer A und B sichtbar:
 
 **Profil bearbeiten** Hier können die Benutzerinformationen (Email, Passwort, etc.) angepasst werden.
-<br/>**Zwischenablage** In der Zwischenablage kann man Entitäten zwischenspeichern um sie leichter wiederzufinden. Die Zwischenablage dient besonders auch als "Zwischenstation" für sämtliche Aktionen, in denen mehrer Entitäten gesammelt be- und verarbeitet werden können.
+<br/>**Zwischenablage** In der Zwischenablage kann man Entitäten zwischenspeichern, um sie leichter wiederzufinden. Die Zwischenablage dient besonders auch als "Zwischenstation" für sämtliche Aktionen, in denen mehrer Entitäten gesammelt be- und verarbeitet werden können.
 
 **Neue Einträge** Hier besteht Zugriff zu den zuletzt in die Datenbank hochgeladenen Abbildungen.
 <br/>**Einfache Suche** Hier befindet sich die Ein-Feld-Suchmaske.
@@ -284,11 +284,11 @@ Die UUID ist eine automatisch generierte Zeichenfolge, welche die Entität einde
 
 ## Navigieren durch das System
 
-Das System und die Oberfläche von KOR ist darauf ausgelgt, dass sich der Benutzer
+Das System und die Oberfläche von KOR ist darauf ausgelegt, dass sich der Benutzer
 innerhalb des Systems, d.h. von Entität zu Entität, frei bewegen kann. Die
 Verknüpfungen dienen dabei als Pfade über die man zu den anderen Entitäten gelangt.
 Auf jeder Entitätsseite sehen Sie eine Übersicht über alle Verknüpfungen zu anderen
-Entitäten im System. Über einen Klick auf die jeweilige Entität gelangen zur
+Entitäten im System. Über einen Klick auf die jeweilige Entität gelangen Sie zur
 Ansichtseite dieser Entität und sehen wiederum weitere Verknüpfungen.
 
 Die Verknüpfungen bieten neben der reinen Information auch bei der Bildrecherche eine Alternative zu einer Suchanfrage über das Suchmenü. So können bspw. auf der Entitätsseite eines Künstlers alle mit dieser Person verknüpften Werke inklusive der zugehörigen Abbildungen angezeigt werden.
@@ -301,7 +301,7 @@ Die Verknüpfungen bieten neben der reinen Information auch bei der Bildrecherch
 Bei der Expertensuche können sie genau definieren, welche Verbindung zwischen
 den Suchbegriffen stehen soll. Die Expertensuche bietet zunächst die
 Möglichkeit nach einer bestimmten Entität zu suchen und diese u.a. über eine
-Datierung zu definieren. Durch die Ergänzung von 'weiteren Kriterien' die
+Datierung zu definieren. Durch die Ergänzung von 'weiteren Kriterien' können Sie die
 Suchanfrage über bestimmte Relationen zu anderen Suchbegriffen spezifizieren.
 Bei einer Suche mit weiteren Kriterien kann die obere Suchmaske auch leer
 gelassen werden und die Anfrage ausschließlich über die verknüpften Entitäten
@@ -314,7 +314,7 @@ modifizieren.
   ### Beispiele für Suchstrategien
 
 * *Alle Werke eines bestimmten Künstlers:* <br/>Methode: Navigation
-<br/>Über die Suche (Einfach, Experten oder Galerie) die Person-Entität des Künstlers
+<br/>Über die Suche (Einfach oder Experten) die Person-Entität des Künstlers
 finden und auf der Entitätsseite des Künstlers die Werke durchsehen.
 
 * *Ein bestimmtes Werk eines bestimmten Künstlers:*
@@ -389,7 +389,7 @@ Nach einem Klick auf 'Hochladen' gibt eine Fortschrittsanzeige den Verlauf des U
 verschwinden aus der Upload-Liste und können nun
 nun unter 'Neue Einträge' gefunden werden.
 Ist eine 'Aktuelle
-Entität' ausgewählt werden die Abbildungen beim Hochladen direkt mit der
+Entität' ausgewählt, werden die Abbildungen beim Hochladen direkt mit der
 gewählten Entität verknüpft. Da in der Regel mehrere aus einer Literaturvorlage neu digital reproduzierten
 Abbildungen zusammen (in einem Arbeitsschritt) in die Datenbank geladen werden, empfiehlt es sich,
 vor dem Hochladen die entsprechende Literatur ggf. neu anzulegen und als 'Aktuelle Entität' zu markieren.
@@ -419,7 +419,7 @@ der Entität auf das Symbol ![Pen-Button](https://raw.githubusercontent.com/cone
 **Verknüpfungen erstellen**<br/>
 In der Ansicht einer Entität als Nutzer A können Sie durch Klick auf das Symbol ![Plus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png)
 neben 'Verknüpfungen' die Maske zum Einrichten von Verknüpfungen öffnen. Unter 'Relation' wählen Sie die Art der Verknüpfung.
-Unter Ziel können Sie auf drei verschiedene Wege die Entität suchen und anwählen, welche mit der offenen Entität
+Unter Ziel können Sie auf drei verschiedenen Wegen die Entität suchen und anwählen, welche mit der offenen Entität
 durch die neue Verknüpfung verbunden werden soll: Eine Suche nach Stichworten, eine Ansicht zuletzt angesehener Entitäten
 und eine Ansicht der zuletzt angelegten Entitäten. Weitere Eigenschaften und eine spezielle Zeitangabe zur Verknüpfung können durch Klick auf ![Hinzufügen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-hinz.png)
 angegeben werden.
@@ -481,7 +481,7 @@ Auftrag gerne entgegen.
 Bildstelle KGI Frankfurt*
 
 **Abbildung austauschen**<br/>
-Die Bildatei einer Abbildungsentität lässt sich auch direkt austauschen und durch eine bessere Reproduktion. Klicken Sie hierfür auf den Button ![Durchsuchen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-durchs.png) unter 'Image'.
+Die Bildatei einer Abbildungsentität lässt sich auch direkt austauschen und durch eine bessere Reproduktion ersetzen. Klicken Sie hierfür auf den Button ![Durchsuchen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-durchs.png) unter 'Image'.
 Hierbei ist zu beachten, dass alle anderen Eingaben und Verknüpfungen des 'Mediums' (auch die zur Literaturvorlage!) erhalten bleiben. Verwertungsrechte und Hinweise zur Qualität müssen ggf. angepasst werden. Die Angaben bei gescannten Dias (BLT Kennung; barcode) sind beim Austausch zu löschen!
 
 <br/>![Medium-Bearbeiten](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/med-bearb.png)<br/>
@@ -504,7 +504,7 @@ Ist ein Werk mit **"Ohne Titel"** (oder "O.T.", "untitled", etc.) bezeichnet, ve
 * **Ohne Titel (Bezeichnung, Nachname des Künstlers, Ort)**<br/> Ohne Titel (Fahrrad, Slominski, Frankfurt am Main)
 
 **Maße**<br/>
-Die Maße eines Werks werden bei Bildern in *Höhe x Breite*, bei Skulpturen *Länge x Höhe x Breite*, in anderen Fällen ggf. *Durchmesser*
+Die Maße eines Werks werden bei Bildern in *Höhe x Breite*, bei Skulpturen *Länge x Höhe x Breite* angegeben, in anderen Fällen ggf. *Durchmesser*,
 bei einigen Werken auch *Gewichtsangaben*.
 
 **Datierungsangaben**<br/>
@@ -539,7 +539,7 @@ Für diese Angaben gibt es ein gemeinsames Feld. Beispiel einer Eingabe: "Öl au
   * Bezeichner: *Aufbewahrungsort*
   * Wert: *Privatbesitz, Frankreich*
 
-**Zuordnungen, Nachahmungen**<br/> Die früheren Bezeichnungen im Namensfeld „nach Dürer, Albrecht“ oder werden nicht als Personen-Entität angelegt. Sofern das genaue Bezugswerk nicht existiert (ansonsten wird eine Werk-Werk-Beziehung angelegt), wird die Zuordnung zu der Künstlerperson mit einer Speziellen Eigenschaft angegeben.
+**Zuordnungen, Nachahmungen**<br/> Bezeichnungen wie „nach Dürer, Albrecht“ werden nicht als Personen-Entität angelegt. Sofern das genaue Bezugswerk nicht existiert (ansonsten wird eine Werk-Werk-Beziehung angelegt), wird die Zuordnung zu der Künstlerperson mit einer Speziellen Eigenschaft angegeben.
   * Bezeichner: *Nach*
   * Wert: *Dürer*
 
