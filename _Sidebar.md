@@ -1,6 +1,6 @@
 * [Grundlagen](#grundlagen)
-  * [System](##system)
-  * [Nutzer](##nutzer)
+  * [System](#system)
+  * [Nutzer](#nutzer)
 * [Benutzeroberfläche](#benutzeroberfläche)
   * [Navigationsmenü](#das-navigationsmenü)
     * [Nutzer A, B und C](#für-nutzer-a-b-und-c-sichtbar)
