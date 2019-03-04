@@ -49,7 +49,7 @@ sind. So entsteht ein Geflecht aus Beziehungen zwischen den einzelnen
 Entitäten, das nicht nur mehr Informationen zur einzelnen Entität liefert,
 sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht.
 
-**Nutzer**<br/>
+## **Nutzer**
 Es lassen sich für ConedaKOR drei Arten von Nutzern ausmachen,
 die mit der Datenbank arbeiten: <br/>
 A. Nutzer, welche ihre Recherche auf ConedaKOR stützen
