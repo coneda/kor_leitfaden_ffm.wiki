@@ -1,7 +1,7 @@
 * [Grundlagen](#grundlagen)
 * [Benutzeroberfläche](#benutzeroberfläche)
   * [Navigationsmenü](#das-navigationsmenü)
-    * [Nutzer A und B](#für-nutzer-a-b-und c-sichtbar)
+    * [Nutzer A und B](#für-nutzer-a-b-und-c-sichtbar)
     * [Nutzer A](#nur-für-nutzer-a-sichtbar)
   * [Hauptfenster](#das-hauptfenster)
     * [Entitätsansicht](#entitätsansicht)
