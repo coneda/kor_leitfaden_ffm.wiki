@@ -89,7 +89,7 @@ Sitzungsbereich aufklappen.
 **Gruppen**
 <br/>
 * **Globale** Globale Gruppen sind von allen Benutzern zugänglich. Abbildungen, die für Veranstaltungen eingegeben werden, können unter einer globalen Gruppe zusammengefasst werden.
-* **Eigene** Persönliche Zusammenstellungen von Entitäten können als eigene Gruppe gespeichert werden. Beim Dateiupload legt das System eine 'Eigene Gruppe' mit den hochgeladenen Abbildungen an. Auf der Uploadseite kann sowohl der Name eingegeben (standardmäig das aktuelle Datum) als auch eine Freigabe (als Freigegebene Gruppe) erteilt werden.
+* **Eigene** Persönliche Zusammenstellungen von Entitäten können als eigene Gruppe gespeichert werden. Beim Dateiupload legt das System eine ‚Eigene Gruppe‘ mit den hochgeladenen Abbildungen an. Auf der Uploadseite kann sowohl der Name eingegeben (standardmäig das aktuelle Datum) als auch eine Freigabe (als Freigegebene Gruppe) erteilt werden.
 * **Freigegebene** Eigene Gruppen können freigegeben werden und so anderen Benutzern in KOR zugänglich gemacht werden. Insbesondere beim gemeinsamen Arbeiten bei der Dateneingabe empfiehlt sich die Nutzung einer freigegebenen Gruppe.
 * **Veröffentlichte** Eine Gruppe kann für eine bestimmte Zeit ‚veröffentlicht‘ werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
 
@@ -108,22 +108,22 @@ Sitzungsbereich aufklappen.
 *Startseite der Datenbank nach Anmeldung als Nutzer B.*
 
 ### Sitzungsbereich<br/> [Nur bis Version 3.0.0]
-Rechts oben befindet sich der Button für den Sitzungsbereich. Über einen Klick lässt er sich auf- und wieder zuklappen. Im Sitzungsbereich werden die letzten 5 Entitäten aufgelistet, die man zuletzt als 'Aktuelle Entität' markiert hat. Ein Klick auf eine der Entitäten im Sitzungsbereich markiert die gewählte Entität wieder als 'Aktuelle Entität' (man gelangt jedoch nicht zur Ansichtsseite der Entität). Der Sitzungsbereich lässt sich vor allem für folgende Möglichkeiten nutzen:
-  * Für den Fall, dass Sie versehentlich eine andere Entität als 'Aktuelle Entität' markiert haben, lässt sich dieser Fehler schnell im Sitzungsbereich über einen Klick auf die vorherige Entität beheben, ohne dass die gewünschte Entität neu wieder gesucht werden muss.
-  * Wenn Sie wissen, dass Sie eine Entität in einem späteren Arbeitsvorgang als 'Aktuelle Entität' benötigen, können Sie diese gleich markieren und wieder zurückwechseln. So landet die Entität automatisch im Sitzungsbereich und ist in dem späteren Vorgang schnell abrufbar.
+Rechts oben befindet sich der Button für den Sitzungsbereich. Über einen Klick lässt er sich auf- und wieder zuklappen. Im Sitzungsbereich werden die letzten 5 Entitäten aufgelistet, die man zuletzt als ‚Aktuelle Entität‘ markiert hat. Ein Klick auf eine der Entitäten im Sitzungsbereich markiert die gewählte Entität wieder als ‚Aktuelle Entität‘ (man gelangt jedoch nicht zur Ansichtsseite der Entität). Der Sitzungsbereich lässt sich vor allem für folgende Möglichkeiten nutzen:
+  * Für den Fall, dass Sie versehentlich eine andere Entität als ‚Aktuelle Entität‘ markiert haben, lässt sich dieser Fehler schnell im Sitzungsbereich über einen Klick auf die vorherige Entität beheben, ohne dass die gewünschte Entität neu wieder gesucht werden muss.
+  * Wenn Sie wissen, dass Sie eine Entität in einem späteren Arbeitsvorgang als ‚Aktuelle Entität‘ benötigen, können Sie diese gleich markieren und wieder zurückwechseln. So landet die Entität automatisch im Sitzungsbereich und ist in dem späteren Vorgang schnell abrufbar.
 
 
 ## Das Hauptfenster
 
 ### Entitätsansicht
 
-In der Ansicht einer Entität befindet sich im Feld links oben der Titel der Entität, darunter die Angabe des Entitätstyps (z.B. Werk, Person, Literatur, Institution, etc.). Rechts des Titels sind die Symbole für diverse Aktionen wie 'Entität löschen', 'Entität bearbeiten', 'Entität in die Zwischenablage legen' und 'Als Aktuelle Entität markieren' zu finden.
-Unterhalb des Titels der Entität sind die Metadaten der Entität zu sehen. Im Feld rechts finden sich, falls vorhanden, 'Verknüpfte Medien', d.h. mit der Entität verknüpftes Bildmaterial. Im Feld links unten befinden sich die weiteren Verknüpfungen der Entität.
+In der Ansicht einer Entität befindet sich im Feld links oben der Titel der Entität, darunter die Angabe des Entitätstyps (z.B. Werk, Person, Literatur, Institution, etc.). Rechts des Titels sind die Symbole für diverse Aktionen wie ‚Entität löschen‘, ‚Entität bearbeiten‘, ‚Entität in die Zwischenablage legen‘ und ‚Als Aktuelle Entität markieren‘ zu finden.
+Unterhalb des Titels der Entität sind die Metadaten der Entität zu sehen. Im Feld rechts finden sich, falls vorhanden, ‚Verknüpfte Medien‘, d.h. mit der Entität verknüpftes Bildmaterial. Im Feld links unten befinden sich die weiteren Verknüpfungen der Entität.
 
-**Beispiel: 'Werk'**
+**Beispiel: ‚Werk‘**
 <br/>![Oberfläche-Entität](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-entität-a.png)<br/>
-*Ansicht einer Entität des Typs 'Werk' nach Korrektur einer Basisinformation als Nutzer B.
-Die geöffnete Entität 'Werk' enthält üblicherweise die Metadaten 'Synonyme', 'Datierung' und 'Material und Technik' sowie die Verknüpfungen zu einer 'Literatur', einer 'Person' und einer 'Institution'. In diesem Beispiel ist letztere durch eine Information in den Metadaten der Entität ersetzt und unter 'Aufbewahrungsort' angeführt, da das Werk zur Zeit in Privatbesitz ist.*
+*Ansicht einer Entität des Typs ‚Werk‘ nach Korrektur einer Basisinformation als Nutzer B.
+Die geöffnete Entität ‚Werk‘ enthält je nach Konfiguration zum Beispiel die Metadaten ‚Synonyme‘, ‚Datierung‘ und ‚Material und Technik‘ sowie die Verknüpfungen zu einer ‚Literatur‘, einer ‚Person‘ und einer ‚Institution‘. In diesem Beispiel ist letztere durch eine Information in den Metadaten der Entität ersetzt und unter ‚Aufbewahrungsort‘ angeführt, da das Werk zur Zeit in Privatbesitz ist.*
 
 **Beispiel: 'Medium'**<br/>
 ![Medium-Fenster](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/fenster-medium.png)<br/>
