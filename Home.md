@@ -2,36 +2,10 @@
 
 # Grundlagen
 
-Die Datenbank ConedaKOR dient vorrangig der Bereitstellung von
-Bildmaterial zu Kunstwerken bzw. Gegenständen der Kunstgeschichte.
-Solches Bildmaterial, Abbildungen in digitaler Form, ist im Netz
-auf verschiedenste Art und Weise gesammelt. Oftmals fehlt dabei
-allerdings eine verlässliche und ausreichende Bezeichnung der
-Abbildungen mit denjenigen Informationen, welche zur Identifizierung
-der abgebildeten Gegenstände notwendig sind. Wissenschaftlichen
-Anforderungen dienende Angaben zur Nachprüfbarkeit der Abbildungsquelle
-sind meist nicht vorhanden. Schließlich ergibt sich aus der Vielzahl
-der digitalen Abbildungsquellen die Problematik der ebenso vielfältigen
-Organisationsweise des Bildmaterials.
+ConedaKOR wurde für die Archivierung, Verwaltung und Recherche von Bild- und Metadaten auf einer gemeinsamen webbasierten Oberfläche entwickelt und ist konzeptuell als Graphdatenbanksystem realisiert worden. Der Datengraph stellt sich dabei als ein Netzwerk aus virtuellen Entitäten und deren Verknüpfungen zueinander dar und ein Graph besteht somit im Wesentlichen aus Knoten und Beziehungen (Kanten), die jeweils zwei der Knoten miteinander verbinden. Im von ConedaKOR realisierten Graphmodell sind diese Knoten und Kanten typisiert, d.h. übergeordneten Typen zugeordnet, über welche die möglichen Verknüpfungen im Graphen eingeschränkt werden können. Durch weitere freie Attribute können die Knoten zusätzlich näher bestimmt werden.
 
 ## **System** 
-ConedaKOR dient der systematischen Sammlung solchen
-Bildmaterials, unter Beachtung wissenschaftlicher Erfordernisse
-und einheitlicher Angabe von zur Identifizierung der im Bildmaterial
-abgebildeten Gegenstände notwendigen Daten. Da die Möglichkeit besteht,
-dass einige dieser Bezeichner selbst auf mehr als einen Gegenstand der
-Kunstgeschichte zutreffen und angewandt werden können, und somit zur
-Bezeichnung mehrerer verschiedener in der Datenbank gespeicherter
-Abbildungen dienen, erhalten einige Arten solcher Bezeichner (Werk,
-Künstler, Aufbewahrungsort, etc.) virtuell die gleiche Form wie die
-Abbildungen: die Form der 'Entität'. Die Entitäten können miteinander
-verknüpft werden. So kommt zustande, dass nicht nur die Abbildungen,
-sondern auch alle anderen
-Entitäten (Werk, Künstler, Aufbewahrungsort, etc.),
-durch die Verknüpfungen
-genauer bezeichnet werden. In jeder Verknüpfung zweier Entitäten
-miteinander erhalten also beide Entitäten eine zusätzliche Information
-bzw. genauere Bezeichnung.
+
 
 ___
 ![Schema-Systemstruktur](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/kor-system2.jpg)<br/>
