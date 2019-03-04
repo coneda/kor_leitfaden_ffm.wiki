@@ -55,6 +55,7 @@ die mit der Datenbank arbeiten:
 * A. Nutzer, welche ihre Recherche auf ConedaKOR stützen
 * B. Editoren, welche das Bildmaterial und Metadaten in die Datenbank einpflegen 
 * C. Administratoren, welche zusätzlich noch die interne Nutzerverwaltung bedienen, Sammlungen erstellen / verwalten können und Zugriff auf Fehlerberichte / Statistiken haben.  
+
 Im Weiteren wird die Bezeichnung „Nutzer A“, „Nutzer B“ und „Nutzer C“ zur Differenzierung benutzt, da sich u.a. die Oberfläche von ConedaKOR für diese drei Nutzerarten aufgrund von unterschiedlichen Berechtigungen signifikant unterscheidet.
 
 ## **Entität**
