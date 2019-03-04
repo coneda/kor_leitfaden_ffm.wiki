@@ -1,6 +1,7 @@
 * [Grundlagen](#grundlagen)
   * [System](#system)
   * [Nutzer](#nutzer)
+  * [Entität](#entität)
 * [Benutzeroberfläche](#benutzeroberfläche)
   * [Navigationsmenü](#das-navigationsmenü)
     * [Nutzer A, B und C](#für-nutzer-a-b-und-c-sichtbar)
