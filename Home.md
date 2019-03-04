@@ -43,7 +43,7 @@ Die Entitäten sind die Träger von Informationen, die auf zweierlei Art und Wei
 * 2. Verknüpfungen zu anderen Entitäten
 
 Beim Eintitätstyp *Werk* wären die Angaben unter ‚Synonyme‘ (alternative Werktitel), ‚Datierung‘, ‚Material und Technik‘
-oder ‚Maße‘ Beispiel für Fall 1. Unter die zweite Kategorie fielen hier beispielsweise die Verknüpfungen ‚Basisdaten zum Werk aus‘ (Angabe der Literatur, aus welcher die Informationen zum Werk entnommen sind), ‚befindet sich in‘ odder auch ‚wurde geschaffen von‘.
+oder ‚Maße‘ Beispiel für Fall 1. Unter die zweite Kategorie fielen hier beispielsweise die Verknüpfungen ‚Basisdaten zum Werk aus‘ (Angabe der Literatur, aus welcher die Informationen zum Werk entnommen sind), ‚befindet sich in‘ oder auch ‚wurde geschaffen von‘.
 
 ## **Verknüpfung**
 Wie schon angedeutet, besteht ein Großteil der Informationen zu den
