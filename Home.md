@@ -76,7 +76,7 @@ zum Beispiel die Verknüpfungen 'Basisdaten zum Werk aus' (Angabe der
 Literatur, aus welcher die Informationen zum Werk entnommen sind),
 'befindet sich in' und 'wurde geschaffen von'.
 
-**Verknüpfung**<br/>
+## **Verknüpfung**
 Wie schon angedeutet, besteht ein Großteil der Informationen zu den
 verschiedenen Entitäten darin, dass sie in Bezug zu anderen Entitäten
 gesetzt werden. Es werden dabei immer zwei Entitäten miteinander
