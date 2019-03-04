@@ -14,7 +14,7 @@ sind meist nicht vorhanden. Schließlich ergibt sich aus der Vielzahl
 der digitalen Abbildungsquellen die Problematik der ebenso vielfältigen
 Organisationsweise des Bildmaterials.
 
-**System** <br/>ConedaKOR dient der systematischen Sammlung solchen
+# **System** <br/>ConedaKOR dient der systematischen Sammlung solchen
 Bildmaterials, unter Beachtung wissenschaftlicher Erfordernisse
 und einheitlicher Angabe von zur Identifizierung der im Bildmaterial
 abgebildeten Gegenstände notwendigen Daten. Da die Möglichkeit besteht,
