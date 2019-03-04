@@ -36,18 +36,14 @@ In ConedaKOR ist die Entität die virtuelle Erscheinungsform der
 auch real voneinander zu unterscheidenden Gegenstände oder Kategorien
 wissenschaftlicher, kunsthistorischer Arbeit (Werk/Original,
 Abbildung/Reproduktion, Künstler, Aufbewahrungsort, Literatur, etc.).
-Die wichtigsten in ConedaKOR
-vorhandenen Entitätstypen sind: 'Werk', 'Medium', 'Person', 'Institution', 'Ort'
-und 'Literatur'. Seltener finden sich auch die Entitätstypen 'Ausstellung', 'Personengruppe' und 'Text'.<br/>
-Die Entitäten sind die Träger von Informationen.
-Diese Informationen werden auf zweierlei Art und Weise angezeigt: 1. In
-jeweils der einzelnen Entität eigenen Metadaten und 2. Verknüpfungen mit
-anderen Entitäten. Erstere sind beim Entitätstyp *Werk* zum Beispiel
-'Synonyme' (alternative Werktitel), 'Datierung', 'Material und Technik'
-oder 'Maße'. Bei diesem Entitätstyp fallen unter die zweite Kategorie
-zum Beispiel die Verknüpfungen 'Basisdaten zum Werk aus' (Angabe der
-Literatur, aus welcher die Informationen zum Werk entnommen sind),
-'befindet sich in' und 'wurde geschaffen von'.
+Die wichtigsten – in der ConedaKOR-Installation des Frankfurter Kunstgeschichtlichen Instituts vorhandenen – Entitätstypen heißen: ‚Werk‘, ‚Medium‘, ‚Person‘, ‚Institution‘, ‚Ort‘
+und ‚Literatur‘. Daneben finden sich hier auch noch die Entitätstypen ‚Ausstellung‘, ‚Personengruppe‘ und ‚Text‘.<br/>
+Die Entitäten sind die Träger von Informationen, die auf zweierlei Art und Weise angezeigt werden: 
+* 1. Metadaten der einzelnen Entität 
+* 2. Verknüpfungen zu anderen Entitäten
+
+Beim Eintitätstyp *Werk* wären die Angaben unter ‚Synonyme‘ (alternative Werktitel), ‚Datierung‘, ‚Material und Technik‘
+oder ‚Maße‘ Beispiel für Fall 1. Unter die zweite Kategorie fielen hier beispielsweise die Verknüpfungen ‚Basisdaten zum Werk aus‘ (Angabe der Literatur, aus welcher die Informationen zum Werk entnommen sind), ‚befindet sich in‘ odder auch ‚wurde geschaffen von‘.
 
 ## **Verknüpfung**
 Wie schon angedeutet, besteht ein Großteil der Informationen zu den
@@ -55,14 +51,13 @@ verschiedenen Entitäten darin, dass sie in Bezug zu anderen Entitäten
 gesetzt werden. Es werden dabei immer zwei Entitäten miteinander
 verknüpft. Beide Entitäten erhalten somit eine Verknüpfung zur jeweils
 anderen Entität. Die Art der Relation wird durch die Benennung der jeweiligen
-Verknüpfung
-mit einer anderen Entität deutlich. Wird zum Beispiel ein Werk mit einem
+Verknüpfung mit einer anderen Entität deutlich und die Benamung der Relationstypen ist frei konfigurierbar.
+Wird in der Frankfurter ConedaKOR-Installation zum Beispiel ein Werk mit einem
 Künstler verknüpft, erscheint beim Werk der Künstlername unter der Benennung
-'wurde geschaffen von', während beim Künstler das Werk unter der Benennung
-'hat geschaffen' aufgeführt wird. Wird ein Werk mit einer Institution
-(z.B. einem Museum) verknüpft, erscheint in der Ansicht der Entität 'Werk'
-der Name der Institution unter der Benennung 'befindet sich in', während in der
-Ansicht der Entität 'Institution' das Werk unter der Benennung 'bewahrt auf'
+‚wurde geschaffen von‘, während beim Künstler das Werk unter der Benennung
+‚hat geschaffen‘ aufgeführt wird. Wird ein Werk mit einer Institution (z.B. einem Museum) verknüpft, erscheint in der Ansicht der Entität ‚Werk‘
+der Name der Institution unter der Benennung ‚befindet sich in‘, während in der
+Ansicht der Entität ‚Institution‘ das Werk unter der Benennung ‚bewahrt auf‘
 verknüpft ist. Ein und dieselbe Verknüpfung zweier Entitäten trägt also in der
 Ansicht einer der beiden entsprechend miteinander verknüpften
 Entitäten nicht eine identische Benennung, sondern diese richtet sich
@@ -78,14 +73,14 @@ zentralen Bildschirmbereich. Am oberen Bildschirmrand rechts befindet sich die A
 Sitzungsbereich aufklappen.
 
 <br/>![Start-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-user1.png)<br/>
-*Startseite der Datenbank nach Anmeldung als Nutzer A. Im Zentrum und leicht hervorgehoben, das Hauptfenster. Links das Navigationsmenü. Oben der Sitzungsbereich.*
+*Startseite der Datenbank nach Anmeldung als Nutzer A. Im Zentrum und leicht hervorgehoben, das Hauptfenster. Links das Navigationsmenü. Oben der Sitzungsbereich [Nur bis Version 3.0.0].*
 
 ## Das Navigationsmenü
 
 #### Für Nutzer A, B und C sichtbar:
 
 **Profil bearbeiten** Hier können die Benutzerinformationen (Email, Passwort, etc.) angepasst werden.
-<br/>**Zwischenablage** In der Zwischenablage kann man Entitäten zwischenspeichern, um sie leichter wiederzufinden. Die Zwischenablage dient besonders auch als "Zwischenstation" für sämtliche Aktionen, in denen mehrer Entitäten gesammelt be- und verarbeitet werden können.
+<br/>**Zwischenablage** In der Zwischenablage kann man Entitäten zwischenspeichern, um sie leichter wiederzufinden. Die Zwischenablage dient besonders auch als „Zwischenstation“ für sämtliche Aktionen, in denen mehrer Entitäten gesammelt be- und verarbeitet werden können.
 
 **Neue Einträge** Hier besteht Zugriff zu den zuletzt in die Datenbank hochgeladenen Abbildungen.
 <br/>**Einfache Suche** Hier befindet sich die Ein-Feld-Suchmaske.
@@ -96,7 +91,7 @@ Sitzungsbereich aufklappen.
 * **Globale** Globale Gruppen sind von allen Benutzern zugänglich. Abbildungen, die für Veranstaltungen eingegeben werden, können unter einer globalen Gruppe zusammengefasst werden.
 * **Eigene** Persönliche Zusammenstellungen von Entitäten können als eigene Gruppe gespeichert werden. Beim Dateiupload legt das System eine 'Eigene Gruppe' mit den hochgeladenen Abbildungen an. Auf der Uploadseite kann sowohl der Name eingegeben (standardmäig das aktuelle Datum) als auch eine Freigabe (als Freigegebene Gruppe) erteilt werden.
 * **Freigegebene** Eigene Gruppen können freigegeben werden und so anderen Benutzern in KOR zugänglich gemacht werden. Insbesondere beim gemeinsamen Arbeiten bei der Dateneingabe empfiehlt sich die Nutzung einer freigegebenen Gruppe.
-* **Veröffentlichte** Eine Gruppe kann für eine bestimmte Zeit 'veröffentlicht' werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
+* **Veröffentlichte** Eine Gruppe kann für eine bestimmte Zeit ‚veröffentlicht‘ werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
 
 
 #### Nur für Nutzer B und C sichtbar:
