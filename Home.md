@@ -49,14 +49,12 @@ Entitäten, das nicht nur mehr Informationen zur einzelnen Entität liefert,
 sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht.
 
 **Nutzer**<br/>
-Es lassen sich für ConedaKOR zwei Arten von Nutzern ausmachen,
-die mit der Datenbank arbeiten: 1. Diejenigen Nutzer, welche ihre
-Bildrecherche auf ConedaKOR stützen und 2. diejenigen, welche
-das Bildmaterial in die Datenbank einpflegen. Im Weiteren
-wird letztere Kategorie (die der Abbildungseingabe) kurz Nutzer A
-genannt, erstere (die der Abbildungssuche) Nutzer B. Die Oberfläche
-von ConedaKOR unterscheidet sich für die beiden Nutzerarten
-aufgrund von unterschiedlichen Berechtigungen.
+Es lassen sich für ConedaKOR drei Arten von Nutzern ausmachen,
+die mit der Datenbank arbeiten: <br/>
+A. Nutzer, welche ihre Recherche auf ConedaKOR stützen
+B. Editoren, welche das Bildmaterial und Metadaten in die Datenbank einpflegen 
+C. Administratoren, welche zusätzlich noch die interne Nutzerverwaltung bedienen, Sammlungen erstellen / verwalten können und Zugriff auf Fehlerberichte / Statistiken haben.  
+Im Weiteren wird die Bezeichnung „Nutzer A“, „Nutzer B“ und „Nutzer C“ zur Differenzierung benutzt, da sich u.a. die Oberfläche von ConedaKOR für diese drei Nutzerarten aufgrund von unterschiedlichen Berechtigungen signifikant unterscheidet.
 
 **Entität**<br/>
 In ConedaKOR ist die Entität die virtuelle Erscheinungsform der
@@ -105,11 +103,11 @@ zentralen Bildschirmbereich. Am oberen Bildschirmrand rechts befindet sich die A
 Sitzungsbereich aufklappen.
 
 <br/>![Start-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-user1.png)<br/>
-*Startseite der Datenbank nach Anmeldung als Nutzer B. Im Zentrum und leicht hervorgehoben, das Hauptfenster. Links das Navigationsmenü. Oben der Sitzungsbereich.*
+*Startseite der Datenbank nach Anmeldung als Nutzer A. Im Zentrum und leicht hervorgehoben, das Hauptfenster. Links das Navigationsmenü. Oben der Sitzungsbereich.*
 
 ## Das Navigationsmenü
 
-#### Für Nutzer A und B sichtbar:
+#### Für Nutzer A, B und C sichtbar:
 
 **Profil bearbeiten** Hier können die Benutzerinformationen (Email, Passwort, etc.) angepasst werden.
 <br/>**Zwischenablage** In der Zwischenablage kann man Entitäten zwischenspeichern, um sie leichter wiederzufinden. Die Zwischenablage dient besonders auch als "Zwischenstation" für sämtliche Aktionen, in denen mehrer Entitäten gesammelt be- und verarbeitet werden können.
@@ -126,7 +124,7 @@ Sitzungsbereich aufklappen.
 * **Veröffentlichte** Eine Gruppe kann für eine bestimmte Zeit 'veröffentlicht' werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
 
 
-#### Nur für Nutzer A sichtbar:
+#### Nur für Nutzer B und C sichtbar:
 
 **Entität anlegen** Über das Dropdownmenü wählt man die gewünschte neue Entität.<br/>
 **Multiupload** Hierüber kann neues Bildmaterial in die Datenbank hochgeladen werden.
@@ -137,9 +135,9 @@ Sitzungsbereich aufklappen.
 <br/>
 
 <br/>![Start-Oberfläche-A](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-user1a.png)<br/>
-*Startseite der Datenbank nach Anmeldung als Nutzer A.*
+*Startseite der Datenbank nach Anmeldung als Nutzer B.*
 
-### Sitzungsbereich<br/>
+### Sitzungsbereich<br/> [Nur bis Version 3.0.0!]
 Rechts oben befindet sich der Button für den Sitzungsbereich. Über einen Klick lässt er sich auf- und wieder zuklappen. Im Sitzungsbereich werden die letzten 5 Entitäten aufgelistet, die man zuletzt als 'Aktuelle Entität' markiert hat. Ein Klick auf eine der Entitäten im Sitzungsbereich markiert die gewählte Entität wieder als 'Aktuelle Entität' (man gelangt jedoch nicht zur Ansichtsseite der Entität). Der Sitzungsbereich lässt sich vor allem für folgende Möglichkeiten nutzen:
   * Für den Fall, dass Sie versehentlich eine andere Entität als 'Aktuelle Entität' markiert haben, lässt sich dieser Fehler schnell im Sitzungsbereich über einen Klick auf die vorherige Entität beheben, ohne dass die gewünschte Entität neu wieder gesucht werden muss.
   * Wenn Sie wissen, dass Sie eine Entität in einem späteren Arbeitsvorgang als 'Aktuelle Entität' benötigen, können Sie diese gleich markieren und wieder zurückwechseln. So landet die Entität automatisch im Sitzungsbereich und ist in dem späteren Vorgang schnell abrufbar.
@@ -154,7 +152,7 @@ Unterhalb des Titels der Entität sind die Metadaten der Entität zu sehen. Im F
 
 **Beispiel: 'Werk'**
 <br/>![Oberfläche-Entität](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-entität-a.png)<br/>
-*Ansicht einer Entität des Typs 'Werk' nach Korrektur einer Basisinformation als Nutzer A.
+*Ansicht einer Entität des Typs 'Werk' nach Korrektur einer Basisinformation als Nutzer B.
 Die geöffnete Entität 'Werk' enthält üblicherweise die Metadaten 'Synonyme', 'Datierung' und 'Material und Technik' sowie die Verknüpfungen zu einer 'Literatur', einer 'Person' und einer 'Institution'. In diesem Beispiel ist letztere durch eine Information in den Metadaten der Entität ersetzt und unter 'Aufbewahrungsort' angeführt, da das Werk zur Zeit in Privatbesitz ist.*
 
 **Beispiel: 'Medium'**<br/>
@@ -176,14 +174,14 @@ Auf der Seite erscheint dann das Symbol ![Zwischenablage-Off](https://raw.github
 <br/>Zur Ansicht der Zwischenablage gelangen sie über den entsprechenden Punkt im Navigationsmenü. Hier sehen Sie ihre abgelegten Entitäten aufgelistet. Über das Symbol ![Aktuelle-Entität](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-entity.png) lassen sich Entitäten in der Zwischenablage direkt als 'Aktuelle Entität' markieren. Über einen Klick auf das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) neben der Entität entfernen Sie diese aus der Zwischenablage, die gesamte Zwischenablage leeren Sie über das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) oben rechts.<br/>
 
 <br/>![Zwischenablage-NutzerB](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/zwischenablage-userb.png)<br/>
-*Ansicht der Zwischenablage als Nutzer B.*
+*Ansicht der Zwischenablage als Nutzer A.*
 
 ### Suche
 Die Suche nach Entitäten in der Datenbank erfolgt über die 'Einfache Suche' oder die 'Expertensuche', welche über das Navigationsmenü anwählbar sind und sich dann im Hauptfenster öffnen.
 Das Fenster ist in dieser Funktion in ein linkes Feld mit der Suchmaske und ein Feld rechts, mit den Suchergebnissen unterteilt.
 
 <br/>![Suche-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-suche.png)<br/>
-*Die 'Einfache Suche' im Hauptfenster geöffnet (als Nutzer B). Links ist die Suchmaske mit den verwendeten Suchbegriffen zu sehen, rechts die verschiedenen Suchergebnisse.*
+*Die 'Einfache Suche' im Hauptfenster geöffnet (als Nutzer A). Links ist die Suchmaske mit den verwendeten Suchbegriffen zu sehen, rechts die verschiedenen Suchergebnisse.*
 
 
 ### Gruppen
@@ -192,7 +190,7 @@ Die Gruppenfunktionen erzeugen im Hauptfenster die Ansicht von 'Verzeichnissen' 
 Eigene Gruppen können über das Symbol ![Freigeben-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-oeff.png) freigegeben werden und durch Klicken auf das Symbol ![Anti-Freigabe-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-noeff.png) kann deren Freigabe wieder beendet werden.
 
 <br/>![Gruppen-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-gruppen.png)<br/>
-*Ansicht der 'Verzeichnisse' und 'Globalen Gruppen' als Nutzer B.*
+*Ansicht der 'Verzeichnisse' und 'Globalen Gruppen' als Nutzer A.*
 
 ## Allgemeine Symbole zur Bedienung
 
@@ -373,7 +371,7 @@ mit stärker eingeschränktem Zugang gewählt werden (üblicherweise die Sammlun
 <br/>///GRAFIK Verwertungsrechte, Einordnung in Sammlungen///<br/>
 *Dieses Schema zeigt die standardmäßige Vorgehensweise bei der Sammlungszuordnung.*
 
-Die innerhalb eines Tages durch einen Nutzer A hochgeladenen Bilddateien speichert das
+Die innerhalb eines Tages durch einen Nutzer B hochgeladenen Bilddateien speichert das
 System automatisch in einer 'Eigenen Gruppe' mit dem Datum des Tages als Namen. Im Feld
 'Eigene Gruppe' kann vor dem Hochladen jedoch eine Gruppe mit einem anderen Namen für
 den entsprechenden Datensatz gewählt oder erstellt werden.
