@@ -125,12 +125,12 @@ Unterhalb des Titels der Entität sind die Metadaten der Entität zu sehen. Im F
 *Ansicht einer Entität des Typs ‚Werk‘ nach Korrektur einer Basisinformation als Nutzer B.
 Die geöffnete Entität ‚Werk‘ enthält je nach Konfiguration zum Beispiel die Metadaten ‚Synonyme‘, ‚Datierung‘ und ‚Material und Technik‘ sowie die Verknüpfungen zu einer ‚Literatur‘, einer ‚Person‘ und einer ‚Institution‘. In diesem Beispiel ist letztere durch eine Information in den Metadaten der Entität ersetzt und unter ‚Aufbewahrungsort‘ angeführt, da das Werk zur Zeit in Privatbesitz ist.*
 
-**Beispiel: 'Medium'**<br/>
+**Beispiel: ‚Medium‘**<br/>
 ![Medium-Fenster](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/fenster-medium.png)<br/>
-*Ansicht (Nutzer B) einer Entität des Typs 'Medium', der Entität der Bilddatei.
-Die geöffnete Entität 'Medium' enthält die Metadaten zur Bilddatei ('Dateityp des Originals', 'Dateigröße des Originals' - mit 'Original' ist in diesem Fall die hochgeladene Datei gemeint)
-und üblicherweise die Verknüpfung zur 'Literatur', welcher die Abbildung entnommen ist, sowie
-die Verknüpfung zu dem 'Werk', also dem Original welches in der Bilddatei abgebildet (technisch reproduziert) ist.
+*Ansicht (Nutzer B) einer Entität des Typs ‚Medium‘, der Entität der Bilddatei.
+Die geöffnete Entität ‚Medium‘ enthält die Metadaten zur Bilddatei (‚Dateityp des Originals‘, ‚Dateigröße des Originals‘ - mit ‚Original‘ ist in diesem Fall die hochgeladene Datei gemeint)
+und üblicherweise die Verknüpfung zur ‚Literatur‘, welcher die Abbildung entnommen ist, sowie
+die Verknüpfung zu dem ‚Werk‘, also dem Original welches in der Bilddatei abgebildet (technisch reproduziert) ist.
 Hier finden sich außerdem, unter der Verknüpfung zur Literatur, die Seitenzahl und evtl.
 Abbildungs- oder Katalogisierungsnummer, die für einen Quellennachweis notwendig sind.*
 
@@ -141,26 +141,26 @@ Suchtreffer. Auf der Ansichtsseite einer Entität können Sie über das Symbol !
 die Entität in die Zwischenablage legen.
 Auf der Seite erscheint dann das Symbol ![Zwischenablage-Off](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-map-off.png).
 Über einen erneuten Klick entfernen Sie die Entität wieder aus der Zwischenablage.
-<br/>Zur Ansicht der Zwischenablage gelangen sie über den entsprechenden Punkt im Navigationsmenü. Hier sehen Sie ihre abgelegten Entitäten aufgelistet. Über das Symbol ![Aktuelle-Entität](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-entity.png) lassen sich Entitäten in der Zwischenablage direkt als 'Aktuelle Entität' markieren. Über einen Klick auf das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) neben der Entität entfernen Sie diese aus der Zwischenablage, die gesamte Zwischenablage leeren Sie über das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) oben rechts.<br/>
+<br/>Zur Ansicht der Zwischenablage gelangen sie über den entsprechenden Punkt im Navigationsmenü. Hier sehen Sie ihre abgelegten Entitäten aufgelistet. Über das Symbol ![Aktuelle-Entität](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-entity.png) lassen sich Entitäten in der Zwischenablage direkt als ‚Aktuelle Entität‘ markieren. Über einen Klick auf das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) neben der Entität entfernen Sie diese aus der Zwischenablage, die gesamte Zwischenablage leeren Sie über das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) oben rechts.<br/>
 
 <br/>![Zwischenablage-NutzerB](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/zwischenablage-userb.png)<br/>
 *Ansicht der Zwischenablage als Nutzer A.*
 
 ### Suche
-Die Suche nach Entitäten in der Datenbank erfolgt über die 'Einfache Suche' oder die 'Expertensuche', welche über das Navigationsmenü anwählbar sind und sich dann im Hauptfenster öffnen.
+Die Suche nach Entitäten in der Datenbank erfolgt über die ‚Einfache Suche‘ oder die ‚Expertensuche‘, welche über das Navigationsmenü anwählbar sind und sich dann im Hauptfenster öffnen.
 Das Fenster ist in dieser Funktion in ein linkes Feld mit der Suchmaske und ein Feld rechts, mit den Suchergebnissen unterteilt.
 
 <br/>![Suche-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-suche.png)<br/>
-*Die 'Einfache Suche' im Hauptfenster geöffnet (als Nutzer A). Links ist die Suchmaske mit den verwendeten Suchbegriffen zu sehen, rechts die verschiedenen Suchergebnisse.*
+*Die ‚Einfache Suche‘ im Hauptfenster geöffnet (als Nutzer A). Links ist die Suchmaske mit den verwendeten Suchbegriffen zu sehen, rechts die verschiedenen Suchergebnisse.*
 
 
 ### Gruppen
 
-Die Gruppenfunktionen erzeugen im Hauptfenster die Ansicht von 'Verzeichnissen' bzw. 'Gruppen' geordnet in einer Listenstruktur. Verzeichnisse enthalten weitere Ordner oder untergeordnete Gruppen. So ist es möglich auf Sammlungen von Bilddateien geordnet nach Dozierenden und Semestern zuzugreifen.
+Die Gruppenfunktionen erzeugen im Hauptfenster die Ansicht von ‚Verzeichnissen‘ bzw. ‚Gruppen‘ geordnet in einer Listenstruktur. Verzeichnisse enthalten weitere Ordner oder untergeordnete Gruppen. So ist es möglich auf Sammlungen von Bilddateien geordnet nach Dozierenden und Semestern zuzugreifen.
 Eigene Gruppen können über das Symbol ![Freigeben-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-oeff.png) freigegeben werden und durch Klicken auf das Symbol ![Anti-Freigabe-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-noeff.png) kann deren Freigabe wieder beendet werden.
 
 <br/>![Gruppen-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-gruppen.png)<br/>
-*Ansicht der 'Verzeichnisse' und 'Globalen Gruppen' als Nutzer A.*
+*Ansicht der ‚Verzeichnisse‘ und ‚Globalen Gruppen‘ als Nutzer A.*
 
 ## Allgemeine Symbole zur Bedienung
 
@@ -171,7 +171,7 @@ Eigene Gruppen können über das Symbol ![Freigeben-Button](https://raw.githubus
   * Das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) löscht die entsprechende Entität oder Verknüpfung.
   * Das Symbol ![Pen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-pen.png) öffnet die Eingabemaske der Entität bzw. Verknüpfung zum Bearbeiten.
   * Über das Symbol ![Zwischenablage-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-map-on.png) lässt sich die Entität in die Zwischenablage speichern
-  * Das Symbol ![Entity-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-entity.png) dient zur Markierung einer Entität als 'Aktuelle Entität'.
+  * Das Symbol ![Entity-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-entity.png) dient zur Markierung einer Entität als ‚Aktuelle Entität‘.
 
 # Bildrecherche
 
@@ -198,7 +198,7 @@ der Suchbegriffe im Namen einer Entität und in den Namen der verknüpften Entit
 
 Im Suchfeld können beliebig viele Begriffe kombiniert werden.
 Bereits bei der Eingabe des Suchbegriffs wird im Feld darunter dessen Trefferanzahl angezeigt. Jeder gewählte Begriff kann über das ![X-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) auch wieder entfernt werden, um die Suche zu modifizieren.
-Mit dem Befehl 'zurücksetzen' startet eine neue Suchanfrage. Über das Menüfeld 'Entitätstyp' lässt sich die Ergebnisliste auf einen bestimmten Typ einschränken. Dies bezieht sich nicht auf die Suchbegriffe, sondern dient nur als Filter für die Suchergebnisse.
+Mit dem Befehl ‚zurücksetzen‘ startet eine neue Suchanfrage. Über das Menüfeld ‚Entitätstyp‚ lässt sich die Ergebnisliste auf einen bestimmten Typ einschränken. Dies bezieht sich nicht auf die Suchbegriffe, sondern dient nur als Filter für die Suchergebnisse.
 
 Die Eingabe "Caravaggio" und Typ 'Alle' liefert demnach unter anderem:
   * Personen, die im Namen "Caravaggio" tragen
