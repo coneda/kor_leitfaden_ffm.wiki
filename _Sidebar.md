@@ -2,6 +2,7 @@
   * [System](#system)
   * [Nutzer](#nutzer)
   * [Entität](#entität)
+  * [Verknüpfung](#verknüpfung)
 * [Benutzeroberfläche](#benutzeroberfläche)
   * [Navigationsmenü](#das-navigationsmenü)
     * [Nutzer A, B und C](#für-nutzer-a-b-und-c-sichtbar)
