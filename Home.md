@@ -128,8 +128,7 @@ Sitzungsbereich aufklappen.
 
 #### Nur für Nutzer A sichtbar:
 
-**Entität anlegen** Über das Dropdownmenü wählt man die gewünschte neue Entität.
-
+**Entität anlegen** Über das Dropdownmenü wählt man die gewünschte neue Entität.<br/>
 **Multiupload** Hierüber kann neues Bildmaterial in die Datenbank hochgeladen werden.
 
 **Ungültige Entitäten** Eine Liste der als ungültig eingestuften Entitäten.
