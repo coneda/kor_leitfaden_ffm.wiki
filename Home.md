@@ -112,7 +112,7 @@ Sitzungsbereich aufklappen.
 <br/>![Start-Oberfläche-A](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-user1a.png)<br/>
 *Startseite der Datenbank nach Anmeldung als Nutzer B.*
 
-### Sitzungsbereich<br/> [Nur bis Version 3.0.0!]
+### Sitzungsbereich<br/> [Nur bis Version 3.0.0]
 Rechts oben befindet sich der Button für den Sitzungsbereich. Über einen Klick lässt er sich auf- und wieder zuklappen. Im Sitzungsbereich werden die letzten 5 Entitäten aufgelistet, die man zuletzt als 'Aktuelle Entität' markiert hat. Ein Klick auf eine der Entitäten im Sitzungsbereich markiert die gewählte Entität wieder als 'Aktuelle Entität' (man gelangt jedoch nicht zur Ansichtsseite der Entität). Der Sitzungsbereich lässt sich vor allem für folgende Möglichkeiten nutzen:
   * Für den Fall, dass Sie versehentlich eine andere Entität als 'Aktuelle Entität' markiert haben, lässt sich dieser Fehler schnell im Sitzungsbereich über einen Klick auf die vorherige Entität beheben, ohne dass die gewünschte Entität neu wieder gesucht werden muss.
   * Wenn Sie wissen, dass Sie eine Entität in einem späteren Arbeitsvorgang als 'Aktuelle Entität' benötigen, können Sie diese gleich markieren und wieder zurückwechseln. So landet die Entität automatisch im Sitzungsbereich und ist in dem späteren Vorgang schnell abrufbar.
