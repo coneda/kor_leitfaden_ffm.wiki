@@ -19,7 +19,7 @@
   * [Expertensuche](#expertensuche)
   * [Ordnen und Speichern der Ergebnisse](#ordnen-und-speichern-der-ergebnisse)
 * [Eingabe](#eingabe)
-  * [Bilddatei Hochladen](#bilddatei-hochladen)
+  * [Bilddatei hochladen](#bilddatei-hochladen)
   * [Entitäten und Verknüpfungen](#entitäten-und-verknüpfungen)
   * [Eingabemasken der Entitätstypen](#eingabemasken-der-entitätstypen)
     * [Allgemeine Felder](#allgemeine-felder)
