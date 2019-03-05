@@ -344,7 +344,7 @@ Mit einem Klick auf den Menüpunkt **Multiupload** öffnet sich im Hauptfenster
 die Funktion zum Hochladen von Bilddateien, ‚Medien anlegen‘. Im Dropdownmenü ‚Sammlung‘
 muss für die hochzuladenden Abbildungen eine aufnehmende Sammlung ausgewählt werden. Bei diesen Sammlungen greifen unterschiedliche Zugriffsrechte durch diverse Nutzergruppen, so dass mit dieser Auswahl auch der Zugriff auf das hochgeladene Medium entschieden wird.
 
-<br/>![Auswahl einer Sammlung](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/sammlungen.png)<br/>
+<br/>![Auswahl einer Sammlung](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/sammlungen.png)<br/>
 *Dieses Schema zeigt die standardmäßige Vorgehensweise bei der Sammlungszuordnung.*
 
 Die innerhalb eines Tages durch einen Nutzer B hochgeladenen Bilddateien speichert das
