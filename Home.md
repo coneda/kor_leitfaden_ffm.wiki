@@ -39,8 +39,8 @@ Abbildung/Reproduktion, Künstler, Aufbewahrungsort, Literatur, etc.).
 Die wichtigsten – in der ConedaKOR-Installation des Frankfurter Kunstgeschichtlichen Instituts vorhandenen – Entitätstypen heißen: ‚Werk‘, ‚Medium‘, ‚Person‘, ‚Institution‘, ‚Ort‘
 und ‚Literatur‘. Daneben finden sich hier auch noch die Entitätstypen ‚Ausstellung‘, ‚Personengruppe‘ und ‚Text‘.<br/>
 Die Entitäten sind die Träger von Informationen, die auf zweierlei Art und Weise angezeigt werden: 
-* 1. Metadaten der einzelnen Entität 
-* 2. Verknüpfungen zu anderen Entitäten
+* I. Metadaten der einzelnen Entität 
+* II. Verknüpfungen zu anderen Entitäten
 
 Beim Eintitätstyp *Werk* wären die Angaben unter ‚Synonyme‘ (alternative Werktitel), ‚Datierung‘, ‚Material und Technik‘
 oder ‚Maße‘ Beispiel für Fall 1. Unter die zweite Kategorie fielen hier beispielsweise die Verknüpfungen ‚Basisdaten zum Werk aus‘ (Angabe der Literatur, aus welcher die Informationen zum Werk entnommen sind), ‚befindet sich in‘ oder auch ‚wurde geschaffen von‘.
