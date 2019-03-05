@@ -90,7 +90,7 @@ Sitzungsbereich aufklappen.
 <br/>
 * **Globale** Globale Gruppen sind von allen Benutzern zugänglich. Abbildungen, die für Veranstaltungen eingegeben werden, können unter einer globalen Gruppe zusammengefasst werden.
 * **Eigene** Persönliche Zusammenstellungen von Entitäten können als eigene Gruppe gespeichert werden. Beim Dateiupload legt das System eine ‚Eigene Gruppe‘ mit den hochgeladenen Abbildungen an. Auf der Uploadseite kann sowohl der Name eingegeben (standardmäig das aktuelle Datum) als auch eine Freigabe (als Freigegebene Gruppe) erteilt werden.
-* **Freigegebene** Eigene Gruppen können freigegeben werden und so anderen Benutzern in KOR zugänglich gemacht werden. Insbesondere beim gemeinsamen Arbeiten bei der Dateneingabe empfiehlt sich die Nutzung einer freigegebenen Gruppe.
+* **Freigegebene** Eigene Gruppen können freigegeben und für andere Benutzern der KOR-Installation zugänglich gemacht werden. Insbesondere beim gemeinsamen Arbeiten bei der Dateneingabe empfiehlt sich die Nutzung einer freigegebenen Gruppe. Diese Gruppen erscheinen dann unter diesem Menüpunkt. 
 * **Veröffentlichte** Eine Gruppe kann für eine bestimmte Zeit ‚veröffentlicht‘ werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
 
 
