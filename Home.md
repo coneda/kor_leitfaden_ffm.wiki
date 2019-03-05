@@ -794,6 +794,8 @@ vielleicht "Person" und "Werk". Wenn mehrere Entitätstypen auf einer der beiden
 Seiten einsetzbar sein sollen, müssen mehrere, gleichnamige Relationen angelegt
 werden.
 
+[Ab Version 3.0.0] lassen sich weitere Parameter pro Relation einstellen: Über _Schema_ kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Relationen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Es ist nur noch ein Entitätstyp je Seite der Relation festlegbar. Sollen mehrere Kombinationen möglich sein, müssen zusätzliche (gleichnamige) Relationen angelegt werden. Über _Stammtyp_ lässt sich eine Hierarchie zwischen den Relationen festlegen, die über die Schnittstellen mit ausgegeben wird. Dabei ist darauf zu achten, dass die vom Stammtyp bereits eingeschränkte Kombinationen von erlaubten Entitätstypen durch die Relation nicht erweitert werden darf. Somit spielt die Hierarchie der Relationen mit der der Entitätstypen zusammen, siehe nächster Abschnitt.
+
 ## Entitätstypen
 
 Hier lassen sich die verfügbaren Entitätstypen anlegen und verwalten.
@@ -811,7 +813,7 @@ und mit
 können [HTML-Generatoren](#generatoren-definieren) angelegt werden.
 
 Der Medium-Typ ist Bestandteil jeder ConedaKOR Installation und kann nicht
-gelöscht werden.
+gelöscht werden. Er kann aber zum Beispiel umbenannt werden.
 
 Ein Entitätstyp legt jeweils einen _Name_ und einen _Name im Plural_ fest. Die
 _Beschreibung_ ist optional und dient nur der Orientierung des Admins. Über
@@ -820,6 +822,8 @@ Benutzern getaggt werden können. Hierzu sind dann keine Rechte zum Bearbeiten
 notwendig. Weiterhin können die _Voreingestellte Bezeichnung für Datierungen_
 und die Feldbeschriftungen für den Namen und den eindeutigen Namen der Entitäten
 gesetzt werden.
+
+[Ab Version 3.0.0] lassen sich weitere Parameter pro Entitätstyp einstellen: Über _Schema_ und _Schema Url_ kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Typen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Wenn ein oder mehrere _Stammtypen_ angegeben werden, kann eine Hierarchie von Entitätstypen erzeugt werden, diese Struktur wird dann über die Schnittstellen mit ausgegeben. Dabei können Entitätstypen als _abstrakt_ festgelegt werden, wodurch dazu keine Entitäten angelegt werden können, und sie reine hierarchische Bindeglieder darstellen.
 
 ### Felder definieren
 
