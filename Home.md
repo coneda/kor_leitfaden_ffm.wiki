@@ -341,12 +341,10 @@ zu verschiebenden Entitäten durch ein Häkchen vor den jeweiligen Entitäten an
 ## Bilddatei hochladen
 
 Mit einem Klick auf den Menüpunkt **Multiupload** öffnet sich im Hauptfenster
-die Funktion zum Hochladen von Bilddateien, 'Medien anlegen'. Im Dropdownmenü 'Sammlung'
-muss nun zunächst die für die hochzuladenden Abbildungen, je nach bildrechtlicher
-Sachlage zutreffende Sammlung ausgewählt werden. Im Zweifelsfall sollte eine Sammlung
-mit stärker eingeschränktem Zugang gewählt werden (üblicherweise die Sammlung "HS Media 3 Forschung").
+die Funktion zum Hochladen von Bilddateien, ‚Medien anlegen‘. Im Dropdownmenü ‚Sammlung‘
+muss für die hochzuladenden Abbildungen eine aufnehmende Sammlung ausgewählt werden. Bei diesen Sammlungen greifen unterschiedliche Zugriffsrechte durch diverse Nutzergruppen, so dass mit dieser Auswahl auch der Zugriff auf das hochgeladene Medium entschieden wird.
 
-<br/>///GRAFIK Verwertungsrechte, Einordnung in Sammlungen///<br/>
+<br/>![Auswahl einer Sammlung](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/sammlungen.png)<br/>
 *Dieses Schema zeigt die standardmäßige Vorgehensweise bei der Sammlungszuordnung.*
 
 Die innerhalb eines Tages durch einen Nutzer B hochgeladenen Bilddateien speichert das
