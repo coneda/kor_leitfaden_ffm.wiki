@@ -161,9 +161,7 @@ Die Funktionen unter **Globale Gruppen** erzeugen im Hauptfenster die Ansicht vo
 <br/>![Gruppen-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-gruppen.png)<br/>
 *Ansicht der ‚Verzeichnisse‘ und ‚Globalen Gruppen‘ als Nutzer A.*
 
-**Eigene Gruppen**
-
-Eigene Gruppen können über das Symbol ![Freigeben-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-oeff.png) freigegeben werden und durch Klicken auf das Symbol ![Anti-Freigabe-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-noeff.png) kann deren Freigabe wieder beendet werden.
+**Eigene Gruppen** können über das Symbol ![Freigeben-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-oeff.png) freigegeben werden und durch Klicken auf das Symbol ![Anti-Freigabe-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-noeff.png) kann deren Freigabe wieder beendet werden.
 
 <br/>![Eigene Gruppen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/eigene-gruppen.png)<br/>
 *Ansicht von zwei ‚Eigenen Gruppen‚, wobei die Gruppe „Retro“ freigegeben wurde, was an dem entsprechenden Symbol zu sehen ist.*
