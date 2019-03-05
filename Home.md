@@ -348,16 +348,16 @@ muss für die hochzuladenden Abbildungen eine aufnehmende Sammlung ausgewählt w
 *Dieses Schema zeigt die standardmäßige Vorgehensweise bei der Sammlungszuordnung.*
 
 Die innerhalb eines Tages durch einen Nutzer B hochgeladenen Bilddateien speichert das
-System automatisch in einer 'Eigenen Gruppe' mit dem Datum des Tages als Namen. Im Feld
-'Eigene Gruppe' kann vor dem Hochladen jedoch eine Gruppe mit einem anderen Namen für
+System automatisch in einer ‚Eigenen Gruppe‘ mit dem Datum des Tages als Namen. Im Feld
+‚Eigene Gruppe‘ kann vor dem Hochladen auch eine Gruppe mit einem frei zu vergebenden Namen für
 den entsprechenden Datensatz gewählt oder erstellt werden.
 
 <br/>![Medium-anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/med-an.png)<br/>
-*Die Funktion 'Medien anlegen' im Hauptfenster.*
+*Die Funktion ‚Medien anlegen‘ im Hauptfenster.*
 
-Unter 'Dateien hinzufügen' öffnet sich ein Fenster, in welchem die entsprechenden Bilddateien
+Unter ‚Dateien hinzufügen‘ öffnet sich ein Fenster, in welchem die entsprechenden Bilddateien
 im Explorer-Verzeichnis gesucht, bzw. ausgewählt werden können. Durch einen Klick auf ![Datei-Öffnen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/dat-oeff.png) erscheinen die
-Dateien in einer Liste im rechten Feld des Hauptfensters oberhalb der Optionen 'Hochladen' und 'Liste leeren'. Es können nun noch einzelne
+Dateien in einer Liste im rechten Feld des Hauptfensters oberhalb der Optionen ‚Hochladen‘ und ‚Liste leeren‘. Es können nun noch einzelne
 Dateien durch das Symbol ![X-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) wieder aus der Upload-Liste entfernt werden.
 
 Nach einem Klick auf 'Hochladen' gibt eine Fortschrittsanzeige den Verlauf des Uploads an. Fertig hochgeladene Dateien
