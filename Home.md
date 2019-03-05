@@ -156,11 +156,20 @@ Das Fenster ist in dieser Funktion in ein linkes Feld mit der Suchmaske und ein 
 
 ### Gruppen
 
-Die Gruppenfunktionen erzeugen im Hauptfenster die Ansicht von ‚Verzeichnissen‘ bzw. ‚Gruppen‘ geordnet in einer Listenstruktur. Verzeichnisse enthalten weitere Ordner oder untergeordnete Gruppen. So ist es möglich auf Sammlungen von Bilddateien geordnet nach Dozierenden und Semestern zuzugreifen.
-Eigene Gruppen können über das Symbol ![Freigeben-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-oeff.png) freigegeben werden und durch Klicken auf das Symbol ![Anti-Freigabe-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-noeff.png) kann deren Freigabe wieder beendet werden.
+Die Funktionen unter **Globale Gruppen** erzeugen im Hauptfenster die Ansicht von ‚Verzeichnissen‘ bzw. ‚Gruppen‘ geordnet in einer Listenstruktur. Verzeichnisse enthalten weitere Ordner oder untergeordnete Gruppen. So ist es möglich auf Sammlungen von Bilddateien geordnet nach Dozierenden und Semestern zuzugreifen.
 
 <br/>![Gruppen-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-gruppen.png)<br/>
 *Ansicht der ‚Verzeichnisse‘ und ‚Globalen Gruppen‘ als Nutzer A.*
+
+**Eigene Gruppen**
+
+Eigene Gruppen können über das Symbol ![Freigeben-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-oeff.png) freigegeben werden und durch Klicken auf das Symbol ![Anti-Freigabe-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-noeff.png) kann deren Freigabe wieder beendet werden.
+
+<br/>![Eigene Gruppen](XXX)<br/>
+*Ansicht von zwei ‚Eigenen Gruppen‚, wobei die Gruppe „Retro“ freigegeben wurde, was an dem entsprechenden Symbol zu sehen ist.*
+
+
+
 
 ## Allgemeine Symbole zur Bedienung
 
