@@ -175,7 +175,7 @@ Die Funktionen unter **Globale Gruppen** erzeugen im Hauptfenster die Ansicht vo
   * Erfolgreiche Operationen werden durch ein graues Feld über dem Hauptfenster mit der Beschreibung des erfolgreichen Vorgangs bestätigt.
   * Einige Fehler (u.a. Angaben im falschen Format, etc.) werden durch ein rotes Feld mit einer Fehlerbeschreibung gekennzeichnet.
   * Durch das Symbol ![Plus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) werden weitere Such- oder Eingabeoptionen bzw. Verknüpfungen hinzugefügt.
-  * Durch das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) werden Optionen wieder entfernt bzw Objekte gelöscht.
+  * Durch das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) werden Optionen wieder entfernt bzw. Objekte gelöscht.
   * Das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) löscht die entsprechende Entität oder Verknüpfung.
   * Das Symbol ![Pen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-pen.png) öffnet die Eingabemaske der Entität bzw. Verknüpfung zum Bearbeiten.
   * Über das Symbol ![Zwischenablage-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-map-on.png) lässt sich die Entität in die Zwischenablage speichern
@@ -208,36 +208,36 @@ Im Suchfeld können beliebig viele Begriffe kombiniert werden.
 Bereits bei der Eingabe des Suchbegriffs wird im Feld darunter dessen Trefferanzahl angezeigt. Jeder gewählte Begriff kann über das ![X-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) auch wieder entfernt werden, um die Suche zu modifizieren.
 Mit dem Befehl ‚zurücksetzen‘ startet eine neue Suchanfrage. Über das Menüfeld ‚Entitätstyp‚ lässt sich die Ergebnisliste auf einen bestimmten Typ einschränken. Dies bezieht sich nicht auf die Suchbegriffe, sondern dient nur als Filter für die Suchergebnisse.
 
-Die Eingabe "Caravaggio" und Typ 'Alle' liefert demnach unter anderem:
-  * Personen, die im Namen "Caravaggio" tragen
-  * Personen, die als Autor einer Literatur mit Namen "Caravaggio" auftreten
-  * Werke, die von einer Person mit Namen "Caravaggio" geschaffen wurden
-  * Werke, die aus einer Literatur mit Namen "Caravaggio" stammen
+Die Eingabe „Caravaggio“ und Typ ‚Alle‘ liefert demnach unter anderem:
+  * Personen, die im Namen „Caravaggio“ tragen
+  * Personen, die als Autor einer Literatur mit Namen „Caravaggio“ auftreten
+  * Werke, die von einer Person mit Namen „Caravaggio“ geschaffen wurden
+  * Werke, die aus einer Literatur mit Namen „Caravaggio“ stammen
 
 Es empfiehlt sich daher die Suche durch Begriffe und Entitätsbeschränkung zu
-präzisieren. Die Eingabe der Suchbegriffe "reni" und "susanna" findet bspw. die
-Person "Guido Reni",
-das Werk "Susanna und die zwei Ältesten" und die Literatur "AK: Guido Reni und
-Europa". Eine Einschränkung auf 'Werk' würde direkt zur Entitätsseite von
-"Susanna und die zwei Ältesten" führen.
+präzisieren. Die Eingabe der Suchbegriffe „reni“ und „susanna“ findet bspw. die
+Person „Guido Reni“,
+das Werk "Susanna und die zwei Ältesten" und die Literatur „AK: Guido Reni und
+Europa“. Eine Einschränkung auf ‚Werk‘ würde direkt zur Entitätsseite von
+„Susanna und die zwei Ältesten“ führen.
 
 <br/>![Suche-alle](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni.png)<br/>
-*Die 'Einfache Suche' mit zwei miteinander kombinierten Suchbegriffen ("reni" und "susanna").
-Markiert ist das Menüfeld 'Entitätstyp', in dem in diesem Fall keine Einschränkung vorgenommen wurde.*
+*Die ‚Einfache Suche‘ mit zwei miteinander kombinierten Suchbegriffen („reni“ und „susanna“).
+Markiert ist das Menüfeld ‚Entitätstyp‘, in dem in diesem Fall keine Einschränkung vorgenommen wurde.*
 
 <br/>![Suche-werk](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni-typ.png)<br/>
-*Die 'Einfache Suche' mit den zwei miteinander kombinierten Suchbegriffen "reni" und "susanna". Hier, wie markiert, wurde im Menüfeld 'Entitätstyp' die Einschränkung auf den Typ 'Werk' vorgenommen.*
+*Die ‚Einfache Suche‘ mit den zwei miteinander kombinierten Suchbegriffen „reni“ und „susanna“. Hier, wie markiert, wurde im Menüfeld ‚Entitätstyp‘ die Einschränkung auf den Typ ‚Werk‘ vorgenommen.*
 
 **Zur Suchmaschine:**
-  * Die Suchmaschine in KOR unterstützt eine 'Und'-Suche, eine 'Oder'-Suche ist nicht möglich.
+  * KOR unterstützt eine ‚Und‘-Suche, eine ‚Oder‘-Suche ist nicht möglich.
   * Groß- und Kleinschreibung wird nicht berücksichtigt, ausgenommen sind jedoch Sonderzeichen!
-  * Das System sucht auch nach unvollständigen Worten. Bsp.: Die Eingabe "Pica" führt u.a. zu "Picasso" und "Picabia".
+  * Das System sucht auch nach unvollständigen Worten. Bsp.: Die Eingabe „Pica“ führt u.a. zu „Picasso“ und „Picabia“.
 
 Zu empfehlen ist überdies die getrennte Eingabe der Suchbegriffe. Dies bedeutet,
 dass jedes Wort einzeln und nicht zusammen mit anderen Wörtern (durch Leerzeichen
 getrennt) zur Suche hinzugefügt werden sollte. Dabei ist es ratsam, nur nach
 Nomen zu suchen. Suchen Sie also nach Manets Frühstück im Grünen, sollten die
-Wörter "Manet", "Frühstück" und "Grünen" jeweils einzeln eingegeben und gesucht
+Wörter „Manet“, „Frühstück“ und „Grünen“ jeweils einzeln eingegeben und gesucht
 werden. So können einzelne Suchbegriffe nachträglich auch wieder einzeln aus der
 Suche entfernt werden.
 
@@ -251,7 +251,7 @@ Ergebnisse pro Seite angezeigt. Entitäten aus der Ergebnisliste der Suche könn
 Die 'Medien' selbst sind nicht eigenständig, sondern über mit ihnen verknüpfte Entitäten in den Suchergebnissen gelistet. Sind in einer Ergebnisliste Vorschauansichten von Bildmaterial zu sehen, dienen die entsprechenden Abbildungen aber als direkter Link zum 'Medium', also der Bilddatei selbst; dies unabhängig davon, unter welchem Entitätstyp die Abbildung in den Suchergebnissen angezeigt wird.
 
 <br/>![Medium-Suche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni-medium.png)<br/>
-*In den Suchergebnissen angezeigten Entitäten zugehörige Abbildungen - 'Medien' - (siehe Markierung) dienen als direkter Link zu der jeweiligen Bilddatei, nicht zu der entsprechend als Suchergebnis gelisteten Entität.*
+*In den Suchergebnissen angezeigten Entitäten zugehörige Abbildungen - ‚Medien‘ - (siehe Markierung) dienen als direkter Link zu der jeweiligen Bilddatei, nicht zu der entsprechend als Suchergebnis gelisteten Entität.*
 
 **Entitätsnummer**<br/>
 KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des 'Mediums' angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zur entsprechenden Entität ohne die Suchmaske bemühen zu müssen.
