@@ -40,3 +40,6 @@
   * [Sammlungen](#sammlungen)
   * [Benutzergruppen](#benutzergruppen)
   * [Benutzerverwaltung](#benutzerverwaltung)
+* [Schnittstellen](#schnittstellen)
+  * [OAI-PMH](#oai-pmh)
+  * [JSON](#json)
