@@ -215,9 +215,9 @@ Die Eingabe „Caravaggio“ und Typ ‚Alle‘ liefert demnach unter anderem:
   * Werke, die aus einer Literatur mit Namen „Caravaggio“ stammen
 
 Es empfiehlt sich daher die Suche durch Begriffe und Entitätsbeschränkung zu
-präzisieren. Die Eingabe der Suchbegriffe „reni“ und „susanna“ findet bspw. die
+präzisieren. Die Eingabe der Suchbegriffe „Reni“ und „Susanna“ findet bspw. die
 Person „Guido Reni“,
-das Werk "Susanna und die zwei Ältesten" und die Literatur „AK: Guido Reni und
+das Werk „Susanna und die zwei Ältesten“ und die Literatur „AK: Guido Reni und
 Europa“. Eine Einschränkung auf ‚Werk‘ würde direkt zur Entitätsseite von
 „Susanna und die zwei Ältesten“ führen.
 
@@ -226,7 +226,7 @@ Europa“. Eine Einschränkung auf ‚Werk‘ würde direkt zur Entitätsseite v
 Markiert ist das Menüfeld ‚Entitätstyp‘, in dem in diesem Fall keine Einschränkung vorgenommen wurde.*
 
 <br/>![Suche-werk](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni-typ.png)<br/>
-*Die ‚Einfache Suche‘ mit den zwei miteinander kombinierten Suchbegriffen „reni“ und „susanna“. Hier, wie markiert, wurde im Menüfeld ‚Entitätstyp‘ die Einschränkung auf den Typ ‚Werk‘ vorgenommen.*
+*Die ‚Einfache Suche‘ mit den zwei miteinander kombinierten Suchbegriffen „Reni“ und „Susanna“. Hier, wie markiert, wurde im Menüfeld ‚Entitätstyp‘ die Einschränkung auf den Typ ‚Werk‘ vorgenommen.*
 
 **Zur Suchmaschine:**
   * KOR unterstützt eine ‚Und‘-Suche, eine ‚Oder‘-Suche ist nicht möglich.
@@ -248,7 +248,7 @@ der Entitätstyp aufgeführt. Sind mehrere Entitäten gefunden worden, können S
 über die Pfeilsymbole rechts oben weiterblättern, es werden jeweils 10
 Ergebnisse pro Seite angezeigt. Entitäten aus der Ergebnisliste der Suche können in die Zwischenablage aufgenommen werden, indem Sie in der Liste ein Häkchen im Kasten vor der Entität setzen.
 
-Die 'Medien' selbst sind nicht eigenständig, sondern über mit ihnen verknüpfte Entitäten in den Suchergebnissen gelistet. Sind in einer Ergebnisliste Vorschauansichten von Bildmaterial zu sehen, dienen die entsprechenden Abbildungen aber als direkter Link zum 'Medium', also der Bilddatei selbst; dies unabhängig davon, unter welchem Entitätstyp die Abbildung in den Suchergebnissen angezeigt wird.
+Die ‚Medien‘ selbst sind nicht eigenständig, sondern über mit ihnen verknüpfte Entitäten in den Suchergebnissen gelistet. Sind in einer Ergebnisliste Vorschauansichten von Bildmaterial zu sehen, dienen die entsprechenden Abbildungen aber als direkter Link zum ‚Medium‘, also der Bilddatei selbst; dies unabhängig davon, unter welchem Entitätstyp die Abbildung in den Suchergebnissen angezeigt wird.
 
 <br/>![Medium-Suche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni-medium.png)<br/>
 *In den Suchergebnissen angezeigten Entitäten zugehörige Abbildungen - ‚Medien‘ - (siehe Markierung) dienen als direkter Link zu der jeweiligen Bilddatei, nicht zu der entsprechend als Suchergebnis gelisteten Entität.*
@@ -271,7 +271,7 @@ Ansichtseite dieser Entität und sehen wiederum weitere Verknüpfungen.
 Die Verknüpfungen bieten neben der reinen Information auch bei der Bildrecherche eine Alternative zu einer Suchanfrage über das Suchmenü. So können bspw. auf der Entitätsseite eines Künstlers alle mit dieser Person verknüpften Werke inklusive der zugehörigen Abbildungen angezeigt werden.
 
 <br/>![Künstler-Navigation](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/kuenstler-nav.png)<br/>
-*Auf der Entitätsseite einer Künstler-Person sind, unter 'hat geschaffen', alle ihre in der Datenbank verzeichneten Werke zu finden. Durch Klicken auf das Symbol ![Ausklappen-Knopf](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-ausklappen.png) lassen sich Vorschauansichten der jeweils zu diesen Werken vorhandenen Bilddateien ausklappen.*
+*Auf der Entitätsseite einer Künstler-Person sind, unter ‚hat geschaffen‘, alle ihre in der Datenbank verzeichneten Werke zu finden. Durch Klicken auf das Symbol ![Ausklappen-Knopf](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-ausklappen.png) lassen sich Vorschauansichten der jeweils zu diesen Werken vorhandenen Bilddateien ausklappen.*
 
 ## Expertensuche
 
@@ -296,22 +296,22 @@ finden und auf der Entitätsseite des Künstlers die Werke durchsehen.
 
 * *Ein bestimmtes Werk eines bestimmten Künstlers:*
 <br/>Methode: Einfache Suche
-(Entitätstyp: "Werk"; Sucheingabe: "Werktitel" "Künstlername")
+(Entitätstyp: „Werk“; Sucheingabe: „Werktitel“ „Künstlername“)
 <br/>Alternativ bietet sich die Navigation zur Entitätsseite des Künstlers an,
 falls kein Ergebnis vorliegt, das Werk aber unter anderem Namen geführt wird.
 
 * *Alle Werke eines bestimmten Künstlers in einem bestimmten Museum:*
 <br/>Methode: Einfache Suche
-(Entitätstyp: "Werk"; Sucheingabe: "Künstlername" "Museum")
+(Entitätstyp: „Werk“; Sucheingabe: „Künstlername“ „Museum“)
 
 * *Alle Bauwerke eines bestimmten Architekten in einem bestimmten Ort:*
 <br/>Methode: Einfache Suche
-(Entitätstyp: "Werk"; Sucheingabe: "Architektenname" "Ort")
+(Entitätstyp: „Werk“; Sucheingabe: „Architektenname“ „Ort“)
 
 * *Alle Werke eines bestimmten Motivs (Titel) in einem bestimmten Zeitraum:*
 <br/>Methode: Expertensuche
-(Entitätstyp: "Werk"; Sucheingabe [Bsp.]: Name: "Christus Ölberg" Datierung:
-"1400 bis 1600")
+(Entitätstyp: „Werk“; Sucheingabe [Bsp.]: Name: „Christus Ölberg“ Datierung:
+„1400 bis 1600“)
 
 * *Alle Werke eines Künstlers in einem bestimmten Zeitraum:*
 <br/>Methode: Expertensuche
