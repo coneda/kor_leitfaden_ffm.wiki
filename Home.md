@@ -254,7 +254,7 @@ Die 'Medien' selbst sind nicht eigenständig, sondern über mit ihnen verknüpft
 *In den Suchergebnissen angezeigten Entitäten zugehörige Abbildungen - ‚Medien‘ - (siehe Markierung) dienen als direkter Link zu der jeweiligen Bilddatei, nicht zu der entsprechend als Suchergebnis gelisteten Entität.*
 
 **Entitätsnummer**<br/>
-KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des 'Mediums' angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zur entsprechenden Entität ohne die Suchmaske bemühen zu müssen.
+KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des ‚Mediums‘ angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zur entsprechenden Entität ohne die Suchmaske bemühen zu müssen.
 
 **UUID**<br/>
 Die UUID ist eine automatisch generierte Zeichenfolge, welche die Entität eindeutig identifiziert. Diese wird einmalig vergeben und bleibt persistent, die Entität lässt sich also unabhängig von Veränderungen in Titel/Name und Entitätsnummer über die UUID immer finden. Die UUID wird auf der Entitätsseite unter den Stammdaten aufgeführt. Die UUID lässt sich über die Einfache Suche und die Expertensuche eingeben (suchen).
@@ -278,7 +278,7 @@ Die Verknüpfungen bieten neben der reinen Information auch bei der Bildrecherch
 Bei der Expertensuche können sie genau definieren, welche Verbindung zwischen
 den Suchbegriffen stehen soll. Die Expertensuche bietet zunächst die
 Möglichkeit nach einer bestimmten Entität zu suchen und diese u.a. über eine
-Datierung zu definieren. Durch die Ergänzung von 'weiteren Kriterien' können Sie die
+Datierung zu definieren. Durch die Ergänzung von ‚weiteren Kriterien‘ können Sie die
 Suchanfrage über bestimmte Relationen zu anderen Suchbegriffen spezifizieren.
 Bei einer Suche mit weiteren Kriterien kann die obere Suchmaske auch leer
 gelassen werden und die Anfrage ausschließlich über die verknüpften Entitäten
@@ -315,8 +315,8 @@ falls kein Ergebnis vorliegt, das Werk aber unter anderem Namen geführt wird.
 
 * *Alle Werke eines Künstlers in einem bestimmten Zeitraum:*
 <br/>Methode: Expertensuche
-(Entitätstyp: "Werk"; Sucheingabe [Bsp.]: Datierung: "1910 bis 1915"; Weitere
-Kriterien "wurde geschaffen von" hinzufügen: "Picasso")
+(Entitätstyp: „Werk“; Sucheingabe [Bsp.]: Datierung: „1910 bis 1915“; Weitere
+Kriterien „wurde geschaffen von“ hinzufügen: „Picasso“)
 
 ----
 
@@ -327,13 +327,13 @@ Während der Recherche können sie beliebig viele Entitäten in die Zwischenabla
  Sie können eine Entität sowohl über das Häkchen in der Suchergbnisliste als
  auch über das Symbol auf der Entitätsseite in die Zwischenablage legen.
 
-Um später die gefundenen Abbildungen gesammelt herunterladen zu können, ist es wichtig die Abbildungsentitäten, die 'Medien', (nicht die Werkentitäten) in einer entsprechenden 'Eigenen Gruppe' zu speichern. Das Ablegen von Entitäten in einer 'Eigenen Gruppe' läuft über den Zwischenschritt der Speicherung in der Zwischenablage.
-Von dort können die Entitäten weiter in eine Gruppe verschoben werden. Wählen Sie dafür in der Zwischenablage sämtliche in die 'Eigene Gruppe'
-zu verschiebenden Entitäten durch ein Häkchen vor den jeweiligen Entitäten an und klicken dann im Dropdownmenü 'Aktion' die Option 'einer eigenen Gruppe hinzufügen'. Klicken Sie nun auf den ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png) Button. <br/>Sie können sich, in der entsprechenden 'Eigenen Gruppe', über das "zip"-Symbol ![Zip-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-zip.png) alle Abbildungen in dieser Gruppe, gesammelt in einer Zip-Datei ziehen.
+Um später die gefundenen Abbildungen gesammelt herunterladen zu können, ist es wichtig die Abbildungsentitäten, die ‚Medien‘, (nicht die Werkentitäten) in einer entsprechenden ‚Eigenen Gruppe‘ zu speichern. Das Ablegen von Entitäten in einer ‚Eigenen Gruppe‘ läuft über den Zwischenschritt der Speicherung in der Zwischenablage.
+Von dort können die Entitäten weiter in eine Gruppe verschoben werden. Wählen Sie dafür in der Zwischenablage sämtliche in die ‚Eigene Gruppe‘
+zu verschiebenden Entitäten durch ein Häkchen vor den jeweiligen Entitäten an und klicken dann im Dropdownmenü ‚Aktion‘ die Option ‚einer eigenen Gruppe hinzufügen‘. Klicken Sie nun auf den ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png) Button. <br/>Sie können sich, in der entsprechenden ‚Eigenen Gruppe‘, über das „zip“-Symbol ![Zip-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-zip.png) alle Abbildungen in dieser Gruppe, gesammelt in einer Zip-Datei ziehen.
 
 
 <br/>![Zwischenablage-Gruppe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/eigene-gruppe-zfg.png)<br/>
-*Um Entitäten einer 'Eigenen Gruppe' hinzuzufügen, ist die entsprechende Aktion in der Zwischenablage zu wählen.*
+*Um Entitäten einer ‚Eigenen Gruppe‘ hinzuzufügen, ist die entsprechende Aktion in der Zwischenablage zu wählen.*
 
 
 # Eingabe
