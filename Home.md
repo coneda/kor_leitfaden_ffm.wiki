@@ -829,7 +829,7 @@ notwendig. Weiterhin können die _Voreingestellte Bezeichnung für Datierungen_
 und die Feldbeschriftungen für den Namen und den eindeutigen Namen der Entitäten
 gesetzt werden.
 
-[Ab Version 3.0.0] lassen sich weitere Parameter pro Entitätstyp einstellen: Über _Schema_ und _Schema Url_ kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Typen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Wenn ein oder mehrere _Stammtypen_ angegeben werden, kann eine Hierarchie von Entitätstypen erzeugt werden, diese Struktur wird dann über die Schnittstellen mit ausgegeben. Dabei können Entitätstypen als _abstrakt_ festgelegt werden, wodurch dazu keine Entitäten angelegt werden können, und sie reine hierarchische Bindeglieder darstellen.
+**[Ab Version 3.0.0]** lassen sich weitere Parameter pro Entitätstyp einstellen: Über ‚Schema‘ und ‚Schema Url‘ kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Typen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Wenn ein oder mehrere ‚Stammtypen‘ angegeben werden, kann eine Hierarchie von Entitätstypen erzeugt werden, diese Struktur wird dann über die Schnittstellen mit ausgegeben. Dabei können Entitätstypen als ‚abstrakt‘ festgelegt werden, wodurch dazu keine Entitäten angelegt werden können, und sie reine hierarchische Bindeglieder darstellen.
 
 ### Felder definieren
 
