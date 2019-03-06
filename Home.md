@@ -949,3 +949,15 @@ werden. Über die _Gruppenzugehörigkeit_ wird der Benutzer einer oder mehreren
 Benutzergruppen zugeordnet. Zuletzt lassen sich für den jeweiligen Benutzer
 administrative Rollen angeben, wodurch Zugriff auf den Navigationspunkt
 "Administration" gewährt wird.
+
+# Schnittstellen
+
+Zur automatischen Eingabe und Ausgabe der Inhalte der ConedaKOR Installationen, können Schnittstellen verwendet werden.
+
+## OAI-PMH
+
+[OAI-PMH](https://www.openarchives.org/pmh/) ist ein Format, das hauptsächlich für die Archivierung und Migration von Metadaten eingesetzt wird. Dabei steht der verlässliche und wiederholbare Transfer im Vordergrund. Genaueres entnehmen Sie bitte der [Schnittstellen-Dokumentation](https://github.com/coneda/kor#oai-pmh).
+
+## JSON
+
+Seit Version 2.0.0 sind verschiedene Teile der Applikation über das Web-Interface hinaus auch über die JSON Schnittstelle steuerbar und abfragbar. Ab Version 4.0.0 verwendet auch das Web-Interface selbst diese Schnittstelle, wodurch sichergestellt ist, dass sie den Funktionsumfang von ConedaKOR vollständig abdeckt. Genaueres entnehmen Sie bitte der [Schnittstellen-Dokumentation](https://github.com/coneda/kor#rest-json).
