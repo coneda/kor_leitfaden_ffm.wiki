@@ -2,7 +2,7 @@
 
 # Grundlagen
 
-ConedaKOR wurde für die Archivierung, Verwaltung und Recherche von Bild- und Metadaten auf einer gemeinsamen webbasierten Oberfläche entwickelt und ist konzeptuell als Graphdatenbanksystem realisiert worden. Der Datengraph stellt sich dabei als ein Netzwerk aus virtuellen Entitäten und deren Verknüpfungen zueinander dar und ein Graph besteht somit im Wesentlichen aus Knoten und Beziehungen (Kanten), die jeweils zwei der Knoten miteinander verbinden. Im von ConedaKOR realisierten Graphmodell sind diese Knoten und Kanten typisiert, d.h. übergeordneten Typen zugeordnet, über welche die möglichen Verknüpfungen im Graphen eingeschränkt werden können. Durch weitere freie Attribute können die Knoten zusätzlich näher bestimmt werden.
+ConedaKOR wurde für die Archivierung, Verwaltung und Recherche von Bild- und Metadaten auf einer gemeinsamen webbasierten Oberfläche entwickelt und ist konzeptuell als Graphdatenbanksystem realisiert worden. Der Datengraph stellt sich dabei als ein Netzwerk aus virtuellen Entitäten und deren Verknüpfungen zueinander dar und ein Graph besteht somit im Wesentlichen aus Knoten und Beziehungen (Kanten), die jeweils zwei der Knoten miteinander verbinden. Im von ConedaKOR realisierten Graphenmodell sind diese Knoten und Kanten typisiert, d.h. übergeordneten Typen zugeordnet, über welche die möglichen Verknüpfungen im Graphen eingeschränkt werden können. Durch weitere freie Attribute können die Knoten zusätzlich näher bestimmt werden.
 
 ## **System** 
 
@@ -26,24 +26,21 @@ sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht.
 Es lassen sich für ConedaKOR drei Arten von Nutzern ausmachen,
 die mit der Datenbank arbeiten:
 * A. Nutzer, welche ihre Recherche auf ConedaKOR stützen
-* B. Editoren, welche das Bildmaterial und Metadaten in die Datenbank einpflegen 
-* C. Administratoren, welche zusätzlich noch die interne Nutzerverwaltung bedienen, Sammlungen erstellen / verwalten können und Zugriff auf Fehlerberichte / Statistiken haben.  
+* B. Editoren, welche das Bildmaterial und die Metadaten in die Datenbank einpflegen 
+* C. Administratoren, welche zusätzlich noch die interne Nutzerverwaltung bedienen, Sammlungen erstellen / verwalten können und Zugriff auf Fehlerberichte und Statistiken haben.  
 
 Im Weiteren wird die Bezeichnung „Nutzer A“, „Nutzer B“ und „Nutzer C“ zur Differenzierung benutzt, da sich u.a. die Oberfläche von ConedaKOR für diese drei Nutzerarten aufgrund von unterschiedlichen Berechtigungen signifikant unterscheidet.
 
 ## **Entität**
-In ConedaKOR ist die Entität die virtuelle Erscheinungsform der
-auch real voneinander zu unterscheidenden Gegenstände oder Kategorien
-wissenschaftlicher, kunsthistorischer Arbeit (Werk/Original,
-Abbildung/Reproduktion, Künstler, Aufbewahrungsort, Literatur, etc.).
+In ConedaKOR entsprechen die Entitäten den virtuellen Erscheinungsformen der auch real voneinander zu unterscheidenden Gegenstände oder Kategorien wissenschaftlicher, kunsthistorischer Arbeit (Werk/Original, Abbildung/Reproduktion, Künstler, Aufbewahrungsort, Literatur, etc.).
 Die wichtigsten – in der ConedaKOR-Installation des Frankfurter Kunstgeschichtlichen Instituts vorhandenen – Entitätstypen heißen: ‚Werk‘, ‚Medium‘, ‚Person‘, ‚Institution‘, ‚Ort‘
 und ‚Literatur‘. Daneben finden sich hier auch noch die Entitätstypen ‚Ausstellung‘, ‚Personengruppe‘ und ‚Text‘.<br/>
 Die Entitäten sind die Träger von Informationen, die auf zweierlei Art und Weise angezeigt werden: 
 * I. Metadaten der einzelnen Entität 
 * II. Verknüpfungen zu anderen Entitäten
 
-Beim Eintitätstyp *Werk* wären die Angaben unter ‚Synonyme‘ (alternative Werktitel), ‚Datierung‘, ‚Material und Technik‘
-oder ‚Maße‘ Beispiel für Fall 1. Unter die zweite Kategorie fielen hier beispielsweise die Verknüpfungen ‚Basisdaten zum Werk aus‘ (Angabe der Literatur, aus welcher die Informationen zum Werk entnommen sind), ‚befindet sich in‘ oder auch ‚wurde geschaffen von‘.
+Beim Entitätstyp *Werk* wären die Angaben unter ‚Synonyme‘ (alternative Werktitel), ‚Datierung‘, ‚Material und Technik‘
+oder ‚Maße‘ Beispiele für Fall 1. Unter die zweite Kategorie fielen hier beispielsweise die Verknüpfungen ‚Basisdaten zum Werk aus‘ (Angabe der Literatur, aus welcher die Informationen zum Werk entnommen sind), ‚befindet sich in‘ oder auch ‚wurde geschaffen von‘.
 
 ## **Verknüpfung**
 Wie schon angedeutet, besteht ein Großteil der Informationen zu den
@@ -51,7 +48,7 @@ verschiedenen Entitäten darin, dass sie in Bezug zu anderen Entitäten
 gesetzt werden. Es werden dabei immer zwei Entitäten miteinander
 verknüpft. Beide Entitäten erhalten somit eine Verknüpfung zur jeweils
 anderen Entität. Die Art der Relation wird durch die Benennung der jeweiligen
-Verknüpfung mit einer anderen Entität deutlich und die Benamung der Relationstypen ist frei konfigurierbar.
+Verknüpfung mit einer anderen Entität deutlich und die Kennzeichnung der Relationstypen ist frei konfigurierbar.
 Wird in der Frankfurter ConedaKOR-Installation zum Beispiel ein Werk mit einem
 Künstler verknüpft, erscheint beim Werk der Künstlername unter der Benennung
 ‚wurde geschaffen von‘, während beim Künstler das Werk unter der Benennung
@@ -88,7 +85,7 @@ Sitzungsbereich aufklappen.
 
 **Gruppen**
 <br/>
-* **Globale** Globale Gruppen sind von allen Benutzern zugänglich. Abbildungen, die für Veranstaltungen eingegeben werden, können unter einer globalen Gruppe zusammengefasst werden.
+* **Globale** Globale Gruppen sind für alle Benutzer zugänglich. Abbildungen, die für Veranstaltungen eingegeben werden, können unter einer globalen Gruppe zusammengefasst werden.
 * **Eigene** Persönliche Zusammenstellungen von Entitäten können als eigene Gruppe gespeichert werden. Beim Dateiupload legt das System eine ‚Eigene Gruppe‘ mit den hochgeladenen Abbildungen an. Auf der Uploadseite kann sowohl der Name eingegeben (standardmäig das aktuelle Datum) als auch eine Freigabe (als Freigegebene Gruppe) erteilt werden.
 * **Freigegebene** Eigene Gruppen können freigegeben und für andere Benutzern der KOR-Installation zugänglich gemacht werden. Insbesondere beim gemeinsamen Arbeiten bei der Dateneingabe empfiehlt sich die Nutzung einer freigegebenen Gruppe. Diese Gruppen erscheinen dann unter diesem Menüpunkt. 
 * **Veröffentlichte** Eine Gruppe kann für eine bestimmte Zeit ‚veröffentlicht‘ werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
