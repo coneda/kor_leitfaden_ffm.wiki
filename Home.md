@@ -847,7 +847,7 @@ der [Reguläre Ausdruck](https://rubular.com/) zur Validierung angegeben werden.
 Der _Name_ des Feldes muss aus Kleinbuchstaben und Unterstrichen gebildet
 werden. Über _Attributname bei Entität_, _Anzeige im Bearbeitenformular_ und
 _Anzeige im Suchformular_ kann die Anzeige des Feldnamens auf der Entitätsseite,
-dem Bearbeitenformular und dem Suchfulmar angepasst werden. Ist _Bei Entität
+dem Bearbeitenformular und dem Suchformulmar angepasst werden. Ist _Bei Entität
 anzeigen_ nicht angewählt, wird das Feld und der Wert nicht auf der
 Entitätsseite angezeigt. Das Feld wird dort ohnehin nur angezeigt, wenn ein Wert
 dafür bei der jeweilige Entität eingegeben worden ist. Ein Feld kann als
