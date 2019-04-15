@@ -566,29 +566,29 @@ Bezeichnung ‚Lebensdaten‘ durch ‚Geburtsdatum‘ oder ‚Geburtsjahr‘.
   Geben Sie hier den Titel der Literatur an, inklusive des Untertitels.
 
   **Titelzusatz**<br/>
-  Sofern eine gleichnamige Literatur existiert, tragen Sie als Titelzusatz "Autorennamen, Jahr" ein.
+  Sofern eine gleichnamige Literatur existiert, tragen Sie als Titelzusatz „Autorennamen, Jahr“ ein.
 
   **ISBN**; **Erscheinungsjahr**; **Ausgabe**; **Verlag**<br/>
-  Die ISBN-Nummer, Erscheinungsjahr und Ausgabe der Literatur und der Name des Verlags<br/>
+  Die ISBN-Nummer, das Erscheinungsjahr und die Ausgabe der Literatur und der Name des Verlags<br/>
   Die Eingabe der ISBN ist für die Vernetzung mit anderen Datenbanken besonders wichtig!
 
   Die Felder **Kommentar**, **Synonyme**, **Weitere Eigenschaften** haben bei der Literatur keine Funktion.
 
 **Besondere Literatur**
-  * **Ausstellungskataloge:** Ausstellungskataloge werden durch ein "AK:" vor dem Titel gekennzeichnet.
-  * **Sammlungskataloge:** Sammlungskataloge werden durch ein "SK:" vor dem Titel gekennzeichnet. Bitte verknüpfen Sie in diesen Fall die Literatur auch mit der Institution.
-  * **Zeitschriften:** Für jeden Band wird eine eigene Entität angelegt. Im Namensfeld geben Sie den Titel der Zeitschrift, das Jahr und den Band an, ggf. auch das Heft (Titel der Zeitschrift.Band.Jahr,Heft). Der Aufsatz wird nicht extra erfasst.<br/> Bsp. "Simplicissimus.3.2008,6"
-  * **mehrbändige Literatur:** Die Bandnummer wird im Titelfeld angegeben. Bsp. "AK: Bernward von Hildesheim und das Zeitalter der Ottonen, Bd. 2"
+  * **Ausstellungskataloge:** Ausstellungskataloge werden durch ein „AK:“ vor dem Titel gekennzeichnet.
+  * **Sammlungskataloge:** Sammlungskataloge werden durch ein „SK:“ vor dem Titel gekennzeichnet. Bitte verknüpfen Sie in diesen Fall die Literatur auch mit der Institution.
+  * **Zeitschriften:** Für jeden Band wird eine eigene Entität angelegt. Im Namensfeld geben Sie den Titel der Zeitschrift, das Jahr und den Band an, ggf. auch das Heft (Titel der Zeitschrift.Band.Jahr,Heft). Der Aufsatz wird nicht extra erfasst.<br/> Bsp. „Simplicissimus.3.2008,6“
+  * **mehrbändige Literatur:** Die Bandnummer wird im Titelfeld angegeben. Bsp. „AK: Bernward von Hildesheim und das Zeitalter der Ottonen, Bd. 2“
 
 <br/>![Literatur-Anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/lit-anleg.png)<br/>
-*Die Eingabemaske zum Anlegen einer 'Literatur'.*
+*Die Eingabemaske zum Anlegen einer ‚Literatur‘.*
 
 ### Institution
 **Name**<br/>
-Hier sollte, sofern vorhanden, der deutsche Name der Institution eingetragen werden.
+Hier sollte, sofern möglich, der deutsche Name der Institution eingetragen werden.
 Existiert kein deutscher Name, wählen Sie bitte nach Möglichkeit die internationale,
 englischsprachige Bezeichnung. Weitere Übersetzungen und die landessprachliche
-Originalbezeichnung können unter 'Synonyme' eingetragen werden.
+Originalbezeichnung können unter ‚Synonyme‘ eingetragen werden.
 
 **Namenszusatz**<br/>
 Zur Unterscheidung von gleichnamigen Institutionen sollte vorrangig der Ortsname gewählt werden.
@@ -601,41 +601,42 @@ Die Institution muss aber dennoch mit dem Ort verknüpft werden. Bsp.:
   Übersetzungen bitte nur dann vornehmen, wenn sie eindeutig sind.
 
 **GND-ID**<br/>
-In das Feld 'GND-ID' wird die zugehörige Nummer der Gemeinsamen Körperschaftsdatei der DNB eingetragen.
+In das Feld ‚GND-ID‘ wird die zugehörige Nummer der Gemeinsamen Körperschaftsdatei der DNB eingetragen.
 
 <br/>![Institution-Bearbeiten](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/instit-bearb.png)<br/>
-*Eingabemaske einer Entität 'Institution'. Die Felder bestehend aus 'P' und einer Zahl wurden nach anlegen der Entität automatisch ausgefüllt.
-Bei den Datierungsangaben wurden zwei verschiedene 'Arten der Datierung' gegeben.*
+*Eingabemaske einer Entität ‚Institution‘. Die Felder bestehend aus ‚P‘ und einer Zahl wurden nach Anlegen der Entität automatisch ausgefüllt.
+Bei den Datierungsangaben wurden zwei verschiedene ‚Arten der Datierung‘ gegeben.*
 
 **Besonderheiten**
 * **Bauwerke als Institution und Werk**
-  Ein Bauwerk kann sowohl Gegenstand kunsthistorischer Wissenschaft sein und gleichzeitig Aufbewahrungsort für Kunstwerke sein.
-  In diesem Fall wird das Bauwerk als 'Werk' und als 'Institution' angelegt und beide Entitäten über die Relation 'ist äquivalent zu' verbunden.
+  Ein Bauwerk kann sowohl Gegenstand kunsthistorischer Wissenschaft als auch Aufbewahrungsort für Kunstwerke sein.
+  In diesem Fall wird das Bauwerk als ‚Werk‘ und als ‚Institution‘ angelegt und beide Entitäten über die Relation ‚ist äquivalent zu‘ verbunden.
 
-* **Privatsammlung/Privatbesitz** Befindet sich ein Werk in Privatbesitz, wird keine 'Institution' erstellt oder verknüpft, sondern eine 'Weitere Eigenschaft' bei der Entität 'Werk' angelegt.
+* **Privatsammlung/Privatbesitz** Befindet sich ein Werk in Privatbesitz, wird keine ‚Institution‘ erstellt oder verknüpft, sondern eine ‚Weitere Eigenschaft‘ bei der Entität ‚Werk‘ angelegt.
 
 * **Sammlungen**
 Sammlungen werden nur dann als Entität angegeben, wenn deren Name auch der
-Name eines öffentlich zugänglichen Aufbewahrungsorts ist. Die 'Institution' gibt den Ort an, wo sich das
-Original des 'Werks' befindet, nicht wessen Eigentum das Original ist.<br/>
+Name eines öffentlich zugänglichen Aufbewahrungsorts ist. Die ‚Institution‘ gibt den Ort an, wo sich das
+Original des Kunstwerks befindet, nicht wessen Eigentum es ist.<br/>
 Ist das Werk Eigentum einer Privatperson und in deren
-Besitz, kann dies bei der Entität 'Werk' unter 'Weitere Eigenschaften' genau angegeben werden (Bsp.: 'Aufbewahrungsort:' *Neil G. Bluhm*).<br/>
+Besitz, kann dies bei der Entität ‚Werk‘ unter ‚Weitere Eigenschaften‘ genau angegeben werden (Bsp.: „Aufbewahrungsort:“ *Neil G. Bluhm*).<br/>
 Um einer besseren Übersichtlichkeit willen, sollten Werke,
-welche Teil einer großen Sammlung sind und sich in öffentlich zugänglichen Institutionen mit Ausstellungsstücken
+die Teil einer großen Sammlung sind und sich in öffentlich zugänglichen Institutionen mit Ausstellungsstücken
 aus verschiedenen
-großen Sammlungen befinden, mit der öffentlich zugänglichen 'Institution' verknüpft werden. Der Name der entsprechenden Sammlung kann dann
-bei der Verknüpfung unter 'Weitere Eigenschaften' angegeben werden.
+großen Sammlungen befinden, mit der öffentlich zugänglichen ‚Institution‘ verknüpft werden. Der Name der entsprechenden Sammlung kann
+bei der Verknüpfung unter ‚Weitere Eigenschaften‘ angegeben werden.
 
 <br/>![Sammlungen-Institution](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/sammlung-anl.png)<br/>
-*Bei der Entität 'Werk' kann in der Verknüpfungsmaske unter 'Weitere Eigenschaften' die Zugehörigkeit zu einer Sammlung
-innerhalb einer 'Institution' angegeben werden.*
+*Bei der Entität ‚Werk‘ kann in der Verknüpfungsmaske unter ‚Weitere Eigenschaften‘ die Zugehörigkeit zu einer Sammlung
+innerhalb einer ‚Institution‘ angegeben werden.*
 
 ### Ort
 **Name**<br/>
-Hier sollte, sofern vorhanden, der gängige deutsche Name des Ortes eingetragen werden. Existiert kein deutscher Name, wählen Sie bitte nach Möglichkeit die internationale, englischsprachige Bezeichnung. Weitere Übersetzungen und die landessprachliche Originalbezeichnung können unter 'Synonyme' eingetragen werden.
+Hier sollte, sofern vorhanden, der gängige deutsche Name des Ortes eingetragen werden. Existiert kein deutscher Name, wählen Sie bitte nach Möglichkeit die internationale, englischsprachige Bezeichnung. Weitere Übersetzungen und die landessprachliche Originalbezeichnung können unter ‚Synonyme‘ eingetragen werden.
 
 **Eindeutiger Name**<br/>
-Für den Fall, dass derselbe Name bereits vorhanden ist (und es sich nicht um denselben Ort handelt), müssen Sie einen "eindeutigen Titel" eingeben. Es empfiehlt sich das Schema 'Ortsname (Land)' oder 'Ortsname (Bundesstaat)'.
+Für den Fall, dass derselbe Name bereits vorhanden ist (und es sich nicht um denselben Ort handelt), müssen Sie einen 
+‚Eindeutigen Titel‘ eingeben. Es empfiehlt sich das Schema ‚Ortsname (Land)‘ oder ‚Ortsname (Bundesstaat)‘.
 
 **Synonyme**<br/>
 Hier können Variationen und Übersetzungen eingetragen werden.
@@ -644,7 +645,7 @@ Hier können Variationen und Übersetzungen eingetragen werden.
    Name: *Mailand*<br/> Synonyme: *Milano*
 
 <br/>![Ort-Anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/ort-anl.png)<br/>
-*Die Eingabemaske zum Anlegen einer Entität 'Ort'.*
+*Die Eingabemaske zum Anlegen einer Entität ‚Ort‘.*
 
 ## Verknüpfungsschemata
 
@@ -688,83 +689,83 @@ Hier können Variationen und Übersetzungen eingetragen werden.
 ## Nutzung der Zwischenablage
 
 Die Zwischenablage dient nicht nur als vorübergehende Sammlung von Entitäten,
-sondern kann auch dazu verwendet werden Operationen mit mehreren Entitäten
+sondern kann auch dazu verwendet werden, Operationen mit mehreren Entitäten
     durchzuführen. Dies ist besonders bei der Eingabe nützlich.<br/>
     Unter der Zwischenablage finden sich zwei Dropdownmenüs:
-    Das Menü 'Auswahl' erlaubt es, in einem Klick ausschließlich Entitäten eines beliebigen
-    Typs auszuwählen. Im Menü 'Aktion' können Sie die gewünschte Operation definieren, die sie
+    Das Menü ‚Auswahl‘ erlaubt es, in einem Klick ausschließlich Entitäten eines beliebigen
+    Typs auszuwählen. Im Menüfeld ‚Aktion‘ können Sie die gewünschte Operation definieren, die sie
     mit den ausgewählten Entitäten dürchführen möchten. Über den Befehl ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png)
     wird diese Operation dann durchgeführt. Ein Beispiel:
   * Sie haben mehrere Werke eines Künstlers angelegt. Legen Sie jedes Werk in
       die Zwischenablage. Nach dem Anlegen (oder Suchen) der Entität des Künstlers
-      markieren Sie diese als 'Aktuelle Entität'. Nun wählen sie in der
-      Zwischenablage enteder manuell über Häkchen oder über das Auswahlmenü die
+      markieren Sie diese als ‚Aktuelle Entität‘. Nun wählen sie in der
+      Zwischenablage entweder manuell über Häkchen oder über das Auswahlmenü die
       entsprechenden Werke aus. Im Dropdownmenü der Aktionen können sie durch die
-      Auswahl 'verknüpfen mit' alle 'Werke' gleichzeitig mit der Entität der 'Person'
+      Auswahl ‚verknüpfen mit‘ alle ‚Werke‘ gleichzeitig mit der Entität der ‚Person‘
       verknüpfen. Achten Sie allerdings darauf, dass hier nur eine Relation ausgewählt
-      werden kann und diese für alle 'Werke' passen muss.
+      werden kann und diese für alle ‚Werke‘ passen muss.
 
 <br/>![Optionen-Zwischenablage](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/opt-zwsal.png)<br/>
-*Entitäten, welche in der 'Zwischenablage' gespeichert sind, können in Gruppen mit einer anderen Entität verknüpft werden.*
+*Entitäten, welche in der ‚Zwischenablage‘ gespeichert sind, können in Gruppen mit einer anderen Entität verknüpft werden.*
 
 Des Weiteren besteht über die Zwischenablage die Möglichkeit, Entitäten, welche versehentlich mehrfach zu
 dem selben Gegenstand angelegt wurden, zu einer einzigen Entität zusammenzuführen. Diese Operation
-nennt sich 'verschmelzen'.
+nennt sich ‚verschmelzen‘.
 
 # Administration
 
-Mit den Benutzerrechten `Verwaltung von globalen Gruppen`, `Anlegen und ändern von Relationen`, `Verwaltung von Entitätstypen` und `Admin` werden der Navigationspunkt "Administration" und je nach konkretem Benutzerrecht weitere Unterpunkte sichtbar. Hierüber lässt sich das generelle Verhalten von ConedaKOR aber auch das Schema der verfügbaren Entitätstypen und Relationen festlegen
+Mit den Benutzerrechten ‚Verwaltung von globalen Gruppen‘, ‚Anlegen und ändern von Relationen‘, ‚Verwaltung von Entitätstypen‘ und ‚Admin‘ werden der Navigationspunkt „Administration“ und je nach konkretem Benutzerrecht weitere Unterpunkte sichtbar. Hierüber lässt sich das generelle Verhalten von ConedaKOR aber auch das Schema der verfügbaren Entitätstypen und Relationen festlegen.
 
 ## Allgemein
 
-Die Einstellungen sind in vier Kategorien eingeteilt:
+Die allgemeinen Einstellungen sind in vier Kategorien eingeteilt:
 
 Unter **Seitenbetreiber** finden sich Optionen zum Branding der Installation:
 
 * _Name_: Der Name der Institution oder Person, die für diese Installation und
   deren Inhalte verantwortlich ist
 * _Mailadresse_: Diese Adresse wird vom System als Absenderadresse verwendet und
-  dient außerdem als Zieladresse für den Navigationspunkt "Einen Fehler melden"
+  dient außerdem als Zieladresse für den Navigationspunkt „Einen Fehler melden“
 * _Text für die Nutzungsbedingungen_ legt den Inhalt der Seite fest, die über
-  den Navigationspunkt "Nutzungsbedingungen" erreichbar ist
+  den Navigationspunkt „Nutzungsbedingungen“ erreichbar ist
 * _Text für das Impressum_ legt den Inhalt der Seite fest, die über
-  den Navigationspunkt "Impressum / Datenschutzerklärung" erreichbar ist
+  den Navigationspunkt „Impressum / Datenschutzerklärung“ erreichbar ist
 
-Unter **Server** muss die exakte Url angegeben werden, unter der diese
+Unter **Server** muss die exakte URL angegeben werden, unter der diese
 Installation betrieben wird:
 
-* für _Protokoll_ ist zwischen `http` und `https` zu wählen
+* für _Protokoll_ ist zwischen ‚http‘ und ‚https‘ zu wählen
 * _Server_ entspricht dem DNS Namen der Installation
-* der _Port_ ergibt sich üblicherweise aus dem Protokoll (`http -> 80`,
- `https -> 443`), davon kann aber auch abgewichen werden
+* der _Port_ ergibt sich üblicherweise aus dem Protokoll (‚http -> 80‘,
+ ‚https -> 443‘), davon kann aber auch abgewichen werden
 
 Unter *Anwendung* kann das Verhalten von ConedaKOR angepasst werden:
 
 * die _Voreingestellte Sprache_ wird für Besucher ohne Anmeldung und neue
-  Benutzer angewendet
+  Benutzer angewendet.
 * nach erfolgreicher Anmeldung wird der Benutzer auf die
   _Standardseite nach dem Login_ weitergeleitet. Der Benutzer hat in seinen
-  Profileinstellungen die Möglichkeit dies zu ändern
+  Profileinstellungen die Möglichkeit dies zu ändern.
 * _Maximale Größe für Download von Gruppen im Vordergrund in MB_: Gruppen aller
   Art lassen sich als Zip-Datei herunterladen. Erreicht die voraussichtliche
   größe der Datei diesen Wert, so wird sie im Hintergrund erzeugt und der
-  Benutzer erhält eine Mail, wenn sie bereit steht.
+  Benutzer erhält eine Email, wenn die Datei bereit steht.
 * die _Maximale Dateigröße für Uploads_ legt fest, welche Größe hochgeladene
-  Medien maximal haben dürfen
+  Medien maximal haben dürfen.
 * über _Anzahl der vorgehaltenen aktuellen Entitäten_ kann die Länge der Historie
-  der aktuellen Entitäten im Sitzungsbereich angepasst werden
+  der aktuellen Entitäten im Sitzungsbereich angepasst werden.
 * _Primäre Verknüpfungen_ und _Sekundäre Verknüpfungen_ bilden gemeinsam die
-  Beschriftung von Medien in Galerie-Ansichten (etwa unter "Neue Einträge"). Die
-  über diese Relationen Verknüpften Entitäten werden unter dem Medium angezeigt
+  Beschriftung von Medien in Galerie-Ansichten (etwa unter „Neue Einträge“). Die
+  über diese Relationen Verknüpften Entitäten werden unter dem Medium angezeigt.
 * über _Titel der Willkommensseite_ und _Text der Willkommensseite_ lässt sich
-  der Begrüßungstext der Willkommensseite ändern
+  der Begrüßungstext der Willkommensseite ändern.
 
-Unter *Hilfe* kann für einzelne Seiten von ConedaKOR individuelle Hilfetexte
-eingebunden werden. Diese Hilfe ist dann für Benutzer über das Fragezeichen in der
+Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte
+eingebunden werden. Diese Hilfe ist für Benutzer über das ‚Fragezeichen‘ in der
 oberen rechten Ecke erreichbar.
 
 * wenn _Genereller Hilftetext (/static/help)_ befüllt wird, wird ein
-  zusätzlicher Navigationspunkt "Hilfe" eingeblendet, der zu einer Seite mit
+  zusätzlicher Navigationspunkt „Hilfe“ eingeblendet, der zu einer Seite mit
   diesem Inhalt führt
 * die anderen Punkte sind sind nach der jeweiligen Seite benannt
 
@@ -775,14 +776,13 @@ Hier lassen sich die verfügbaren Relationen anlegen und verwalten.
 Über
 ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif)
 kann eine weitere Relation angelegt werden, über
-![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) kann eine Relation bearbeitet und mit
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif)
-kann sie gelöscht werden.
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) kann eine Relation bearbeitet und über die Funktion
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) gelöscht werden.
 
 Eine Relation legt jeweils einen _Namen_ und die entsprechende _Umkehrung_ fest,
-also beispielsweise "hat geschaffen" und "wurde geschaffen von" sowie die beiden
+also beispielsweise „hat geschaffen“ und „wurde geschaffen von“ sowie die beiden
 Entitätstypen auf der jeweiligen Seite der Relation, in diesem Beispiel
-vielleicht "Person" und "Werk". Wenn mehrere Entitätstypen auf einer der beiden
+vermutlich „Person“ und „Werk“. Wenn mehrere Entitätstypen auf einer der beiden
 Seiten einsetzbar sein sollen, müssen mehrere, gleichnamige Relationen angelegt
 werden.
 
@@ -829,28 +829,28 @@ und
 ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
 
 Die Felder haben einen _Typ_, der einschränkt, welche Werte später bei der
-Eingabe zugelassen werden. Im Fall von "Regex" kann in einem zusätzlichen Feld
+Eingabe zugelassen werden. Im Fall von „Regex“ kann in einem zusätzlichen Feld
 der [Reguläre Ausdruck](https://rubular.com/) zur Validierung angegeben werden.
-"String" validiert die Eingabe nicht.
+„String“ validiert die Eingabe nicht. 
 
 Der _Name_ des Feldes muss aus Kleinbuchstaben und Unterstrichen gebildet
-werden. Über _Attributname bei Entität_, _Anzeige im Bearbeitenformular_ und
+sein. Über _Attributname bei Entität_, _Anzeige im Bearbeitenformular_ und
 _Anzeige im Suchformular_ kann die Anzeige des Feldnamens auf der Entitätsseite,
 dem Bearbeitenformular und dem Suchformulmar angepasst werden. Ist _Bei Entität
 anzeigen_ nicht angewählt, wird das Feld und der Wert nicht auf der
 Entitätsseite angezeigt. Das Feld wird dort ohnehin nur angezeigt, wenn ein Wert
 dafür bei der jeweilige Entität eingegeben worden ist. Ein Feld kann als
 _Identifier_ gekennzeichnet werden, wodurch Entitäten mit dem jeweiligen
-Feldwert über `/resolve/<Feldname>/<Feldwert>` auflösbar sind: Eine Entität
-"Leonardo" vom Typ "Person" mit Identifier-Feld "gnd_id" und Wert "118640445"
-wäre beispielsweise über `/resolve/gnd_id/118640445` auffindbar.
+Feldwert über ‚/resolve/<Feldname>/<Feldwert>‘ auflösbar sind: Eine Entität
+„Leonardo“ vom Typ „Person" mit Identifier-Feld „gnd_id“ und Wert „118640445“
+wäre beispielsweise über ‚/resolve/gnd_id/118640445‘ auffindbar.
 
 ### Generatoren definieren
 
 Generatoren sind eine Möglichkeit, die Werte der Entitäten in Links und andere
-HTML-Snippets umzuwandeln. Damit ist es etwa möglich, den Wert im Feld "gnd_id"
+HTML-Snippets umzuwandeln. Damit ist es etwa möglich, den Wert im Feld „gnd_id“
 als Link zum jeweiligen Eintrag bei der Deutschen Nationalbibliothek anzuzeigen,
-zum Beispiel `http://d-nb.info/gnd/118640445`.
+zum Beispiel ‚http://d-nb.info/gnd/118640445‘.
 
 Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
 ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
@@ -858,7 +858,7 @@ Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
 und
 ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
 
-Ein Generator besteht aus einem _Name_, der wieder aus Kleinbuchstaben und Unterstrichen bestehen muss und einer _Generatorvorschrift_. Hier wird eine HTML-Vorlage angegeben, die mit Platzhaltern versehen werden kann. Um bei obigem Beispiel zu bleiben:
+Ein Generator besteht aus einem _Name_, der wieder aus Kleinbuchstaben und Unterstrichen bestehen muss, und einer _Generatorvorschrift_. Hier wird eine HTML-Vorlage angegeben, die mit Platzhaltern versehen werden kann. Um bei obigem Beispiel zu bleiben:
 
 ```html
 <a
@@ -889,15 +889,15 @@ lassen sich die Entitäten einer Sammlung in eine andere verschieben.
 
 Für eine Sammlung muss ein eindeutiger _Name_ angegeben werden. Für jede
 Tätigkeit können dann eine oder mehrere Benutzergruppen angegeben werden, deren
-Benutzer dazu berechtigt sein sollen. So lassen sich die Berechtigungen für das
+Nutzer zu dieser Tätigkeit berechtigt sein sollen. So lassen sich die Berechtigungen für das
 _Anzeigen_, _Bearbeten_, _Erstellen_ und _Löschen_ einschränken. Für das Anlegen
 und Bearbeiten von Verknüpfungen muss der Benutzer berechtigt sein, zumindest
-beide Entitäten anzuzeigen und eine von beiden zu bearbeiten. Über _Originale herunterladen_ kann das Herunterladen der hochgeladenen Medien in Original-Form erlaubt werden. Mit _Tagging_ können Benutzer Entitäten verschlagworten, für die sie keine Bearbeitenrechte haben.
+beide Entitäten anzuzeigen und eine von beiden zu bearbeiten. Über _Originale herunterladen_ kann das Herunterladen der hochgeladenen Medien in Original-Form erlaubt werden. Mit _Tagging_ können Benutzer Entitäten verschlagworten, für die sie keine Bearbeitungsrechte haben.
 
 ## Benutzergruppen
 
 Hier lassen sich die oben schon erwähnten Benutzergruppen definieren. Ein
-Beutzer kann in mehreren Gruppen sein.
+Beutzer kann mehreren Gruppen angehören.
 
 Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
 ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
@@ -910,7 +910,7 @@ Eine Benutzergruppe legt einen _Name_ und eine optionale _Beschreibung_ fest.
 ## Benutzerverwaltung
 
 Die Benutzerverwaltung erlaubt das Verwalten der Benutzer, die sich an dieser
-Installation anmelden können. Benutzerkonten können nach bestimmter zeit
+Installation anmelden können. Benutzerkonten können nach einer bestimmten Zeit
 auslaufen.
 
 Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
@@ -922,19 +922,19 @@ Zusätzlich lassen sich über
 ![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif)
 die Anmeldeversuche des Benutzers zurücksetzen. Nach Klick auf
 ![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/reset_password.gif)
-wird für den Benutzer das Passwort neu generiert und ihm per Mail zugestellt.
+wird für den Benutzer das Passwort neu generiert und ihm per Email zugestellt.
 
-Für ein Benutzerkonto wird ein _Benutzername_ sowie eine Mail-Adresse zwingend
+Für ein Benutzerkonto wird ein _Benutzername_ sowie eine Email-Adresse zwingend
 festgelegt. Der _Vollständige Name_ kann optional für eine bessere Anzeige auf
 Entitätsseiten und zur besseren Übersicht angebeben werden. Wenn _Eigene
 Sammlung_ angewählt ist, hat der Benutzer exklusiven Zugriff auf eine
 persönliche Sammlung (Die Berechtigungen dazu können über den Navigationspunkt
-"Sammlungen" gesetzt werden). Über _Aktivierung_ kann optional eine Laufzeit des
-Kontos festgelegt werden. Nach dem Ablaufen, müssen Benutzer manuell erneuert
+„Sammlungen“ gesetzt werden). Über _Aktivierung_ kann optional eine Laufzeit des
+Kontos festgelegt werden. Nach dem Ablaufen müssen Benutzer manuell erneuert
 werden. Über die _Gruppenzugehörigkeit_ wird der Benutzer einer oder mehreren
-Benutzergruppen zugeordnet. Zuletzt lassen sich für den jeweiligen Benutzer
+Benutzergruppen zugeordnet. Zuletzt lassen sich für den jeweiligen Nutzer
 administrative Rollen angeben, wodurch Zugriff auf den Navigationspunkt
-"Administration" gewährt wird.
+„Administration“ gewährt wird. 
 
 # Schnittstellen
 
