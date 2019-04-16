@@ -543,13 +543,6 @@ Bezeichnung ‚Lebensdaten‘ durch ‚Geburtsdatum‘ oder ‚Geburtsjahr‘.
   Hier wird die zugehörige Nummer der GND eingetragen.
 
 **Sonderfälle**<br/>
-*  **Zuordnungen, Nachahmungen** Die früheren Bezeichnungen im Namensfeld „nach Dürer,
-  Albrecht“ werden nicht als Personen-Entität angelegt. Sofern das genaue
-  Bezugswerk nicht exisiert (in diesemFalle wird eine Werk-Werk-Beziehung angelegt, s.o.),
-  wird die Zuordnung zu der Künstlerperson wird mit einer ‚Weiteren Eigenschaft‘
-  angegeben.
-    * Bezeichner: *Nach*
-    * Wert: *Dürer*
 *  **Kein Name des Künstlers**<br/>
   Für den Fall, dass kein Name eingegeben werden kann, stehen folgende Möglichkeiten zur Auswahl:
     * **Entität anlegen**: Sofern eine Spezifizierung bekannt ist, die den Künstler zumindest beschreibt,
