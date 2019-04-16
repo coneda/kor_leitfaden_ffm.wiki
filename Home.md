@@ -33,8 +33,7 @@ Im Weiteren wird die Bezeichnung „Nutzer A“, „Nutzer B“ und „Nutzer C�
 
 ## **Entität**
 In ConedaKOR entsprechen die Entitäten den virtuellen Erscheinungsformen der auch real voneinander zu unterscheidenden Gegenstände oder Kategorien wissenschaftlicher, kunsthistorischer Arbeit (Werk/Original, Abbildung/Reproduktion, Künstler, Aufbewahrungsort, Literatur, etc.).
-Die wichtigsten – in der ConedaKOR-Installation des Frankfurter Kunstgeschichtlichen Instituts vorhandenen – Entitätstypen heißen: ‚Werk‘, ‚Medium‘, ‚Person‘, ‚Institution‘, ‚Ort‘
-und ‚Literatur‘. Daneben finden sich hier auch noch die Entitätstypen ‚Ausstellung‘, ‚Personengruppe‘ und ‚Text‘.<br/>
+Die wichtigsten – in der ConedaKOR-Installation des Frankfurter Kunstgeschichtlichen Instituts vorhandenen – Entitätstypen heißen: ‚Werk‘, ‚Medium‘, ‚Person‘, ‚Institution‘, ‚Ort‘ und ‚Literatur‘. Daneben finden sich hier auch noch die Entitätstypen ‚Ausstellung‘, ‚Personengruppe‘ und ‚Text‘.<br/>
 Die Entitäten sind die Träger von Informationen, die auf zweierlei Art und Weise angezeigt werden: 
 * I. Metadaten der einzelnen Entität 
 * II. Verknüpfungen zu anderen Entitäten
@@ -52,8 +51,7 @@ Verknüpfung mit einer anderen Entität deutlich und die Kennzeichnung der Relat
 Wird in der Frankfurter ConedaKOR-Installation zum Beispiel ein Werk mit einem
 Künstler verknüpft, erscheint beim Werk der Künstlername unter der Benennung
 ‚wurde geschaffen von‘, während beim Künstler das Werk unter der Benennung
-‚hat geschaffen‘ aufgeführt wird. Wird ein Werk mit einer Institution (z.B. einem Museum) verknüpft, erscheint in der Ansicht der Entität ‚Werk‘
-der Name der Institution unter der Benennung ‚befindet sich in‘, während in der
+‚hat geschaffen‘ aufgeführt wird. Wird ein Werk mit einer Institution (z.B. einem Museum) verknüpft, erscheint in der Ansicht der Entität ‚Werk‘ der Name der Institution unter der Benennung ‚befindet sich in‘, während in der
 Ansicht der Entität ‚Institution‘ das Werk unter der Benennung ‚bewahrt auf‘
 verknüpft ist. Ein und dieselbe Verknüpfung zweier Entitäten trägt also in der
 Ansicht einer der beiden entsprechend miteinander verknüpften
@@ -85,9 +83,9 @@ Sitzungsbereich aufklappen.
 
 **Gruppen**
 <br/>
-* **Globale** Globale Gruppen sind für alle Benutzer zugänglich. Abbildungen, die für Veranstaltungen eingegeben werden, können unter einer globalen Gruppe zusammengefasst werden.
+* **Globale** Globale Gruppen sind für alle Benutzer*innen zugänglich. Abbildungen, die für Veranstaltungen eingegeben werden, können unter einer globalen Gruppe zusammengefasst werden.
 * **Eigene** Persönliche Zusammenstellungen von Entitäten können als eigene Gruppe gespeichert werden. Beim Dateiupload legt das System eine ‚Eigene Gruppe‘ mit den hochgeladenen Abbildungen an. Auf der Uploadseite kann sowohl der Name eingegeben (standardmäßig das aktuelle Datum) als auch eine Freigabe (als Freigegebene Gruppe) erteilt werden.
-* **Freigegebene** Eigene Gruppen können freigegeben und für andere Benutzern der KOR-Installation zugänglich gemacht werden. Insbesondere beim gemeinsamen Arbeiten bei der Dateneingabe empfiehlt sich die Nutzung einer freigegebenen Gruppe. Diese Gruppen erscheinen dann unter diesem Menüpunkt. 
+* **Freigegebene** Eigene Gruppen können freigegeben und für andere Benutzer*innen der KOR-Installation zugänglich gemacht werden. Insbesondere beim gemeinsamen Arbeiten bei der Dateneingabe empfiehlt sich die Nutzung einer freigegebenen Gruppe. Diese Gruppen erscheinen dann unter diesem Menüpunkt. 
 * **Veröffentlichte** Eine Gruppe kann für eine bestimmte Zeit ‚veröffentlicht‘ werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
 
 
@@ -174,7 +172,7 @@ Die Funktionen unter **Globale Gruppen** erzeugen im Hauptfenster die Ansicht vo
   * Durch das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) werden Optionen wieder entfernt bzw. Objekte gelöscht.
   * Das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) löscht die entsprechende Entität oder Verknüpfung.
   * Das Symbol ![Pen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-pen.png) öffnet die Eingabemaske der Entität bzw. der Verknüpfung zum Bearbeiten.
-  * Über das Symbol ![Zwischenablage-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-map-on.png) lässt sich die Entität in der Zwischenablage speichern
+  * Über das Symbol ![Zwischenablage-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-map-on.png) lässt sich die Entität in der Zwischenablage speichern.
   * Das Symbol ![Entity-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-entity.png) dient zur Markierung einer Entität als ‚Aktuelle Entität‘.
 
 # Bildrecherche
@@ -188,9 +186,7 @@ Folgenden sollen daher die Möglichkeiten zur Bildrecherche mit ConedaKOR
 genauer erläutert werden.
 
 Das System stellt mehrere Möglichkeiten zum Suchen und Finden von Abbildungen und Informationen
-zur Verfügung. Je nach Zielsetzung der Recherche bieten sich unterschiedliche Strategien an. Grundsätzlich lässt sich zwischen der Suche über eine direkte Suchanfrage im Suchmenü,
-welche eine Ergebnisliste liefert, und der Navigation durch das System über die
-Entitäten und Verknüpfungen unterscheiden.
+zur Verfügung. Je nach Zielsetzung der Recherche bieten sich unterschiedliche Strategien an. Grundsätzlich lässt sich zwischen der Suche über eine direkte Suchanfrage im Suchmenü, welche eine Ergebnisliste liefert, und der Navigation durch das System über die Entitäten und Verknüpfungen unterscheiden.
 
 
 ## Die Einfache Suche
@@ -236,10 +232,7 @@ Suche entfernt werden.
 
 
 **Die Ergebnisliste**<br/>
-Im rechten Bereich werden die Suchergebnisse aufgelistet. Unter dem Titel wird
-der Entitätstyp aufgeführt. Sind mehrere Entitäten gefunden worden, können Sie
-über die Pfeilsymbole rechts oben weiterblättern, es werden jeweils 10
-Ergebnisse pro Seite angezeigt. Entitäten aus der Ergebnisliste der Suche können in die Zwischenablage aufgenommen werden, indem Sie in der Liste ein Häkchen im Kasten vor der Entität setzen.
+Im rechten Bereich werden die Suchergebnisse aufgelistet. Unter dem Titel wird der Entitätstyp aufgeführt. Sind mehrere Entitäten gefunden worden, können Sie über die Pfeilsymbole rechts oben weiterblättern, es werden jeweils 10 Ergebnisse pro Seite angezeigt. Entitäten aus der Ergebnisliste der Suche können in die Zwischenablage aufgenommen werden, indem Sie in der Liste ein Häkchen im Kasten vor der Entität setzen.
 
 Die ‚Medien‘ selbst sind nicht eigenständig, sondern über mit ihnen verknüpfte Entitäten in den Suchergebnissen gelistet. Sind in einer Ergebnisliste Vorschauansichten von Bildmaterial zu sehen, dienen die entsprechenden Abbildungen aber als direkter Link zum ‚Medium‘, also der Bilddatei selbst; dies ist unabhängig davon, unter welchem Entitätstyp die Abbildung in den Suchergebnissen angezeigt wird.
 
@@ -289,21 +282,21 @@ finden und auf der Entitätsseite des Künstlers die Werke durchsehen.
 
 * *Ein bestimmtes Werk eines bestimmten Künstlers:*
 <br/>Methode: Einfache Suche
-(Entitätstyp: „Werk“; Sucheingabe: „Werktitel“ „Künstlername“)
+(Entitätstyp: „Werk“; Sucheingabe: „Werktitel“, „Künstlername“)
 <br/>Alternativ bietet sich die Navigation zur Entitätsseite des Künstlers an,
 falls kein Ergebnis vorliegt, das Werk aber unter anderem Namen geführt wird.
 
 * *Alle Werke eines bestimmten Künstlers in einem bestimmten Museum:*
 <br/>Methode: Einfache Suche
-(Entitätstyp: „Werk“; Sucheingabe: „Künstlername“ „Museum“)
+(Entitätstyp: „Werk“; Sucheingabe: „Künstlername“, „Museum“)
 
 * *Alle Bauwerke eines bestimmten Architekten an einem bestimmten Ort:*
 <br/>Methode: Einfache Suche
-(Entitätstyp: „Werk“; Sucheingabe: „Architektenname“ „Ort“)
+(Entitätstyp: „Werk“; Sucheingabe: „Architektenname“, „Ort“)
 
 * *Alle Werke eines bestimmten Motivs (Titel) in einem bestimmten Zeitraum:*
 <br/>Methode: Expertensuche
-(Entitätstyp: „Werk“; Sucheingabe [Bsp.]: Name: „Christus Ölberg“ Datierung:
+(Entitätstyp: „Werk“; Sucheingabe [Bsp.]: Name: „Christus Ölberg“, Datierung:
 „1400 bis 1600“)
 
 * *Alle Werke eines Künstlers in einem bestimmten Zeitraum:*
@@ -318,8 +311,7 @@ Kriterien „wurde geschaffen von“ hinzufügen: „Picasso“)
 Während der Recherche können Sie beliebig viele Entitäten in die Zwischenablage legen, um später einen schnellen Zugriff auf diese Entitäten zu haben. Sie können eine Entität sowohl über das Häkchen in der Suchergebnisliste als auch über das Symbol auf der Entitätsseite in die Zwischenablage legen.
 
 Um später die gefundenen Abbildungen gesammelt herunterladen zu können, ist es wichtig die Abbildungsentitäten, die ‚Medien‘, (nicht die Werkentitäten), in einer entsprechenden ‚Eigenen Gruppe‘ zu speichern. Das Ablegen von Entitäten in einer ‚Eigenen Gruppe‘ läuft über den Zwischenschritt der Speicherung in der Zwischenablage.
-Von dort können die Entitäten weiter in eine Gruppe verschoben werden. Wählen Sie dafür in der Zwischenablage sämtliche in die ‚Eigene Gruppe‘
-zu verschiebenden Entitäten durch ein Häkchen vor den jeweiligen Entitäten aus und klicken dann im Dropdownmenü unter ‚Aktion‘ auf die Option ‚Eigenen Gruppe hinzufügen‘. Klicken Sie nun auf den ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png) Button. <br/>Sie können sich  über das „zip“-Symbol ![Zip-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-zip.png) 
+Von dort können die Entitäten weiter in eine Gruppe verschoben werden. Wählen Sie dafür in der Zwischenablage sämtliche in die ‚Eigene Gruppe‘ zu verschiebenden Entitäten durch ein Häkchen vor den jeweiligen Entitäten aus und klicken dann im Dropdownmenü unter ‚Aktion‘ auf die Option ‚Eigenen Gruppe hinzufügen‘. Klicken Sie nun auf den ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png) Button. <br/>Sie können sich  über das „zip“-Symbol ![Zip-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-zip.png) 
 in der entsprechenden ‚Eigenen Gruppe‘ alle Abbildungen dieser Gruppe gesammelt in einer Zip-Datei ziehen.
 
 
@@ -331,16 +323,12 @@ in der entsprechenden ‚Eigenen Gruppe‘ alle Abbildungen dieser Gruppe gesamm
 
 ## Bilddatei hochladen
 
-Mit einem Klick auf den Menüpunkt **Multiupload** öffnet sich im Hauptfenster
-die Funktion ‚Medien anlegen‘, welche das Hochladen von Bilddateien ermöglicht. Hierzu muss im Dropdownmenü ‚Sammlung‘
-eine aufnehmende Sammlung für die hochzuladenden Abbildungen ausgewählt werden. Bei diesen Sammlungen gelten unterschiedliche Zugriffsrechte durch diverse Nutzergruppen, so dass mit dieser Auswahl auch der Zugriff auf das hochgeladene Medium entschieden wird.
+Mit einem Klick auf den Menüpunkt **Multiupload** öffnet sich im Hauptfenster die Funktion ‚Medien anlegen‘, welche das Hochladen von Bilddateien ermöglicht. Hierzu muss im Dropdownmenü ‚Sammlung‘ eine aufnehmende Sammlung für die hochzuladenden Abbildungen ausgewählt werden. Bei diesen Sammlungen gelten unterschiedliche Zugriffsrechte durch diverse Nutzergruppen, so dass mit dieser Auswahl auch der Zugriff auf das hochgeladene Medium entschieden wird.
 
 <br/>![Auswahl einer Sammlung](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/sammlungen.png)<br/>
 *Dieses Schema zeigt die standardmäßige Vorgehensweise bei der Sammlungszuordnung.*
 
-Das System speichert automatisch die innerhalb eines Tages durch einen „Nutzer B“ hochgeladenen Bilddateien in einer ‚Eigenen Gruppe‘, mit dem Datum des Tages als Namen. Im Feld
-‚Eigene Gruppe‘ kann vor dem Hochladen ebenso eine Gruppe mit einem frei zu vergebenden Namen für
-den entsprechenden Datensatz gewählt oder erstellt werden.
+Das System speichert automatisch die innerhalb eines Tages durch einen „Nutzer B“ hochgeladenen Bilddateien in einer ‚Eigenen Gruppe‘, mit dem Datum des Tages als Namen. Im Feld ‚Eigene Gruppe‘ kann vor dem Hochladen ebenso eine Gruppe mit einem frei zu vergebenden Namen für den entsprechenden Datensatz gewählt oder erstellt werden.
 
 <br/>![Medium-anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/med-an.png)<br/>
 *Die Funktion ‚Medien anlegen‘ im Hauptfenster.*
@@ -397,30 +385,23 @@ Die Verknüpfung wird durch ![Sichern-Button](https://raw.githubusercontent.com/
 ### Allgemeine Felder
 
   **Titel / Name**<br/>
-  Das Feld ‚Titel / Name‘ identifiziert die Entität eindeutig im System.
-  Ein Name kann so nicht zweimal in der Datenbank auftauchen.
+Das Feld ‚Titel / Name‘ identifiziert die Entität eindeutig im System.
+Ein Name kann so nicht zweimal in der Datenbank auftauchen.
 
   **Titelzusatz / Namensergänzung**<br/>
-  Für den Fall, dass der exakte Titel / Name bereits vorhanden ist
-  (und es sich nicht um dasselbe Werk handelt), müssen Sie einen Namenszusatz
-  festlegen. Der Zusatz ist in erster Linie dafür anzulegen, um eine Entität von einer anderen gleichnamigen im System zu unterscheiden. Dieses
-  Feld sollte daher nach einem gleichbleibenden, einheitlichen Schema gefüllt
-  werden, welches sich je nach Entitätstyp unterscheidet. Bei einem Werk
-  mit einem besonders häufigen Titel (z.B. "Badende") bietet sich an,
-  den Namen des Künstlers und, falls nötig, den Ort der Institution in den Titelzusatz einzugeben.
-  Der Zusatz erscheint dann in Klammern hinter dem Titel.
+Für den Fall, dass der exakte Titel / Name bereits vorhanden ist (und es sich nicht um dasselbe Werk handelt), müssen Sie einen Namenszusatz festlegen. Der Zusatz ist in erster Linie dafür anzulegen, um eine Entität von einer anderen gleichnamigen im System zu unterscheiden. Dieses Feld sollte daher nach einem gleichbleibenden, einheitlichen Schema gefüllt werden, welches sich je nach Entitätstyp unterscheidet. Bei einem Werk mit einem besonders häufigen Titel (z.B. "Badende") bietet sich an, den Namen des Künstlers und, falls nötig, den Ort der Institution in den Titelzusatz einzugeben. Der Zusatz erscheint dann in Klammern hinter dem Titel.
 
   **Synonyme**<br/>
-  Hier können Abkürzungen oder weitere Variationen des Titels/Namens und
-  Übersetzungen eingetragen werden.
-  Tipp: Wenn Sie die Entität unter einem anderen Namen in KOR gefunden haben
-  als in der vorliegenden Literatur angegeben, können Sie an dieser Stelle den Namen aus der
-  Literatur eintragen.
+Hier können Abkürzungen oder weitere Variationen des Titels/Namens und
+Übersetzungen eingetragen werden.
+Tipp: Wenn Sie die Entität unter einem anderen Namen in KOR gefunden haben
+als in der vorliegenden Literatur angegeben, können Sie an dieser Stelle den Namen aus der
+Literatur eintragen.
 
   **Weitere Eigenschaften**<br/>
 Hier können weitere Informationen eingefügt werden, welche nicht in den übrigen Feldern berücksichtigt werden. Die Eingaben sind über die ‚Einfache Suche‘ und die ‚Expertensuche‘ recherchierbar. Es können beliebig viele ‚Weitere Eigenschaften‘ hinzugefügt werden. Eine ‚Weitere Eigenschaft‘ besteht aus:
-  * **Bezeichner** ‚Bezeichner‘ meint den Namen des auszufüllenden Feldes und bezeichnet die Art der einzutragenden Information (Bei einer Entität vom Typ ‚Person‘ könnte so z.B. ein weiteres Feld mit dem Namen „Schuhgröße“ erstellt werden, wobei „Schuhgröße“ dann der ‚Bezeichner‘ wäre.)
-  * **Wert** Hier wird die suchbare Information eingetragen (Im Falle des o.g. Beispiels könnte hier dann z.B. „45“ stehen.)
+  * **Bezeichner** ‚Bezeichner‘ meint den Namen des auszufüllenden Feldes und bezeichnet die Art der einzutragenden Information (Bei einer Entität vom Typ ‚Person‘ könnte so z.B. ein weiteres Feld mit dem Namen „Schuhgröße“ erstellt werden, wobei „Schuhgröße“ dann der ‚Bezeichner‘ wäre.).
+  * **Wert** Hier wird die suchbare Information eingetragen (Im Falle des o.g. Beispiels könnte hier dann z.B. „45“ stehen.).
 
 ### Medium
 In einigen Fällen muss auch die Entität der Bilddatei selbst bearbeitet werden.
@@ -452,15 +433,15 @@ und müssen daher spezifiziert werden. Standardmäßig sollten hier als Titelzus
 Künstler und Ort der Institution gewählt werden. Wenn diese Spezifizierung nicht
 ausreicht, geben Sie weitere, eindeutige Unterscheidungskriterien an.
 (Das Entstehungsjahr ist aufgrund eventueller wissenschaftlicher Unstimmigkeiten mitunter ungeeignet.)
-* **Titel (Nachname des Künstlers, Ort)**<br/> Christus am Ölberg (El Greco, Toledo)
-* **Titel (Nachname des Künstlers, eindeutige Kriterien)** <br/>Das Reich der Juno (Hollar nach Elsheimer) <br/>Badende (Cézanne, 1850 bis 1854, Musée d'Orsay)
+* **Titel (‚Nachname des Künstlers‘, ‚Ort‘)**<br/> Christus am Ölberg („El Greco“, „Toledo“)
+* **Titel (‚Nachname des Künstlers‘, ‚eindeutige Kriterien‘)** <br/>Das Reich der Juno („Hollar nach Alzheimer“) <br/>Badende („Cézanne“, „1850 bis 1854“,„Musée d'Orsay“)
 
 Ist ein Werk mit **„Ohne Titel“** (oder „O.T.“, „untitled“, etc.) bezeichnet, versuchen Sie einen kurzen Arbeitstitel zu finden oder zu formulieren, und nutzen Sie bitte folgendes Schema bei der Eingabe eines eindeutigen Titels:
-* **Ohne Titel (Bezeichnung, Nachname des Künstlers, Ort)**<br/> Ohne Titel (Fahrrad, Slominski, Frankfurt am Main)
+* **Ohne Titel (‚Bezeichnung‘, ‚Nachname des Künstlers‘, ‚Ort‘)**<br/> Ohne Titel („Fahrrad“, „Slominski“, „Frankfurt am Main“)
 
 **Maße**<br/>
 Die Maße eines Werks werden bei Bildern in *Höhe x Breite*, bei Skulpturen in *Länge x Höhe x Breite* angegeben, gegebenenfalls durch den *Durchmesser*;
-bei einigen Werken sind die *Gewichtsangaben* angemessen.
+bei einigen Werken sind die *Gewichtsangaben* angemessen (u.a. bei großen Arbeiten auf/ aus Holz,Arbeiten aus Gold/ Metall, Architekturfragmenten oder (großen) Textilien).
 
 **Datierungsangaben**<br/>
   Das Datum der Bild-/Werkentstehung. Die **Art der Datierung** kann
@@ -513,7 +494,7 @@ Wenn das Feld ausgefüllt wird, ist *zusätzlich* eine ‚Weitere Eigenschaft‘
 ### Person / Personengruppe
 **Name**<br/>
 Geben Sie hier Nachname und Vorname in folgendem Format ein:  „*Nachname, Vorname*“.
-Als Richtlinie gilt die Ansetzung im Thieme-Becker.
+Als Richtlinie gilt die Ansetzung im Künstlerlexikon nach Thieme-Becker (Thieme, Ulrich; Becker, Felix; Vollmer, Hans (Hrsg.):Allgemeines Lexikon der bildenden Künstler - Von der Antike bis zur Gegenwart (19 Bände), Berlin 1999.).
 
 **Datierungsangaben**<br/>
 Unter der ‚Art der Datierung‘ steht standardmäßig *Lebensdaten*.<br/>
@@ -544,17 +525,16 @@ Bezeichnung ‚Lebensdaten‘ durch ‚Geburtsdatum‘ oder ‚Geburtsjahr‘.
 
 **Sonderfälle**<br/>
 *  **Kein Name des Künstlers**<br/>
-  Für den Fall, dass kein Name eingegeben werden kann, stehen folgende Möglichkeiten zur Auswahl:
-    * **Entität anlegen**: Sofern eine Spezifizierung bekannt ist, die den Künstler zumindest beschreibt,
-    können Sie eine Entität mit dem „Titel“ anlegen bzw. eine bereits bestehende verwenden. <br/>Beispiele: „Unbekannter Antiker Künstler“, „Meister des Evangeliars von Rossano“,„Florentiner Meister“
+Für den Fall, dass kein Name eingegeben werden kann, stehen folgende Möglichkeiten zur Auswahl:
+    * **Entität anlegen**: Sofern eine Spezifizierung bekannt ist, die den Künstler zumindest beschreibt, können Sie eine Entität mit dem „Titel“ anlegen bzw. eine bereits bestehende verwenden. <br/>Beispiele: „Unbekannter Antiker Künstler“, „Meister des Evangeliars von Rossano“,„Florentiner Meister“.
     * **Keine Person anlegen**: Wenn keine Künstlerperson als Autor des Werkes aufgeführt ist, wird auch keine Person angelegt.
 *  **Personengruppe**<br/>
-  Sind mehrere Personen mit einer anderen Entität zu verbinden, ohne dass eine eindeutige Zuordnung zu einer Einzelpersonen bekannt ist, wird eine Personengruppe angelegt.
+Sind mehrere Personen mit einer anderen Entität zu verbinden, ohne dass eine eindeutige Zuordnung zu einer Einzelpersonen bekannt ist, wird eine Personengruppe angelegt.
     * **Schule, Werkstatt, Umkreis** Der Name der Personengruppe ergibt sich aus dem Künstler und der Form des Zusammenschlusses. Beispiele: „Giotto (Schule)“, „Rubens (Werkstatt)“, „Frans Hals (Umkreis)“.
-    * **Architektenbüros** Sofern nicht der Architekt namentlich dem Werk zugeordnet ist, wird das Architektenbüro (als Personengruppe) mit dem Werk verknüpft. Beispiele: „Coop Himmelb(l)au“, „MVRDV“
+    * **Architektenbüros** Sofern nicht der Architekt namentlich dem Werk zugeordnet ist, wird das Architektenbüro (als Personengruppe) mit dem Werk verknüpft. Beispiele: „Coop Himmelb(l)au“, „MVRDV“.
     * **Künstlergruppen** Sofern ein Werk nur unter einer Künstlergruppe bekannt ist, wird die Personengruppe direkt mit dem Werk verknüpft. Bsp. „CoBrA“<br/>
 
-    * *Achtung:* „Tizian“ und „Giorgione“ sind keine Personengruppe! Da die Künstler namentlich bekannt sind, werden beide Künstler, bzw. die Entität „Tizian“ und die Entität „Giorgione“ einzeln mit dem Werk verknüpft.
+    * *Achtung:* In Fällen, wo mehrere Künstler an einem Werk gearbeitet haben, gelten diese dennoch nicht als Personengruppe. Ein Beispiel hierfür bildet die Fassadenmalerei der Fondaco dei Tedesci, Venedig, an welcher die zwei Künstler „Tizian“ und „Giorgione“ beteiligt waren. Da die Künstler namentlich bekannt sind, werden beide Künstler, bzw. die Entität „Tizian“ und die Entität „Giorgione“, einzeln mit dem Werk verknüpft.
 
 <br/>![Person-Eingabe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/person-anl.png)<br/>
 *Die Maske zur Eingabe einer Entität ‚Person‘. Einige der Felder wurden automatisch ausgefüllt.*
@@ -600,7 +580,7 @@ Die Institution muss aber dennoch mit dem Ort verknüpft werden. Bsp.:
   Übersetzungen bitte nur dann vornehmen, wenn sie eindeutig sind.
 
 **GND-ID**<br/>
-In das Feld ‚GND-ID‘ wird die zugehörige Nummer der Gemeinsamen Körperschaftsdatei der DNB eingetragen.
+In das Feld ‚GND-ID‘ wird die zugehörige Nummer der Gemeinsamen Normdatei der DNB eingetragen. Siehe dazu: https://www.dnb.de/DE/Standardisierung/GND/gnd_node.html.
 
 <br/>![Institution-Bearbeiten](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/instit-bearb.png)<br/>
 *Eingabemaske einer Entität ‚Institution‘. Die Felder bestehend aus ‚P‘ und einer Zahl wurden nach Anlegen der Entität automatisch ausgefüllt.
@@ -619,11 +599,7 @@ Name eines öffentlich zugänglichen Aufbewahrungsorts ist. Die ‚Institution�
 Original des Kunstwerks befindet, nicht wessen Eigentum es ist.<br/>
 Ist das Werk Eigentum einer Privatperson und in deren
 Besitz, kann dies bei der Entität ‚Werk‘ unter ‚Weitere Eigenschaften‘ genau angegeben werden (Bsp.: „Aufbewahrungsort:“ *Neil G. Bluhm*).<br/>
-Um einer besseren Übersichtlichkeit willen, sollten Werke,
-die Teil einer großen Sammlung sind und sich in öffentlich zugänglichen Institutionen mit Ausstellungsstücken
-aus verschiedenen
-großen Sammlungen befinden, mit der öffentlich zugänglichen ‚Institution‘ verknüpft werden. Der Name der entsprechenden Sammlung kann
-bei der Verknüpfung unter ‚Weitere Eigenschaften‘ angegeben werden.
+Um einer besseren Übersichtlichkeit willen, sollten Werke, die Teil einer großen Sammlung sind und sich in öffentlich zugänglichen Institutionen mit Ausstellungsstücken aus verschiedenen großen Sammlungen befinden, mit der öffentlich zugänglichen ‚Institution‘ verknüpft werden. Der Name der entsprechenden Sammlung kann bei der Verknüpfung unter ‚Weitere Eigenschaften‘ angegeben werden.
 
 <br/>![Sammlungen-Institution](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/sammlung-anl.png)<br/>
 *Bei der Entität ‚Werk‘ kann in der Verknüpfungsmaske unter ‚Weitere Eigenschaften‘ die Zugehörigkeit zu einer Sammlung
@@ -689,20 +665,20 @@ Hier können Variationen und Übersetzungen eingetragen werden.
 
 Die Zwischenablage dient nicht nur als vorübergehende Sammlung von Entitäten,
 sondern kann auch dazu verwendet werden, Operationen mit mehreren Entitäten
-    durchzuführen. Dies ist besonders bei der Eingabe nützlich.<br/>
-    Unter der Zwischenablage finden sich zwei Dropdownmenüs:
-    Das Menü ‚Auswahl‘ erlaubt es, in einem Klick ausschließlich Entitäten eines beliebigen
-    Typs auszuwählen. Im Menüfeld ‚Aktion‘ können Sie die gewünschte Operation definieren, die sie
-    mit den ausgewählten Entitäten dürchführen möchten. Über den Befehl ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png)
-    wird diese Operation dann durchgeführt. Ein Beispiel:
+durchzuführen. Dies ist besonders bei der Eingabe nützlich.<br/>
+Unter der Zwischenablage finden sich zwei Dropdownmenüs:
+Das Menü ‚Auswahl‘ erlaubt es, in einem Klick ausschließlich Entitäten eines beliebigen
+Typs auszuwählen. Im Menüfeld ‚Aktion‘ können Sie die gewünschte Operation definieren, die sie
+mit den ausgewählten Entitäten dürchführen möchten. Über den Befehl ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png)
+wird diese Operation dann durchgeführt. Ein Beispiel:
   * Sie haben mehrere Werke eines Künstlers angelegt. Legen Sie jedes Werk in
-      die Zwischenablage. Nach dem Anlegen (oder Suchen) der Entität des Künstlers
-      markieren Sie diese als ‚Aktuelle Entität‘. Nun wählen sie in der
-      Zwischenablage entweder manuell über Häkchen oder über das Auswahlmenü die
-      entsprechenden Werke aus. Im Dropdownmenü der Aktionen können sie durch die
-      Auswahl ‚verknüpfen mit‘ alle ‚Werke‘ gleichzeitig mit der Entität der ‚Person‘
-      verknüpfen. Achten Sie allerdings darauf, dass hier nur eine Relation ausgewählt
-      werden kann und diese für alle ‚Werke‘ passen muss.
+    die Zwischenablage. Nach dem Anlegen (oder Suchen) der Entität des Künstlers
+    markieren Sie diese als ‚Aktuelle Entität‘. Nun wählen sie in der
+    Zwischenablage entweder manuell über Häkchen oder über das Auswahlmenü die
+    entsprechenden Werke aus. Im Dropdownmenü der Aktionen können sie durch die
+    Auswahl ‚verknüpfen mit‘ alle ‚Werke‘ gleichzeitig mit der Entität der ‚Person‘
+    verknüpfen. Achten Sie allerdings darauf, dass hier nur eine Relation ausgewählt
+    werden kann und diese für alle ‚Werke‘ passen muss.
 
 <br/>![Optionen-Zwischenablage](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/opt-zwsal.png)<br/>
 *Entitäten, welche in der ‚Zwischenablage‘ gespeichert sind, können in Gruppen mit einer anderen Entität verknüpft werden.*
@@ -722,13 +698,13 @@ Die allgemeinen Einstellungen sind in vier Kategorien eingeteilt:
 Unter **Seitenbetreiber** finden sich Optionen zum Branding der Installation:
 
 * _Name_: Der Name der Institution oder Person, die für diese Installation und
-  deren Inhalte verantwortlich ist
+  deren Inhalte verantwortlich ist.
 * _Mailadresse_: Diese Adresse wird vom System als Absenderadresse verwendet und
-  dient außerdem als Zieladresse für den Navigationspunkt „Einen Fehler melden“
+  dient außerdem als Zieladresse für den Navigationspunkt „Einen Fehler melden“.
 * _Text für die Nutzungsbedingungen_ legt den Inhalt der Seite fest, die über
-  den Navigationspunkt „Nutzungsbedingungen“ erreichbar ist
+  den Navigationspunkt „Nutzungsbedingungen“ erreichbar ist.
 * _Text für das Impressum_ legt den Inhalt der Seite fest, die über
-  den Navigationspunkt „Impressum / Datenschutzerklärung“ erreichbar ist
+  den Navigationspunkt „Impressum / Datenschutzerklärung“ erreichbar ist.
 
 Unter **Server** muss die exakte URL angegeben werden, unter der diese
 Installation betrieben wird:
@@ -740,10 +716,10 @@ Installation betrieben wird:
 
 Unter *Anwendung* kann das Verhalten von ConedaKOR angepasst werden:
 
-* die _Voreingestellte Sprache_ wird für Besucher ohne Anmeldung und neue
-  Benutzer angewendet.
-* nach erfolgreicher Anmeldung wird der Benutzer auf die
-  _Standardseite nach dem Login_ weitergeleitet. Der Benutzer hat in seinen
+* die _Voreingestellte Sprache_ wird für Besucher*innen ohne Anmeldung und neue
+  Benutzer*innen angewendet.
+* nach erfolgreicher Anmeldung wird der Benutzer*innen auf die
+  _Standardseite nach dem Login_ weitergeleitet. Der/die Benutzer*in hat in seinen/ ihren
   Profileinstellungen die Möglichkeit dies zu ändern.
 * _Maximale Größe für Download von Gruppen im Vordergrund in MB_: Gruppen aller
   Art lassen sich als Zip-Datei herunterladen. Erreicht die voraussichtliche
@@ -760,13 +736,13 @@ Unter *Anwendung* kann das Verhalten von ConedaKOR angepasst werden:
   der Begrüßungstext der Willkommensseite ändern.
 
 Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte
-eingebunden werden. Diese Hilfe ist für Benutzer über das ‚Fragezeichen‘ in der
+eingebunden werden. Diese Hilfe ist für Benutzer*innen über das ‚Fragezeichen‘ in der
 oberen rechten Ecke erreichbar.
 
 * wenn _Genereller Hilftetext (/static/help)_ befüllt wird, wird ein
   zusätzlicher Navigationspunkt „Hilfe“ eingeblendet, der zu einer Seite mit
-  diesem Inhalt führt
-* die anderen Punkte sind sind nach der jeweiligen Seite benannt
+  diesem Inhalt führt.
+* die anderen Punkte sind sind nach der jeweiligen Seite benannt.
 
 ## Relationen
 
@@ -891,12 +867,12 @@ Tätigkeit können dann eine oder mehrere Benutzergruppen angegeben werden, dere
 Nutzer zu dieser Tätigkeit berechtigt sein sollen. So lassen sich die Berechtigungen für das
 _Anzeigen_, _Bearbeten_, _Erstellen_ und _Löschen_ einschränken. Für das Anlegen
 und Bearbeiten von Verknüpfungen muss der Benutzer berechtigt sein, zumindest
-beide Entitäten anzuzeigen und eine von beiden zu bearbeiten. Über _Originale herunterladen_ kann das Herunterladen der hochgeladenen Medien in Original-Form erlaubt werden. Mit _Tagging_ können Benutzer Entitäten verschlagworten, für die sie keine Bearbeitungsrechte haben.
+beide Entitäten anzuzeigen und eine von beiden zu bearbeiten. Über _Originale herunterladen_ kann das Herunterladen der hochgeladenen Medien in Original-Form erlaubt werden. Mit _Tagging_ können Benutzer*innen Entitäten verschlagworten, für die sie keine Bearbeitungsrechte haben.
 
 ## Benutzergruppen
 
-Hier lassen sich die oben schon erwähnten Benutzergruppen definieren. Ein
-Beutzer kann mehreren Gruppen angehören.
+Hier lassen sich die oben schon erwähnten Benutzergruppen definieren. Ein/e
+Beutzer*in kann mehreren Gruppen angehören.
 
 Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
 ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
@@ -908,7 +884,7 @@ Eine Benutzergruppe legt einen _Name_ und eine optionale _Beschreibung_ fest.
 
 ## Benutzerverwaltung
 
-Die Benutzerverwaltung erlaubt das Verwalten der Benutzer, die sich an dieser
+Die Benutzerverwaltung erlaubt das Verwalten der Benutzer*innen, die sich an dieser
 Installation anmelden können. Benutzerkonten können nach einer bestimmten Zeit
 auslaufen.
 
@@ -926,12 +902,12 @@ wird für den Benutzer das Passwort neu generiert und ihm per Email zugestellt.
 Für ein Benutzerkonto wird ein _Benutzername_ sowie eine Email-Adresse zwingend
 festgelegt. Der _Vollständige Name_ kann optional für eine bessere Anzeige auf
 Entitätsseiten und zur besseren Übersicht angebeben werden. Wenn _Eigene
-Sammlung_ angewählt ist, hat der Benutzer exklusiven Zugriff auf eine
+Sammlung_ angewählt ist, hat der/die Benutzer*in exklusiven Zugriff auf eine
 persönliche Sammlung (Die Berechtigungen dazu können über den Navigationspunkt
 „Sammlungen“ gesetzt werden). Über _Aktivierung_ kann optional eine Laufzeit des
-Kontos festgelegt werden. Nach dem Ablaufen müssen Benutzer manuell erneuert
-werden. Über die _Gruppenzugehörigkeit_ wird der Benutzer einer oder mehreren
-Benutzergruppen zugeordnet. Zuletzt lassen sich für den jeweiligen Nutzer
+Kontos festgelegt werden. Nach dem Ablaufen müssen Benutzer*innen manuell erneuert
+werden. Über die _Gruppenzugehörigkeit_ wird der/die Benutzer*in einer oder mehreren
+Benutzergruppen zugeordnet. Zuletzt lassen sich für den/ die jeweiligen Nutzer*in
 administrative Rollen angeben, wodurch Zugriff auf den Navigationspunkt
 „Administration“ gewährt wird. 
 
