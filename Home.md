@@ -467,20 +467,20 @@ bei einigen Werken sind die *Gewichtsangaben* angemessen.
   geändert werden, lautet aber standardmäßig ‚Datierung‘. Unter **Datierung**
   wird die Zeitangabe eingetragen.<br/>
 Mögliche Eingaben (gültige Formate):
-* * 14.6.1566 (für Angaben ab Jahr 1 nach Chr.)
-* * 1566
-* * 1565 bis 1566
-* * 16. Jh.
-* * 520 v. Chr.
-* * 1. Jh. v. Chr.
-* * Anfang 18. Jh.
-* * Mitte 18. Jh.
-* * Ende 18. Jh.
-* * 1. Hälfte 18. Jh.
-* * 2. Drittel 18. Jh.
-* * ? bis 1776 (offener Beginn)
-* * 1995 bis ? (offenes Ende)
-* * ca. 1991
+– 14.6.1566 (für Angaben ab Jahr 1 nach Chr.)
+– 1566
+– 1565 bis 1566
+– 16. Jh.
+– 520 v. Chr.
+– 1. Jh. v. Chr.
+– Anfang 18. Jh.
+– Mitte 18. Jh.
+– Ende 18. Jh.
+– 1. Hälfte 18. Jh.
+– 2. Drittel 18. Jh.
+– ? bis 1776 (offener Beginn)
+– 1995 bis ? (offenes Ende)
+– ca. 1991
 
 
 Mehrere Datierungsangaben werden durch mehrere (einzeln hinzugefügte) Datierungen ausgedrückt.
