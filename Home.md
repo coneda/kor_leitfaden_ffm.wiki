@@ -466,21 +466,21 @@ bei einigen Werken sind die *Gewichtsangaben* angemessen.
   Das Datum der Bild-/Werkentstehung. Die **Art der Datierung** kann
   geändert werden, lautet aber standardmäßig ‚Datierung‘. Unter **Datierung**
   wird die Zeitangabe eingetragen.<br/>
-Mögliche Eingaben (gültige Formate):
-– 14.6.1566 (für Angaben ab Jahr 1 nach Chr.)<br/>
-– 1566<br/>
-– 1565 bis 1566<br/>
-– 16. Jh.<br/>
-– 520 v. Chr.<br/>
-– 1. Jh. v. Chr.<br/>
-– Anfang 18. Jh.<br/>
-– Mitte 18. Jh.<br/>
-– Ende 18. Jh.<br/>
-– 1. Hälfte 18. Jh.<br/>
-– 2. Drittel 18. Jh.<br/>
-– ? bis 1776 (offener Beginn)<br/>
-– 1995 bis ? (offenes Ende)<br/>
-– ca. 1991<br/>
+Mögliche Eingaben (gültige Formate):<br/>
+14.6.1566 (für Angaben ab Jahr 1 nach Chr.)<br/>
+1566<br/>
+1565 bis 1566<br/>
+16. Jh.<br/>
+520 v. Chr.<br/>
+1. Jh. v. Chr.<br/>
+Anfang 18. Jh.<br/>
+Mitte 18. Jh.<br/>
+Ende 18. Jh.<br/>
+1. Hälfte 18. Jh.<br/>
+2. Drittel 18. Jh.<br/>
+? bis 1776 (offener Beginn)<br/>
+1995 bis ? (offenes Ende)<br/>
+ca. 1991<br/>
 
 
 Mehrere Datierungsangaben werden durch mehrere (einzeln hinzugefügte) Datierungen ausgedrückt.
