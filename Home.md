@@ -517,12 +517,21 @@ Als Richtlinie gilt die Ansetzung im Thieme-Becker.
 
 **Datierungsangaben**<br/>
 Unter der ‚Art der Datierung‘ steht standardmäßig *Lebensdaten*.<br/>
-Mögliche Eingaben (gültige Formate):
-14.6.1566 bis 11.12.1609<br/>
-1566 bis 1609<br/>
-ca. 1513<br/>16. Jh.<br/>
-520 v. Chr.<br/>
-1934 bis ? (für offenes Ende)<br/>
+Mögliche Eingaben (gültige Formate):<br/>
+– 14.6.1566 (für Angaben ab Jahr 1 nach Chr.)<br/>
+– 1566<br/>
+– 1565 bis 1566<br/>
+– 16. Jh.<br/>
+– 520 v. Chr.<br/>
+– 1. Jh. v. Chr.<br/>
+– Anfang 18. Jh.<br/>
+– Mitte 18. Jh.<br/>
+– Ende 18. Jh.<br/>
+– 1. Hälfte 18. Jh.<br/>
+– 2. Drittel 18. Jh.<br/>
+– ? bis 1776 (offener Beginn)<br/>
+– 1995 bis ? (offenes Ende)<br/>
+– ca. 1991<br/>
 
 Handelt es sich um eine lebende Person, ersetzen Sie bitte die voreingestellte
 Bezeichnung ‚Lebensdaten‘ durch ‚Geburtsdatum‘ oder ‚Geburtsjahr‘.
