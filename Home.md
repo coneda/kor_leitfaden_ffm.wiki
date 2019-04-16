@@ -381,9 +381,7 @@ der Entität auf das Symbol ![Pen-Button](https://raw.githubusercontent.com/cone
 **Verknüpfungen erstellen**<br/>
 In der Ansicht einer Entität als Nutzer A können Sie durch das Klicken auf das Symbol ![Plus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png)
 neben ‚Verknüpfungen‘ die Maske zum Einrichten von Verknüpfungen öffnen. Unter ‚Relation‘ wählen Sie die Art der Verknüpfung aus.
-Unter dem Menüpunkt ‚Ziel‘ können Sie die Entität auf drei verschiedenen Wegen suchen und auswählen, welche Entitäten mit der offenen Entität
-durch die neue Verknüpfung verbunden werden soll: Eine Suche nach Stichworten, eine Ansicht zuletzt angesehener Entitäten
-und eine Ansicht der zuletzt angelegten Entitäten. Weitere Eigenschaften und eine spezielle Zeitangabe zur Verknüpfung können durch den Klick auf ![Hinzufügen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-hinz.png)
+Unter dem Menüpunkt ‚Ziel‘ können Sie zwischen drei verschiedenen Wegen auswählen, wie eine Zielentität mit der offenen Entität durch eine neue Verknüpfung verbunden werden soll: a) Eine Suche nach Stichworten, b) eine Ansicht zuletzt angesehener Entitäten und c) eine Ansicht der zuletzt angelegten Entitäten. Weitere Eigenschaften und eine spezielle Zeitangabe zur Verknüpfung können durch den Klick auf ![Hinzufügen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-hinz.png)
 angegeben werden.
 
 <br/>![Entität-Verknüpfung](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/ent-bearb.png)<br/>
