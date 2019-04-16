@@ -713,7 +713,7 @@ nennt sich ‚verschmelzen‘.
 
 # Administration
 
-Mit den Benutzerrechten ‚Verwaltung von globalen Gruppen‘, ‚Anlegen und ändern von Relationen‘, ‚Verwaltung von Entitätstypen‘ und ‚Admin‘ werden der Navigationspunkt „Administration“ und je nach konkretem Benutzerrecht weitere Unterpunkte sichtbar. Hierüber lässt sich das generelle Verhalten von ConedaKOR aber auch das Schema der verfügbaren Entitätstypen und Relationen festlegen.
+Nutzer*innen, die über die Rechte ‚Verwaltung von globalen Gruppen‘, ‚Anlegen und ändern von Relationen‘, ‚Verwaltung von Entitätstypen‘ und ‚Admin‘ verfügen, sehen den Navigationspunkt „Administration“ und – je nach konkretem Benutzerrecht – weitere Unterpunkte. Hierüber lässt sich das generelle Verhalten von ConedaKOR, aber auch das Schema der verfügbaren Entitätstypen und Relationen festlegen.
 
 ## Allgemein
 
