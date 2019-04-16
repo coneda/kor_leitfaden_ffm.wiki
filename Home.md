@@ -418,13 +418,9 @@ Die Verknüpfung wird durch ![Sichern-Button](https://raw.githubusercontent.com/
   Literatur eintragen.
 
   **Weitere Eigenschaften**<br/>
-  Hier können weitere Informationen eingefügt werden,
-  welche nicht in den übrigen Feldern berücksichtigt werden. Die Eingaben sind
-  über die ‚Einfache Suche‘ und die ‚Expertensuche‘ recherchierbar. Es können beliebig
-  viele ‚Weitere Eigenschaften‘ hinzugefügt werden. Eine ‚Weitere Eigenschaft‘
-  besteht aus:
-  * **Bezeichner** Der ‚Bezeichner‘ bezeichnet die Art der Information bzw. deren Typ (bei ‚Werk‘ bspw. „Aufbewahrungsort“)
-  * **Wert** Hier wird die suchbare Information eingetragen (bei ‚Werk‘ bspw. „Privatsammlung“)
+Hier können weitere Informationen eingefügt werden, welche nicht in den übrigen Feldern berücksichtigt werden. Die Eingaben sind über die ‚Einfache Suche‘ und die ‚Expertensuche‘ recherchierbar. Es können beliebig viele ‚Weitere Eigenschaften‘ hinzugefügt werden. Eine ‚Weitere Eigenschaft‘ besteht aus:
+  * **Bezeichner** ‚Bezeichner‘ meint den Namen des auszufüllenden Feldes und bezeichnet die Art der einzutragenden Information (Bei einer Entität vom Typ ‚Person‘ könnte so z.B. ein weiteres Feld mit dem Namen „Schuhgröße“ erstellt werden, wobei „Schuhgröße“ dann der ‚Bezeichner‘ wäre.)
+  * **Wert** Hier wird die suchbare Information eingetragen (Im Falle des o.g. Beispiels könnte hier dann z.B. „45“ stehen.)
 
 ### Medium
 In einigen Fällen muss auch die Entität der Bilddatei selbst bearbeitet werden.
