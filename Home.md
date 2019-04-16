@@ -467,8 +467,8 @@ bei einigen Werken sind die *Gewichtsangaben* angemessen.
   geändert werden, lautet aber standardmäßig ‚Datierung‘. Unter **Datierung**
   wird die Zeitangabe eingetragen.<br/>
 Mögliche Eingaben (gültige Formate):
-* <br/>14.6.1566 (für Angaben ab Jahr 1 nach Chr.)
-* <br/>1566
+* 14.6.1566 (für Angaben ab Jahr 1 nach Chr.)
+* 1566
 * <br/>1565 bis 1566
 * <br/>16. Jh.
 * <br/>520 v. Chr.
