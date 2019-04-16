@@ -568,7 +568,7 @@ Bezeichnung ‚Lebensdaten‘ durch ‚Geburtsdatum‘ oder ‚Geburtsjahr‘.
   Sofern eine gleichnamige Literatur existiert, tragen Sie als Titelzusatz „Autorennamen, Jahr“ ein.
 
   **ISBN**; **Erscheinungsjahr**; **Ausgabe**; **Verlag**<br/>
-  Die ISBN-Nummer, das Erscheinungsjahr und die Ausgabe der Literatur und der Name des Verlags<br/>
+  Hier werden die ISBN-Nummer, das Erscheinungsjahr, die Ausgabe der Literatur und der Name des Verlags eingetrragen.<br/>
   Die Eingabe der ISBN ist für die Vernetzung mit anderen Datenbanken besonders wichtig!
 
   Die Felder **Kommentar**, **Synonyme**, **Weitere Eigenschaften** haben bei der Literatur keine Funktion.
