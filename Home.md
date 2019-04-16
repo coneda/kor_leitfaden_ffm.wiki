@@ -469,18 +469,18 @@ bei einigen Werken sind die *Gewichtsangaben* angemessen.
 Mögliche Eingaben (gültige Formate):
 * 14.6.1566 (für Angaben ab Jahr 1 nach Chr.)
 * 1566
-* <br/>1565 bis 1566
-* <br/>16. Jh.
-* <br/>520 v. Chr.
-* <br/>1. Jh. v. Chr.
-* <br/>Anfang 18. Jh.
-* <br/>Mitte 18. Jh.
-* <br/>Ende 18. Jh.
-* <br/>1. Hälfte 18. Jh.
-* <br/>2. Drittel 18. Jh.
-* <br/>? bis 1776 (offener Beginn)
-* <br/>1995 bis ? (offenes Ende)
-* <br/>ca. 1991
+* 1565 bis 1566
+* 16. Jh.
+* 520 v. Chr.
+* 1. Jh. v. Chr.
+* Anfang 18. Jh.
+* Mitte 18. Jh.
+* Ende 18. Jh.
+* 1. Hälfte 18. Jh.
+* 2. Drittel 18. Jh.
+* ? bis 1776 (offener Beginn)
+* 1995 bis ? (offenes Ende)
+* ca. 1991
 
 
 Mehrere Datierungsangaben werden durch mehrere (einzeln hinzugefügte) Datierungen ausgedrückt.
