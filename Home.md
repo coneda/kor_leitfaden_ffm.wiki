@@ -433,11 +433,11 @@ und müssen daher spezifiziert werden. Standardmäßig sollten hier als Titelzus
 Künstler und Ort der Institution gewählt werden. Wenn diese Spezifizierung nicht
 ausreicht, geben Sie weitere, eindeutige Unterscheidungskriterien an.
 (Das Entstehungsjahr ist aufgrund eventueller wissenschaftlicher Unstimmigkeiten mitunter ungeeignet.)
-* **Titel (‚Nachname des Künstlers‘, ‚Ort‘)**<br/> Christus am Ölberg („El Greco“, „Toledo“)
-* **Titel (‚Nachname des Künstlers‘, ‚eindeutige Kriterien‘)** <br/>Das Reich der Juno („Hollar nach Alzheimer“) <br/>Badende („Cézanne“, „1850 bis 1854“,„Musée d'Orsay“)
+* **Titel (‚Nachname des Künstlers‘, ‚Ort‘)**<br/> Christus am Ölberg (El Greco, Toledo)
+* **Titel (‚Nachname des Künstlers‘, ‚eindeutige Kriterien‘)** <br/>Das Reich der Juno (Hollar nach Alzheimer) <br/>Badende (Cézanne, 1850 bis 1854, Musée d'Orsay)
 
 Ist ein Werk mit **„Ohne Titel“** (oder „O.T.“, „untitled“, etc.) bezeichnet, versuchen Sie einen kurzen Arbeitstitel zu finden oder zu formulieren, und nutzen Sie bitte folgendes Schema bei der Eingabe eines eindeutigen Titels:
-* **Ohne Titel (‚Bezeichnung‘, ‚Nachname des Künstlers‘, ‚Ort‘)**<br/> Ohne Titel („Fahrrad“, „Slominski“, „Frankfurt am Main“)
+* **Ohne Titel (‚Bezeichnung‘, ‚Nachname des Künstlers‘, ‚Ort‘)**<br/> Ohne Titel (Fahrrad, Slominski, Frankfurt am Main)
 
 **Maße**<br/>
 Die Maße eines Werks werden bei Bildern in *Höhe x Breite*, bei Skulpturen in *Länge x Höhe x Breite* angegeben, gegebenenfalls durch den *Durchmesser*;
@@ -709,10 +709,10 @@ Unter **Seitenbetreiber** finden sich Optionen zum Branding der Installation:
 Unter **Server** muss die exakte URL angegeben werden, unter der diese
 Installation betrieben wird:
 
-* für _Protokoll_ ist zwischen ‚http‘ und ‚https‘ zu wählen
-* _Server_ entspricht dem DNS Namen der Installation
+* für _Protokoll_ ist zwischen ‚http‘ und ‚https‘ zu wählen.
+* _Server_ entspricht dem DNS Namen der Installation.
 * der _Port_ ergibt sich üblicherweise aus dem Protokoll (‚http -> 80‘,
- ‚https -> 443‘), davon kann aber auch abgewichen werden
+ ‚https -> 443‘), davon kann aber auch abgewichen werden.
 
 Unter *Anwendung* kann das Verhalten von ConedaKOR angepasst werden:
 
