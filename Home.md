@@ -308,12 +308,10 @@ Kriterien „wurde geschaffen von“ hinzufügen: „Picasso“)
 
 ## Ordnen und Speichern der Ergebnisse
 
-Während der Recherche können Sie beliebig viele Entitäten in die Zwischenablage legen, um später einen schnellen Zugriff auf diese Entitäten zu haben. Sie können eine Entität sowohl über das Häkchen in der Suchergebnisliste als auch über das Symbol auf der Entitätsseite in die Zwischenablage legen.
+Während der Recherche können Sie beliebig viele Entitäten in die Zwischenablage legen, um später einen schnellen Zugriff auf diese Entitäten zu haben. Sie können eine Entität sowohl über das Häkchen in der Suchergebnisliste (s. Abb. links) als auch über das Symbol auf der Entitätsseite (s. Abb. rechts) in die Zwischenablage legen.
 
-![Suchergebnisliste](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/clipboard_01.png)
-![Entitätsseite](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/clipboard_02.png)
-
-
+<center><table><tr><td>![Suchergebnisliste](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/clipboard_01.png)</td><td>
+![Entitätsseite](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/clipboard_02.png)</td></tr></table>
 
 Um später die gefundenen Abbildungen gesammelt herunterladen zu können, ist es wichtig die Abbildungsentitäten, die ‚Medien‘, (nicht die Werkentitäten), in einer entsprechenden ‚Eigenen Gruppe‘ zu speichern. Das Ablegen von Entitäten in einer ‚Eigenen Gruppe‘ läuft über den Zwischenschritt der Speicherung in der Zwischenablage.
 Von dort können die Entitäten weiter in eine Gruppe verschoben werden. Wählen Sie dafür in der Zwischenablage sämtliche in die ‚Eigene Gruppe‘ zu verschiebenden Entitäten durch ein Häkchen vor den jeweiligen Entitäten aus und klicken dann im Dropdownmenü unter ‚Aktion‘ auf die Option ‚Eigenen Gruppe hinzufügen‘. Klicken Sie nun auf den ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png) Button. <br/>Sie können sich  über das „zip“-Symbol ![Zip-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-zip.png) 
