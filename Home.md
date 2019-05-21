@@ -444,7 +444,7 @@ Ist ein Werk mit **„Ohne Titel“** (oder „O.T.“, „untitled“, etc.) be
 
 **Maße**<br/>
 Die Maße eines Werks werden bei Bildern in *Höhe x Breite*, bei Skulpturen in *Länge x Höhe x Breite* angegeben, gegebenenfalls durch den *Durchmesser*;
-bei einigen Werken sind die *Gewichtsangaben* angemessen (u.a. bei großen Arbeiten auf/ aus Holz,Arbeiten aus Gold/ Metall, Architekturfragmenten oder (großen) Textilien).
+bei einigen Werken sind die *Gewichtsangaben* angemessen (u.a. bei großen Arbeiten auf/ aus Holz, Arbeiten aus Gold/ Metall, schweren Textilien oder Architekturfragmenten).
 
 **Datierungsangaben**<br/>
   Das Datum der Bild-/Werkentstehung. Die **Art der Datierung** kann
