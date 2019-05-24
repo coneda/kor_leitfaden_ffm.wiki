@@ -465,9 +465,9 @@ Mögliche Eingaben (gültige Formate):<br/>
 – ? bis 1776 (offener Beginn)<br/>
 – 1995 bis ? (offenes Ende)<br/>
 – ca. 1991<br/>
-– um 1213
-– vor 809
-– nach 809
+– um 1213<br/>
+– vor 809<br/>
+– nach 809<br/>
 
 Mehrere Datierungsangaben werden durch mehrere (einzeln hinzugefügte) Datierungen ausgedrückt.
 
