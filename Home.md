@@ -464,10 +464,12 @@ Mögliche Eingaben (gültige Formate):<br/>
 – 2. Drittel 18. Jh.<br/>
 – ? bis 1776 (offener Beginn)<br/>
 – 1995 bis ? (offenes Ende)<br/>
-– ca. 1991<br/>
-– um 1213<br/>
+– ca. 1991 (--> +- 5 Jahre)<br/>
+- ca. 19. Jhd. (--> +-25 Jahre)<br/>
+– um 1213 (--> +-25 Jahre)<br/>
 – vor 809<br/>
 – nach 809<br/>
+
 
 Mehrere Datierungsangaben werden durch mehrere (einzeln hinzugefügte) Datierungen ausgedrückt.
 
