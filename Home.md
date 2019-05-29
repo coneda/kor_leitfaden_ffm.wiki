@@ -465,7 +465,7 @@ Mögliche Eingaben (gültige Formate):<br/>
 – ? bis 1776 (offener Beginn)<br/>
 – 1995 bis ? (offenes Ende)<br/>
 – ca. 1991 (--> +- 5 Jahre)<br/>
-- ca. 19. Jhd. (--> +-25 Jahre)<br/>
+– ca. 19. Jh. (--> +-25 Jahre)<br/>
 – um 1213 (--> +-25 Jahre)<br/>
 – vor 809<br/>
 – nach 809<br/>
