@@ -854,6 +854,21 @@ Mit ``{{entity.dataset.<Feldname>}}`` kann also ein spezieller Feldwert
 eingesetzt werden. Das HTML-Attribut ``ng-if`` prüft zunächst, ob der Feldwert
 gesetzt ist und blendet das `a`-Element sonst aus.
 
+**[Ab Version 4.0]** gilt hierfür folgendes Format:
+
+```html
+<a if={entity.dataset.wikidata_id} 
+   href='https://www.wikidata.org/wiki/{entity.dataset.wikidata_id}'   
+   target='_blank'
+>» Wikidata</a>
+```
+
+
+
+
+
+
+
 ## Sammlungen
 
 Über diesen Navigationspunkt lassen sich Sammlungen bearbeiten. Sammlungen sind
