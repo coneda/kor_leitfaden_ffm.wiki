@@ -23,8 +23,7 @@ Entitäten, das nicht nur mehr Informationen zur einzelnen Entität liefert,
 sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht.
 
 ## **Nutzer**
-Es lassen sich für ConedaKOR drei Arten von Nutzern ausmachen,
-die mit der Datenbank arbeiten:
+Es lassen sich für ConedaKOR drei Arten von Usern ausmachen, die mit der Datenbank arbeiten:
 * A. Nutzer, welche ihre Recherche auf ConedaKOR stützen
 * B. Editoren, welche das Bildmaterial und die Metadaten in die Datenbank einpflegen 
 * C. Administratoren, welche zusätzlich noch die interne Nutzerverwaltung bedienen, Sammlungen erstellen / verwalten können und Zugriff auf Fehlerberichte und Statistiken haben.  
