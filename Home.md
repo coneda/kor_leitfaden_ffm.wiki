@@ -862,9 +862,13 @@ gesetzt ist und blendet das `a`-Element sonst aus.
 >» Wikidata</a>
 ```
 
+**[Ab Version 4.0.1]** gilt hierfür folgendes Format:
 
-
-
+```html
+<% if (entity.dataset.wikidata_id) { %>
+   <a href="https://www.wikidata.org/wiki/<%= entity.dataset.wikidata_id %>" target="_blank">» Wikidata</a>
+<% } %>
+```
 
 
 
